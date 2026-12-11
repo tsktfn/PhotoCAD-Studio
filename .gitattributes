@@ -1,0 +1,3 @@
+# Store every file byte-for-byte: public/demo holds SHA-256-verified copies (STEP, SHA256SUMS, JSON reports)
+# whose hashes must survive a checkout, so no end-of-line conversion anywhere in this repository.
+* -text

@@ -1,0 +1,1217 @@
+{
+  "schema": "swcad-build-plan/2",
+  "units": "mm",
+  "part": {
+    "id": "straight_tab_photo_acceptanc",
+    "name": "straight_tab_photo_acceptanc",
+    "material": "Zn Alloy",
+    "quantity": 1
+  },
+  "source": {
+    "kind": "stage2-parametric-spec",
+    "stage2_schema": "stage2_parametric_spec/1.0",
+    "source_job": "v24_boardless_original_r2",
+    "derivation": "photocad_core_stage_a2_coldstart_charuco_sam3_moge3_logoforge",
+    "regularization": {
+      "enabled": true,
+      "prior_id": "G02f",
+      "params": {
+        "radius_step_mm": 0.05,
+        "length_step_mm": 0.1,
+        "rel_default": 0.03,
+        "tol_cap_mm": 0.05,
+        "thickness_step_mm": 0.05,
+        "shallow_depth_step_mm": 0.02
+      },
+      "max_move_cap_mm": 0.05,
+      "changes_count": 8,
+      "changes": [
+        {
+          "where": "outer_planform.length_mm",
+          "before": 17.0968,
+          "after": 17.1,
+          "moved_mm": 0.0032,
+          "step_mm": 0.1
+        },
+        {
+          "where": "side_wedge_profile.h_tail_mm",
+          "before": 0.4533,
+          "after": 0.45,
+          "moved_mm": 0.0033,
+          "step_mm": 0.05
+        },
+        {
+          "where": "side_wedge_profile.h_mid_mm",
+          "before": 0.4533,
+          "after": 0.45,
+          "moved_mm": 0.0033,
+          "step_mm": 0.05
+        },
+        {
+          "where": "side_wedge_profile.h_tip_mm",
+          "before": 0.4533,
+          "after": 0.45,
+          "moved_mm": 0.0033,
+          "step_mm": 0.05
+        },
+        {
+          "where": "side_wedge_profile.x_knee1_mm",
+          "before": 6.867,
+          "after": 6.85,
+          "moved_mm": 0.017,
+          "step_mm": 0.05
+        },
+        {
+          "where": "side_wedge_profile.x_knee2_mm",
+          "before": 9.919,
+          "after": 9.9,
+          "moved_mm": 0.019,
+          "step_mm": 0.05
+        },
+        {
+          "where": "side_wedge_profile.x_knee3_mm",
+          "before": 14.039,
+          "after": 14.05,
+          "moved_mm": 0.011,
+          "step_mm": 0.05
+        },
+        {
+          "where": "through_holes.H02",
+          "kind": "rounded_rect",
+          "before": {
+            "x": [
+              8.114,
+              15.6205
+            ],
+            "W": 4.0147,
+            "r": [
+              1.347,
+              1.347
+            ]
+          },
+          "after": {
+            "x": [
+              8.1,
+              15.6
+            ],
+            "W": 4.0,
+            "r": [
+              1.35,
+              1.35
+            ]
+          },
+          "moved_mm": 0.0279
+        }
+      ]
+    },
+    "customer_rules_wired": {
+      "customer": null,
+      "defaults_loaded": 0,
+      "rules_engine_injected": true,
+      "outer_draft_deg": 10.5,
+      "hole_draft_deg": 3.0,
+      "narrow_frame_max_mm": 1.5,
+      "short_wall_draft_deg": 1.0,
+      "min_transition_r_mm": 10.0
+    },
+    "parting_z_mm": 0.45,
+    "front_back_symmetric": true,
+    "pulltab_priors_audit": {
+      "wired": true,
+      "priors_version": "0.6.0",
+      "priors_count": 14,
+      "families_count": 14,
+      "warnings": []
+    },
+    "plan_summary": {
+      "v_basin_start_mm": null,
+      "basin_depth_mm": null,
+      "tail_boss_round_root_mm": 0.0,
+      "tail_boss_round_top_mm": 0.0,
+      "head_tip_thickness_mm": 0.9,
+      "rail_transition_min_delta_t_mm": null
+    },
+    "rail_head_transition": {
+      "active": false,
+      "head_tip_thickness_mm": 0.9
+    },
+    "basin_tail_edge": null,
+    "crossbar_wall": null,
+    "recess_walls": null,
+    "logo_margin_layout": null,
+    "head_ear_floor": null,
+    "coupling_invariants": {
+      "ok": true,
+      "p0_ok": true,
+      "p0_count": 0,
+      "p1_count": 0,
+      "checks": {
+        "C1_HOLE_RAIL_COUPLING": {
+          "status": "SKIPPED",
+          "reason": "side_rails_disabled"
+        },
+        "C2_UNIFIED_TAPER_CONVERGENCE": {
+          "status": "SKIPPED",
+          "reason": "non_tapered_body",
+          "mode": "undeclared",
+          "theta_outer_deg": 0.0
+        },
+        "C3_EQUAL_WIDTH_V_TAIL_BAR": {
+          "status": "PASS",
+          "tail_bridge_mm": 1.8778,
+          "is_v_hole": false,
+          "outer_v_deg": null,
+          "hole_v_deg": null,
+          "angle_diff_deg": null,
+          "angle_tol_deg": 0.5,
+          "tail_corner_radius_mm": 0.0
+        },
+        "C4_RAIL_TO_HEAD_TRANSITION_STEP": {
+          "status": "SKIPPED",
+          "reason": "side_rails_disabled"
+        },
+        "C5_RECESS_EAR_HOLE_CLEARANCES": {
+          "status": "PASS",
+          "recess_to_head_hole_clearance_mm": null,
+          "ear_to_head_hole_gap_mm": null,
+          "ear_outer_band_mm": null
+        }
+      },
+      "defects": []
+    },
+    "plan_geometry_invariants": {
+      "ok": true,
+      "p0_ok": true,
+      "p0_count": 0,
+      "checks": {
+        "C1B_BASIN_TAIL_EDGE_FOLLOWS_HOLE": {
+          "status": "SKIPPED",
+          "reason": "no_basin_or_no_tail_hole"
+        },
+        "C1C_HOLE_BOTTOM_WALL_ONE_FACE": {
+          "status": "SKIPPED",
+          "reason": "no_basin_or_no_tail_hole"
+        },
+        "C4B_BASIN_HEAD_COPLANAR_JUNCTION": {
+          "status": "SKIPPED",
+          "reason": "no_side_profile_or_no_basin"
+        },
+        "C6_STEP_FLOOR_FOLLOWS_HOST": {
+          "status": "SKIPPED",
+          "reason": "no_step_or_no_side_profile"
+        }
+      },
+      "defects": [],
+      "strict_checks": [
+        "C1B_BASIN_TAIL_EDGE_FOLLOWS_HOLE",
+        "C1C_HOLE_BOTTOM_WALL_ONE_FACE",
+        "C4B_BASIN_HEAD_COPLANAR_JUNCTION",
+        "C6_STEP_FLOOR_FOLLOWS_HOST"
+      ]
+    },
+    "spec_to_plan_drift": {
+      "ok": true,
+      "defects": [],
+      "spec_stations": {},
+      "plan_stations": {}
+    },
+    "audit_ledger": {
+      "schema_version": "evidence_gate.audit_ledger.v1",
+      "entry_count": 10,
+      "entries": [
+        {
+          "stage": "outline_family",
+          "feature_id": "outer_planform",
+          "action": "override",
+          "before": {
+            "default_family": "waisted_ear_tab",
+            "family_best": {
+              "waisted_ear_tab": {
+                "variant": null,
+                "rms_mm": null,
+                "bic": null,
+                "error": "hides the rim in 4 separate runs (> 2)"
+              },
+              "straight_rounded_tab": {
+                "variant": "convex_knee:flat+flat",
+                "rms_mm": 0.03798,
+                "bic": -166.312,
+                "hidden_frac": 0.2993,
+                "k": 8
+              }
+            }
+          },
+          "after": {
+            "family": "straight_rounded_tab",
+            "variant": "convex_knee:flat+flat",
+            "rms_mm": 0.03798
+          },
+          "reason": "outline family chosen by rim BIC: straight_rounded_tab (convex_knee:flat+flat), RMS 0.0380 mm",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "outer_planform.outline_family",
+          "timestamp": "2026-12-11T15:43:46Z"
+        },
+        {
+          "stage": "v24_acceptance",
+          "feature_id": "outer_planform",
+          "action": "override",
+          "before": 14.9535,
+          "after": 17.096799,
+          "reason": "head end hidden under the slider: outline run on along its head-side line to close the window (slot +0.4, end bar 1.0 side beams; side beam 1.476 mm measured)",
+          "sensor_name": null,
+          "blind_zone_triggered": true,
+          "approved_non_blind": false,
+          "param_name": "length_mm",
+          "timestamp": "2026-12-11T15:43:50Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "outer_planform",
+          "action": "clamp",
+          "before": 17.0968,
+          "after": 17.1,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.1 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "outer_planform.length_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 0.4533,
+          "after": 0.45,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.h_tail_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 0.4533,
+          "after": 0.45,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.h_mid_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 0.4533,
+          "after": 0.45,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.h_tip_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 6.867,
+          "after": 6.85,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.x_knee1_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 9.919,
+          "after": 9.9,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.x_knee2_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "side_wedge_profile",
+          "action": "clamp",
+          "before": 14.039,
+          "after": 14.05,
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "side_wedge_profile.x_knee3_mm",
+          "timestamp": "2026-12-11T15:43:51Z"
+        },
+        {
+          "stage": "plan_compiler",
+          "feature_id": "through_holes",
+          "action": "clamp",
+          "before": {
+            "x": [
+              8.114,
+              15.6205
+            ],
+            "W": 4.0147,
+            "r": [
+              1.347,
+              1.347
+            ]
+          },
+          "after": {
+            "x": [
+              8.1,
+              15.6
+            ],
+            "W": 4.0,
+            "r": [
+              1.35,
+              1.35
+            ]
+          },
+          "reason": "G02f drawing-friendly regularization (G02f): snapped to the None mm grid within the move cap 0.05 mm.",
+          "sensor_name": null,
+          "blind_zone_triggered": false,
+          "approved_non_blind": true,
+          "param_name": "through_holes.H02",
+          "timestamp": "2026-12-11T15:43:51Z"
+        }
+      ]
+    },
+    "recess_surface_texture": null
+  },
+  "ops": [
+    {
+      "op": "extrude",
+      "mode": "add",
+      "plane": "XY",
+      "loops": [
+        [
+          {
+            "line": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.770470108,
+                0.0
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                0.770470108,
+                0.0
+              ],
+              [
+                1.929130998,
+                0.437177711
+              ],
+              [
+                2.510208405,
+                1.530781138
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                2.510208405,
+                1.530781138
+              ],
+              [
+                3.280692051,
+                7.535828805
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                3.280692051,
+                7.535828805
+              ],
+              [
+                3.425733088,
+                9.080562618
+              ],
+              [
+                3.465510832,
+                10.631580731
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                3.465510832,
+                10.631580731
+              ],
+              [
+                3.414328412,
+                16.761946075
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                3.414328412,
+                16.761946075
+              ],
+              [
+                3.313484646,
+                17.00115685
+              ],
+              [
+                3.073440293,
+                17.1
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                3.073440293,
+                17.1
+              ],
+              [
+                0.0,
+                17.1
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                0.0,
+                17.1
+              ],
+              [
+                -3.073440293,
+                17.1
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -3.073440293,
+                17.1
+              ],
+              [
+                -3.313484646,
+                17.00115685
+              ],
+              [
+                -3.414328412,
+                16.761946075
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -3.414328412,
+                16.761946075
+              ],
+              [
+                -3.465510832,
+                10.631580731
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -3.465510832,
+                10.631580731
+              ],
+              [
+                -3.425733088,
+                9.080562618
+              ],
+              [
+                -3.280692051,
+                7.535828805
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -3.280692051,
+                7.535828805
+              ],
+              [
+                -2.510208405,
+                1.530781138
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -2.510208405,
+                1.530781138
+              ],
+              [
+                -1.929130998,
+                0.437177711
+              ],
+              [
+                -0.770470108,
+                0.0
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -0.770470108,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          }
+        ]
+      ],
+      "extent": {
+        "from": 0.0,
+        "to": 0.9
+      },
+      "feature_label": "外形",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "extrude",
+      "mode": "cut",
+      "plane": "XY",
+      "loops": [
+        [
+          {
+            "arc": [
+              [
+                0.65,
+                8.1
+              ],
+              [
+                1.604594155,
+                8.495405845
+              ],
+              [
+                2.0,
+                9.45
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                2.0,
+                9.45
+              ],
+              [
+                2.0,
+                14.25
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                2.0,
+                14.25
+              ],
+              [
+                1.604594155,
+                15.204594155
+              ],
+              [
+                0.65,
+                15.6
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                0.65,
+                15.6
+              ],
+              [
+                -0.65,
+                15.6
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -0.65,
+                15.6
+              ],
+              [
+                -1.604594155,
+                15.204594155
+              ],
+              [
+                -2.0,
+                14.25
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -2.0,
+                14.25
+              ],
+              [
+                -2.0,
+                9.45
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -2.0,
+                9.45
+              ],
+              [
+                -1.604594155,
+                8.495405845
+              ],
+              [
+                -0.65,
+                8.1
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -0.65,
+                8.1
+              ],
+              [
+                0.65,
+                8.1
+              ]
+            ]
+          }
+        ]
+      ],
+      "extent": {
+        "through_all": true
+      },
+      "length_follow": "top",
+      "frame_mm": 1.4355,
+      "web_mm": 1.4355,
+      "feature_label": "通孔_近头端",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "extrude",
+      "mode": "cut",
+      "plane": "XY",
+      "loops": [
+        [
+          {
+            "line": [
+              [
+                -1.14412,
+                1.877822
+              ],
+              [
+                1.14412,
+                1.877822
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                1.14412,
+                1.877822
+              ],
+              [
+                1.517807,
+                2.032609
+              ],
+              [
+                1.672594,
+                2.406296
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                1.672594,
+                2.406296
+              ],
+              [
+                1.672594,
+                3.782669
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                1.672594,
+                3.782669
+              ],
+              [
+                1.660673,
+                3.811448
+              ],
+              [
+                1.631894,
+                3.823369
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                1.631894,
+                3.823369
+              ],
+              [
+                -1.631894,
+                3.823369
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -1.631894,
+                3.823369
+              ],
+              [
+                -1.660673,
+                3.811448
+              ],
+              [
+                -1.672594,
+                3.782669
+              ]
+            ]
+          },
+          {
+            "line": [
+              [
+                -1.672594,
+                3.782669
+              ],
+              [
+                -1.672594,
+                2.406296
+              ]
+            ]
+          },
+          {
+            "arc": [
+              [
+                -1.672594,
+                2.406296
+              ],
+              [
+                -1.517807,
+                2.032609
+              ],
+              [
+                -1.14412,
+                1.877822
+              ]
+            ]
+          }
+        ]
+      ],
+      "extent": {
+        "through_all": true
+      },
+      "length_follow": "bottom",
+      "frame_mm": 0.9381,
+      "web_mm": 0.9381,
+      "feature_label": "通孔_近尾端",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 2,
+        "loop": 0,
+        "tol": 0.1036,
+        "above": 0.5
+      },
+      "expected_edges": 8,
+      "feature_label": "棱边倒圆_通孔_近尾端_正面",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 2,
+        "loop": 0,
+        "tol": 0.1036,
+        "below": 0.4
+      },
+      "expected_edges": 8,
+      "feature_label": "棱边倒圆_通孔_近尾端_背面",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 0,
+        "loop": 0,
+        "tol": 0.1634,
+        "above": 0.5
+      },
+      "expected_edges": 14,
+      "feature_label": "棱边倒圆_外形_正面",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 0,
+        "loop": 0,
+        "tol": 0.1634,
+        "below": 0.4
+      },
+      "expected_edges": 14,
+      "feature_label": "棱边倒圆_外形_背面",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 1,
+        "loop": 0,
+        "tol": 0.1036,
+        "above": 0.5
+      },
+      "expected_edges": 8,
+      "feature_label": "棱边倒圆_通孔_近头端_正面",
+      "no_drawing_dims": true
+    },
+    {
+      "op": "edge_treat",
+      "kind": "fillet",
+      "value": 0.08,
+      "selector": {
+        "type": "along_loop",
+        "op": 1,
+        "loop": 0,
+        "tol": 0.1036,
+        "below": 0.4
+      },
+      "expected_edges": 8,
+      "feature_label": "棱边倒圆_通孔_近头端_背面",
+      "no_drawing_dims": true
+    }
+  ],
+  "drafts": {
+    "parting": {
+      "plane": "XY",
+      "at": "mid",
+      "name": "基准_分型中面"
+    },
+    "place": {
+      "after_op": 2
+    },
+    "groups": [
+      {
+        "name": "拔模_外形_10_5度",
+        "angle_deg": 10.5,
+        "ops": [
+          0
+        ],
+        "tangent": true,
+        "dim_name": "DRAFT_OUT"
+      },
+      {
+        "name": "拔模_孔壁窄框_3度",
+        "angle_deg": 3.0,
+        "ops": [
+          1,
+          2
+        ],
+        "tangent": true,
+        "dim_name": "DRAFT_HOLE"
+      }
+    ]
+  },
+  "build_probe": {
+    "split_halves": true,
+    "mirror_geom": true,
+    "mirror_kind": "part",
+    "mirror_guard": true,
+    "name_datums": true,
+    "parting_follow": true,
+    "split_thin": true,
+    "edit_both_ways": true,
+    "len_sweep": [
+      -20,
+      -10,
+      10,
+      20
+    ],
+    "top_anchor": "${DWG_SECREF_DLL}",
+    "top_anchor_flip": true,
+    "len_ref_top": true,
+    "len_c_dll": "${DWG_SECREF_DLL}",
+    "sketch_refs": "${DWG_SECREF_DLL}",
+    "emboss_native_text": true,
+    "face_map": true,
+    "round_chain": "tan_global",
+    "round_seed_mid": true,
+    "round_ops": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "provenance": [
+    {
+      "op": 0,
+      "handles": [
+        "stage2:outer_planform"
+      ],
+      "note": "G1 解析外形拉伸，总长 17.10 mm、整料满厚 0.9000 mm（尾半厚 0.4500 + 凸台 0.0000）"
+    },
+    {
+      "op": 1,
+      "handles": [
+        "stage2:through_hole:H02"
+      ],
+      "note": "贯穿通孔 H02，框宽 1.435 mm，最小料宽 1.435 mm"
+    },
+    {
+      "op": 2,
+      "handles": [
+        "stage2:through_hole:H01"
+      ],
+      "note": "贯穿通孔 H01，框宽 0.938 mm，最小料宽 0.938 mm"
+    },
+    {
+      "op": 3,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "通孔_近尾端 棱边倒圆（正面），R0.08 mm（拔模后单平面整圈，凸台沿孔齐平）"
+    },
+    {
+      "op": 4,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "通孔_近尾端 棱边倒圆（背面），R0.08 mm（拔模后单平面整圈，凸台沿孔齐平）"
+    },
+    {
+      "op": 5,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "外形整圈棱边倒圆（正面），R0.08 mm（侧形切除后，含齐平尾杆凸台外拱与头耳外棱）"
+    },
+    {
+      "op": 6,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "外形整圈棱边倒圆（背面），R0.08 mm（侧形切除后，含齐平尾杆凸台外拱与头耳外棱）"
+    },
+    {
+      "op": 7,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "通孔_近头端 棱边倒圆（正面），R0.08 mm（侧形切除后）"
+    },
+    {
+      "op": 8,
+      "handles": [
+        "stage2:edge_rounds"
+      ],
+      "note": "通孔_近头端 棱边倒圆（背面），R0.08 mm（侧形切除后）"
+    }
+  ],
+  "drawing": {
+    "layout": {
+      "tidy": true
+    },
+    "must_show": [
+      {
+        "id": "overall-Y",
+        "kind": "overall",
+        "axis": "Y",
+        "value": 17.1,
+        "param": "L_TOTAL",
+        "basis": "outer_planform.length_mm"
+      },
+      {
+        "id": "overall-X",
+        "kind": "overall",
+        "axis": "X",
+        "value": 6.9326,
+        "param": "W_TOTAL",
+        "basis": "outer_planform.width_mm"
+      },
+      {
+        "id": "overall-Z",
+        "kind": "overall",
+        "axis": "Z",
+        "value": 0.9,
+        "param": "T_THICK",
+        "basis": "slab.total_thickness_mm"
+      },
+      {
+        "id": "h1-W",
+        "kind": "opening_size",
+        "plane": "XY",
+        "axis": "X",
+        "box": [
+          -2.0,
+          8.1,
+          2.0,
+          15.6
+        ],
+        "value": 4.0,
+        "param": "H1_W",
+        "basis": "through_hole:通孔_近头端"
+      },
+      {
+        "id": "h1-L",
+        "kind": "opening_size",
+        "plane": "XY",
+        "axis": "Y",
+        "box": [
+          -2.0,
+          8.1,
+          2.0,
+          15.6
+        ],
+        "value": 7.5,
+        "param": "H1_L",
+        "basis": "through_hole:通孔_近头端"
+      },
+      {
+        "id": "h1-end",
+        "kind": "opening_position",
+        "plane": "XY",
+        "axis": "Y",
+        "side": "+",
+        "box": [
+          -2.0,
+          8.1,
+          2.0,
+          15.6
+        ],
+        "value": 1.5,
+        "param": "H1_END",
+        "basis": "through_hole:通孔_近头端"
+      },
+      {
+        "id": "h2-W",
+        "kind": "opening_size",
+        "plane": "XY",
+        "axis": "X",
+        "box": [
+          -1.67259,
+          1.87782,
+          1.67259,
+          3.82337
+        ],
+        "value": 3.3452,
+        "param": "H2_W",
+        "basis": "through_hole:通孔_近尾端"
+      },
+      {
+        "id": "h2-L",
+        "kind": "opening_size",
+        "plane": "XY",
+        "axis": "Y",
+        "box": [
+          -1.67259,
+          1.87782,
+          1.67259,
+          3.82337
+        ],
+        "value": 1.9455,
+        "param": "H2_L",
+        "basis": "through_hole:通孔_近尾端"
+      },
+      {
+        "id": "h2-end",
+        "kind": "opening_position",
+        "plane": "XY",
+        "axis": "Y",
+        "side": "-",
+        "box": [
+          -1.67259,
+          1.87782,
+          1.67259,
+          3.82337
+        ],
+        "value": 1.8778,
+        "param": "H2_END",
+        "basis": "through_hole:通孔_近尾端"
+      }
+    ],
+    "tech_notes": {
+      "title": "技术要求：",
+      "lines": [
+        "1. 材料：Zn Alloy（锌合金压铸）。",
+        "2. 未注拔模：外形 10.5°、通孔壁 3°。",
+        "3. 未注倒圆：外形/头孔R0.08、尾孔R0.08。",
+        "4. 未注轮廓按3D数模检验，表面无毛刺、飞边与缩痕。"
+      ],
+      "h_mm": 3.5
+    }
+  },
+  "issues": []
+}

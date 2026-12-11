@@ -1,0 +1,9 @@
+{
+  "n_ops": 43,
+  "offline_ok": true,
+  "refusals": 0,
+  "ops_diff_count": 0,
+  "ops_diff_first": [],
+  "plan_wo_source_diff_count": 2,
+  "ledger_entries": 65
+}

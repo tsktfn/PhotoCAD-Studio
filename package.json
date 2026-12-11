@@ -1,0 +1,32 @@
+{
+  "name": "photocad-studio",
+  "private": true,
+  "version": "0.5.0",
+  "description": "PhotoCAD Studio — 工业照片 → 参数化 3D CAD 智能建模 Web 工作台（交互演示原型）",
+  "license": "UNLICENSED",
+  "type": "module",
+  "scripts": {
+    "predev": "node tools/copy_pdfjs_assets.mjs",
+    "dev": "vite",
+    "prebuild": "node tools/copy_pdfjs_assets.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}

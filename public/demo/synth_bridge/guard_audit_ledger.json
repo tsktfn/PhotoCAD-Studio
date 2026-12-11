@@ -1,0 +1,777 @@
+{
+  "schema_version": "evidence_gate.audit_ledger.v1",
+  "entry_count": 21,
+  "entries": [
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_front:view",
+      "action": "preserve",
+      "before": {
+        "image_px": 8185344,
+        "fg_px": 709652,
+        "n_components": 1,
+        "main_px": 709652,
+        "filled_px": 709652,
+        "part_image_frac": 0.086698,
+        "main_share": 1.0,
+        "long_side_px": 1472.01,
+        "short_side_px": 541.2,
+        "aspect": 2.72,
+        "aspect_limit": 6.0
+      },
+      "after": {
+        "status": "VIEW_USABLE",
+        "masks_released": true
+      },
+      "reason": "view usable: part detected with plausible area, thickness, aspect and continuity",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "view_usability",
+      "timestamp": "2026-12-11T15:18:45Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_front:hole#1",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 1,
+        "area_px": 100662,
+        "bbox_xyxy": [
+          829,
+          2069,
+          1084,
+          2502
+        ],
+        "centroid_xy": [
+          955.72,
+          2289.31
+        ],
+        "frac_of_part": 0.141847,
+        "frac_of_largest": 1.0,
+        "inside_part_frac": 1.0,
+        "ring_px": 156545,
+        "ring_composition": {
+          "background": 0.0741,
+          "metal_body": 0.9168,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0091,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (14.185 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:45Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_front:hole#2",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 2,
+        "area_px": 80320,
+        "bbox_xyxy": [
+          819,
+          1198,
+          1142,
+          1477
+        ],
+        "centroid_xy": [
+          979.72,
+          1339.55
+        ],
+        "frac_of_part": 0.113182,
+        "frac_of_largest": 0.797918,
+        "inside_part_frac": 1.0,
+        "ring_px": 122160,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.7296,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0792,
+          "frosted_recess": 0.1913
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (11.318 % of the part, 79.8 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:45Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_front:hole_count",
+      "action": "preserve",
+      "before": {
+        "components": 2
+      },
+      "after": {
+        "kept": 2,
+        "expected": 2
+      },
+      "reason": "hole count 2 matches the CAD prior (2 raw components)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "hole_count",
+      "timestamp": "2026-12-11T15:18:45Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:view",
+      "action": "preserve",
+      "before": {
+        "image_px": 12582912,
+        "fg_px": 774216,
+        "n_components": 1,
+        "main_px": 774216,
+        "filled_px": 774216,
+        "part_image_frac": 0.061529,
+        "main_share": 1.0,
+        "long_side_px": 1608.57,
+        "short_side_px": 551.11,
+        "aspect": 2.919,
+        "aspect_limit": 6.0
+      },
+      "after": {
+        "status": "VIEW_USABLE",
+        "masks_released": true
+      },
+      "reason": "view usable: part detected with plausible area, thickness, aspect and continuity",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "view_usability",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#1",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 1,
+        "area_px": 93168,
+        "bbox_xyxy": [
+          2228,
+          1476,
+          2694,
+          1706
+        ],
+        "centroid_xy": [
+          2463.34,
+          1589.94
+        ],
+        "frac_of_part": 0.120339,
+        "frac_of_largest": 1.0,
+        "inside_part_frac": 1.0,
+        "ring_px": 149368,
+        "ring_composition": {
+          "background": 0.0509,
+          "metal_body": 0.91,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0391,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (12.034 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#2",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 2,
+        "area_px": 79212,
+        "bbox_xyxy": [
+          1280,
+          1406,
+          1592,
+          1692
+        ],
+        "centroid_xy": [
+          1435.63,
+          1553.55
+        ],
+        "frac_of_part": 0.102313,
+        "frac_of_largest": 0.850206,
+        "inside_part_frac": 1.0,
+        "ring_px": 120900,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.7903,
+          "see_through_hole": 0.0128,
+          "rail_bevel_slope": 0.0619,
+          "frosted_recess": 0.1349
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (10.231 % of the part, 85.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#3",
+      "action": "override",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 3,
+        "area_px": 4508,
+        "bbox_xyxy": [
+          1648,
+          1582,
+          1744,
+          1646
+        ],
+        "centroid_xy": [
+          1694.98,
+          1616.15
+        ],
+        "frac_of_part": 0.005823,
+        "frac_of_largest": 0.048386,
+        "inside_part_frac": 1.0,
+        "ring_px": 7540,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.992,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.008
+        },
+        "relief_enclosed_frac": 1.0,
+        "small": true,
+        "in_relief": true
+      },
+      "after": {
+        "class": "frosted_recess",
+        "decision": "dropped_relief_pseudo_hole",
+        "pixels_relabelled": 4508
+      },
+      "reason": "relief pseudo-hole: 0.582 % of the part / 4.8 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#4",
+      "action": "override",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 4,
+        "area_px": 3392,
+        "bbox_xyxy": [
+          1644,
+          1458,
+          1766,
+          1500
+        ],
+        "centroid_xy": [
+          1701.33,
+          1482.01
+        ],
+        "frac_of_part": 0.004381,
+        "frac_of_largest": 0.036407,
+        "inside_part_frac": 1.0,
+        "ring_px": 6376,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.9906,
+          "see_through_hole": 0.0094,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 1.0,
+        "small": true,
+        "in_relief": true
+      },
+      "after": {
+        "class": "frosted_recess",
+        "decision": "dropped_relief_pseudo_hole",
+        "pixels_relabelled": 3392
+      },
+      "reason": "relief pseudo-hole: 0.438 % of the part / 3.6 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#5",
+      "action": "override",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 5,
+        "area_px": 152,
+        "bbox_xyxy": [
+          1686,
+          1514,
+          1700,
+          1528
+        ],
+        "centroid_xy": [
+          1692.71,
+          1519.92
+        ],
+        "frac_of_part": 0.000196,
+        "frac_of_largest": 0.001631,
+        "inside_part_frac": 1.0,
+        "ring_px": 204,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 1.0,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 1.0,
+        "small": true,
+        "in_relief": true
+      },
+      "after": {
+        "class": "frosted_recess",
+        "decision": "dropped_relief_pseudo_hole",
+        "pixels_relabelled": 152
+      },
+      "reason": "relief pseudo-hole: 0.020 % of the part / 0.2 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole#6",
+      "action": "override",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 6,
+        "area_px": 64,
+        "bbox_xyxy": [
+          1674,
+          1510,
+          1682,
+          1520
+        ],
+        "centroid_xy": [
+          1677.25,
+          1514.0
+        ],
+        "frac_of_part": 8.3e-05,
+        "frac_of_largest": 0.000687,
+        "inside_part_frac": 1.0,
+        "ring_px": 88,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 1.0,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 1.0,
+        "small": true,
+        "in_relief": true
+      },
+      "after": {
+        "class": "frosted_recess",
+        "decision": "dropped_relief_pseudo_hole",
+        "pixels_relabelled": 64
+      },
+      "reason": "relief pseudo-hole: 0.008 % of the part / 0.1 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "u50_oblique:hole_count",
+      "action": "preserve",
+      "before": {
+        "components": 6
+      },
+      "after": {
+        "kept": 2,
+        "expected": 2
+      },
+      "reason": "hole count 2 matches the CAD prior (6 raw components)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "hole_count",
+      "timestamp": "2026-12-11T15:18:51Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p9:view",
+      "action": "veto_blocked",
+      "before": {
+        "image_px": 3000000,
+        "fg_px": 8109,
+        "n_components": 22,
+        "main_px": 3999,
+        "filled_px": 4453,
+        "part_image_frac": 0.001484,
+        "main_share": 0.4932,
+        "long_side_px": 136.89,
+        "short_side_px": 57.27,
+        "aspect": 2.39,
+        "aspect_limit": 6.0
+      },
+      "after": {
+        "status": "VIEW_UNUSABLE_EDGE_ON",
+        "masks_released": false,
+        "suggestion": "re-shoot this view with the camera within 60 deg of the part's face normal (face-on or oblique, not edge-on), the whole part in frame and filling a fair share of it; edge-on views do not enter 2D measurement"
+      },
+      "reason": "VIEW_UNUSABLE_EDGE_ON: part covers 0.1484 % of the frame (< 0.20 %); detection fragmented: main component holds 49.3 % of part pixels (< 50 %)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": true,
+      "approved_non_blind": false,
+      "param_name": "view_usability",
+      "timestamp": "2026-12-11T15:19:04Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p10:view",
+      "action": "preserve",
+      "before": {
+        "image_px": 3000000,
+        "fg_px": 258348,
+        "n_components": 3,
+        "main_px": 258275,
+        "filled_px": 258276,
+        "part_image_frac": 0.086092,
+        "main_share": 0.9997,
+        "long_side_px": 921.87,
+        "short_side_px": 352.9,
+        "aspect": 2.612,
+        "aspect_limit": 6.0
+      },
+      "after": {
+        "status": "VIEW_USABLE",
+        "masks_released": true
+      },
+      "reason": "view usable: part detected with plausible area, thickness, aspect and continuity",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "view_usability",
+      "timestamp": "2026-12-11T15:19:04Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p10:hole#1",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 1,
+        "area_px": 46019,
+        "bbox_xyxy": [
+          416,
+          1139,
+          605,
+          1465
+        ],
+        "centroid_xy": [
+          515.0,
+          1303.56
+        ],
+        "frac_of_part": 0.178178,
+        "frac_of_largest": 1.0,
+        "inside_part_frac": 1.0,
+        "ring_px": 77904,
+        "ring_composition": {
+          "background": 0.023,
+          "metal_body": 0.7997,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0806,
+          "frosted_recess": 0.0967
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (17.818 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:19:04Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p10:hole#2",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 2,
+        "area_px": 11039,
+        "bbox_xyxy": [
+          526,
+          809,
+          656,
+          910
+        ],
+        "centroid_xy": [
+          594.93,
+          860.24
+        ],
+        "frac_of_part": 0.042741,
+        "frac_of_largest": 0.239879,
+        "inside_part_frac": 1.0,
+        "ring_px": 17479,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.8893,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.1107
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (4.274 % of the part, 24.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:19:04Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p10:hole#3",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 3,
+        "area_px": 485,
+        "bbox_xyxy": [
+          609,
+          756,
+          645,
+          777
+        ],
+        "centroid_xy": [
+          626.17,
+          765.67
+        ],
+        "frac_of_part": 0.001878,
+        "frac_of_largest": 0.010539,
+        "inside_part_frac": 1.0,
+        "ring_px": 828,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 1.0,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0,
+          "frosted_recess": 0.0
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": true,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: small but not inside a relief zone (0.188 % of the part, 1.1 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:19:04Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p12:view",
+      "action": "preserve",
+      "before": {
+        "image_px": 3000000,
+        "fg_px": 232771,
+        "n_components": 8,
+        "main_px": 232457,
+        "filled_px": 232871,
+        "part_image_frac": 0.077624,
+        "main_share": 0.9987,
+        "long_side_px": 859.56,
+        "short_side_px": 349.38,
+        "aspect": 2.46,
+        "aspect_limit": 6.0
+      },
+      "after": {
+        "status": "VIEW_USABLE",
+        "masks_released": true
+      },
+      "reason": "view usable: part detected with plausible area, thickness, aspect and continuity",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "view_usability",
+      "timestamp": "2026-12-11T15:19:05Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p12:hole#1",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 1,
+        "area_px": 44549,
+        "bbox_xyxy": [
+          709,
+          458,
+          1014,
+          672
+        ],
+        "centroid_xy": [
+          859.03,
+          570.18
+        ],
+        "frac_of_part": 0.191303,
+        "frac_of_largest": 1.0,
+        "inside_part_frac": 1.0,
+        "ring_px": 76766,
+        "ring_composition": {
+          "background": 0.1232,
+          "metal_body": 0.8099,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0062,
+          "frosted_recess": 0.0608
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (19.130 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:19:05Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p12:hole#2",
+      "action": "preserve",
+      "before": {
+        "class": "see_through_hole",
+        "rank": 2,
+        "area_px": 10046,
+        "bbox_xyxy": [
+          1236,
+          620,
+          1334,
+          752
+        ],
+        "centroid_xy": [
+          1283.59,
+          689.19
+        ],
+        "frac_of_part": 0.04314,
+        "frac_of_largest": 0.225505,
+        "inside_part_frac": 1.0,
+        "ring_px": 16016,
+        "ring_composition": {
+          "background": 0.0,
+          "metal_body": 0.7756,
+          "see_through_hole": 0.0,
+          "rail_bevel_slope": 0.0548,
+          "frosted_recess": 0.1696
+        },
+        "relief_enclosed_frac": 0.0,
+        "small": false,
+        "in_relief": false
+      },
+      "after": {
+        "class": "see_through_hole",
+        "decision": "kept"
+      },
+      "reason": "kept: not small (4.314 % of the part, 22.6 % of the largest hole, 0 % in frosted zone)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "see_through_hole_component",
+      "timestamp": "2026-12-11T15:19:05Z"
+    },
+    {
+      "stage": "synth_seg_guard",
+      "feature_id": "v24_p12:hole_count",
+      "action": "preserve",
+      "before": {
+        "components": 2
+      },
+      "after": {
+        "kept": 2,
+        "expected": 2
+      },
+      "reason": "hole count 2 matches the CAD prior (2 raw components)",
+      "sensor_name": "synthlab_v2_best_model_v2",
+      "blind_zone_triggered": false,
+      "approved_non_blind": false,
+      "param_name": "hole_count",
+      "timestamp": "2026-12-11T15:19:05Z"
+    }
+  ]
+}

@@ -1,0 +1,368 @@
+{
+ "schema": "photocad_studio.dwg_models/1",
+ "tessellator": "OCP BRepMesh_IncrementalMesh",
+ "linear_deflection_mm": 0.01,
+ "angular_deflection_rad": 0.1,
+ "parts": [
+  {
+   "part_id": "GD300-T-12.5",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/GD300-T-12.5.glb",
+    "bytes": 118540,
+    "sha256": "f5f157331e986fd4d8a5464d5ec4e4c963c4e152868ae68f57929560e0a17fbf"
+   },
+   "source_step": {
+    "file": "GD300-T-12.5.step",
+    "bytes": 70108,
+    "sha256": "f9ac9681d0d5371dda24c21009f2ef22b51c6e71aae69c33c0291e26bb7b19e3"
+   },
+   "solids": 1,
+   "brep_faces": 22,
+   "triangles": 2410,
+   "vertices": 2438,
+   "edge_segments_sharp": 1209,
+   "edge_segments_tangent": 10,
+   "bbox_mm": [
+    [
+     -55.0,
+     -33.0,
+     -0.0
+    ],
+    [
+     55.0,
+     33.0,
+     14.0
+    ]
+   ],
+   "size_mm": [
+    110.0,
+    66.0,
+    14.0
+   ],
+   "volume_mm3": 81788.59,
+   "surface_area_mm2": 17872.87,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.08
+  },
+  {
+   "part_id": "TLJ300-01-01-01",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-01.glb",
+    "bytes": 150480,
+    "sha256": "9462155780ac428dcf36279f37a0c8014c4bc851ae2368c5637fe935ec8bcd5b"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-01.step",
+    "bytes": 55562,
+    "sha256": "315d81d062d63d49b44fcf499fc80c6178e0eb6bad5a546379970da32a622c7e"
+   },
+   "solids": 1,
+   "brep_faces": 22,
+   "triangles": 3076,
+   "vertices": 3104,
+   "edge_segments_sharp": 1534,
+   "edge_segments_tangent": 18,
+   "bbox_mm": [
+    [
+     -50.0,
+     -20.0,
+     -0.0
+    ],
+    [
+     50.0,
+     20.0,
+     40.0
+    ]
+   ],
+   "size_mm": [
+    100.0,
+    40.0,
+    40.0
+   ],
+   "volume_mm3": 122563.81,
+   "surface_area_mm2": 24712.81,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.08
+  },
+  {
+   "part_id": "TLJ300-01-01-02",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-02.glb",
+    "bytes": 126756,
+    "sha256": "936faad02f67558e86b2a2f7a6b2cb491fda5e7866650aa62470ee7dd4f60bd2"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-02.step",
+    "bytes": 53946,
+    "sha256": "dbaf71dee70007ddca4199b1f25b8cfa19eb50233b7f1098ac9896b79e526eb5"
+   },
+   "solids": 1,
+   "brep_faces": 20,
+   "triangles": 2584,
+   "vertices": 2608,
+   "edge_segments_sharp": 1294,
+   "edge_segments_tangent": 10,
+   "bbox_mm": [
+    [
+     -44.0,
+     -15.0,
+     -0.0
+    ],
+    [
+     44.0,
+     15.0,
+     15.0
+    ]
+   ],
+   "size_mm": [
+    88.0,
+    30.0,
+    15.0
+   ],
+   "volume_mm3": 30878.94,
+   "surface_area_mm2": 9817.89,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.06
+  },
+  {
+   "part_id": "TLJ300-01-01-03",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-03.glb",
+    "bytes": 394648,
+    "sha256": "dc0aea51ee52eb22d553a5c8a8aa619430d5de856637b111a7282f1f2aa7013a"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-03.step",
+    "bytes": 125121,
+    "sha256": "71a9a88f1d195c6539696e87eb3ad4bd6deb45fcbcf456112e00cae1eb0e3914"
+   },
+   "solids": 1,
+   "brep_faces": 57,
+   "triangles": 8132,
+   "vertices": 8202,
+   "edge_segments_sharp": 4069,
+   "edge_segments_tangent": 32,
+   "bbox_mm": [
+    [
+     -75.0,
+     -44.0,
+     0.0
+    ],
+    [
+     75.0,
+     44.0,
+     30.0
+    ]
+   ],
+   "size_mm": [
+    150.0,
+    88.0,
+    30.0
+   ],
+   "volume_mm3": 243174.56,
+   "surface_area_mm2": 41851.63,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.17
+  },
+  {
+   "part_id": "TLJ300-01-01-04",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-04.glb",
+    "bytes": 369408,
+    "sha256": "f9fc5412fdb450c0bc11546a251335b4518320f655d7198c04461f17c326ea96"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-04.step",
+    "bytes": 169802,
+    "sha256": "e4fb2e092f70c19f43aa53fffda7bdb8345e8ee8655967d230ce8065d87b443a"
+   },
+   "solids": 1,
+   "brep_faces": 63,
+   "triangles": 7596,
+   "vertices": 7678,
+   "edge_segments_sharp": 3807,
+   "edge_segments_tangent": 32,
+   "bbox_mm": [
+    [
+     -70.0,
+     -75.0,
+     -0.0
+    ],
+    [
+     70.0,
+     75.0,
+     36.0
+    ]
+   ],
+   "size_mm": [
+    140.0,
+    150.0,
+    36.0
+   ],
+   "volume_mm3": 465454.8,
+   "surface_area_mm2": 74188.95,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.2
+  },
+  {
+   "part_id": "TLJ300-01-01-05",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-05.glb",
+    "bytes": 54208,
+    "sha256": "bc141a709f56d1a0c2087933590795835218093bb604ff5b936f4096af3c1a5b"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-05.step",
+    "bytes": 41500,
+    "sha256": "5ff0f50858cbe1a86eec7081d33d9d3f5da8b4160766ff6f19f9c4e5a160c7e6"
+   },
+   "solids": 1,
+   "brep_faces": 14,
+   "triangles": 1076,
+   "vertices": 1096,
+   "edge_segments_sharp": 544,
+   "edge_segments_tangent": 4,
+   "bbox_mm": [
+    [
+     -25.0,
+     -32.0,
+     -0.0
+    ],
+    [
+     25.0,
+     32.0,
+     12.0
+    ]
+   ],
+   "size_mm": [
+    50.0,
+    64.0,
+    12.0
+   ],
+   "volume_mm3": 37593.4,
+   "surface_area_mm2": 9321.32,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.04
+  },
+  {
+   "part_id": "TLJ300-01-01-07M1",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-07M1.glb",
+    "bytes": 158216,
+    "sha256": "1d7de63ff314b8a8f2fb065d3396a80e2e6321b54e946a083686b7dd0dab8a07"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-07M1.step",
+    "bytes": 77789,
+    "sha256": "c51abf2199e6f49b1254d9f60aeb6367d22db601e3187f7f5ff9e6705915d11d"
+   },
+   "solids": 1,
+   "brep_faces": 32,
+   "triangles": 3522,
+   "vertices": 3270,
+   "edge_segments_sharp": 1465,
+   "edge_segments_tangent": 15,
+   "bbox_mm": [
+    [
+     -0.0,
+     -12.5,
+     -12.5
+    ],
+    [
+     180.0,
+     12.5,
+     12.5
+    ]
+   ],
+   "size_mm": [
+    180.0,
+    25.0,
+    25.0
+   ],
+   "volume_mm3": 42698.64,
+   "surface_area_mm2": 10761.49,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.08
+  },
+  {
+   "part_id": "TLJ300-01-01-08-01",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-08-01.glb",
+    "bytes": 441160,
+    "sha256": "ffa65ce6bd4b463ba2657bb3bcc096a03393110da4ecdd3013667d3d03a09200"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-08-01.step",
+    "bytes": 194443,
+    "sha256": "23f165a8802d42eea1ce3b64f63d0f57eb0a97e31da0761563a5697752488e5c"
+   },
+   "solids": 1,
+   "brep_faces": 82,
+   "triangles": 9060,
+   "vertices": 9184,
+   "edge_segments_sharp": 4540,
+   "edge_segments_tangent": 52,
+   "bbox_mm": [
+    [
+     -115.0,
+     -120.0,
+     -0.0
+    ],
+    [
+     115.0,
+     120.0,
+     60.0
+    ]
+   ],
+   "size_mm": [
+    230.0,
+    240.0,
+    60.0
+   ],
+   "volume_mm3": 1896697.49,
+   "surface_area_mm2": 165372.19,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.28
+  },
+  {
+   "part_id": "TLJ300-01-01-08-02",
+   "glb": {
+    "path": "/demo/dwg_pack1/models/TLJ300-01-01-08-02.glb",
+    "bytes": 135544,
+    "sha256": "161ac6e6e40df66162a95a73d44b55b8298b5427017775d8e28195e345ed730c"
+   },
+   "source_step": {
+    "file": "TLJ300-01-01-08-02.step",
+    "bytes": 66985,
+    "sha256": "bebb920c0e6fec051184610d52bf39e8dff44b41cc58d4e1664381aa04c0c680"
+   },
+   "solids": 1,
+   "brep_faces": 24,
+   "triangles": 2764,
+   "vertices": 2792,
+   "edge_segments_sharp": 1384,
+   "edge_segments_tangent": 12,
+   "bbox_mm": [
+    [
+     -21.0,
+     -70.0,
+     -0.0
+    ],
+    [
+     21.0,
+     70.0,
+     14.0
+    ]
+   ],
+   "size_mm": [
+    42.0,
+    140.0,
+    14.0
+   ],
+   "volume_mm3": 65029.54,
+   "surface_area_mm2": 16877.75,
+   "axes": "SolidWorks / STEP frame, Y up, mm (identical to glTF axes; not recentred)",
+   "elapsed_s": 0.08
+  }
+ ]
+}

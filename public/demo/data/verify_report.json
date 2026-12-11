@@ -1,0 +1,2893 @@
+{
+  "schema_version": "photo-defect-report/1.0",
+  "created_at": "2026-12-11T05:28:29+00:00",
+  "step_path": "E:/DWG-2D-3D-cache/photocad_phase0_fable/RELEASE_v0.3_u50_client_ready/deliver/ykk_u50_v2-creo12_4.stp",
+  "photos_dir": "E:/DWG-2D-3D-runs/stage2-demo-v1-selftest/UNVERIFIED_run14_v2_hd/u50_v2_photos",
+  "spec_path": "E:/DWG-2D-3D-cache/photocad_phase0_fable/RELEASE_v0.3_u50_client_ready/deliver/stage2_coldstart.spec.json",
+  "mode": "full",
+  "overall_status": "PASS",
+  "vlm_audit_status": "WARN",
+  "summary": {
+    "open_p0": 0,
+    "open_p1": 4,
+    "open_p2": 2,
+    "open_info": 7,
+    "not_evaluable": 0,
+    "false_positive_overridden": 1,
+    "total_defects": 14,
+    "total_elapsed_s": 80.6978,
+    "overall_status": "PASS",
+    "vlm_audit_status": "WARN"
+  },
+  "tracks": {
+    "INTAKE": {
+      "track": "INTAKE",
+      "status": "WARN",
+      "elapsed_s": 0.6554,
+      "metrics": {
+        "photos_dir": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos",
+        "photo_count": 4,
+        "counts": {
+          "accept": 2,
+          "accept_with_warn": 1,
+          "reject": 1
+        },
+        "has_back_view": false,
+        "decisions": {
+          "金属_侧面_底板V2.jpg": "ACCEPT",
+          "金属_斜视_底板V2_手机对焦准.jpg": "ACCEPT_WITH_WARN",
+          "金属_斜视_底板V2_相机对焦不准.jpg": "REJECT",
+          "金属_正面_底板V2.jpg": "ACCEPT"
+        },
+        "accepted_files": [
+          "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+          "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+          "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg"
+        ],
+        "rejected_files": [
+          "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+        ],
+        "photos": [
+          {
+            "file": "金属_侧面_底板V2.jpg",
+            "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+            "readable": true,
+            "view_hint": "side",
+            "width_px": 3504,
+            "height_px": 2336,
+            "long_edge_px": 3504,
+            "short_edge_px": 2336,
+            "file_size_bytes": 1238231,
+            "bpp": 1.2102,
+            "exif": {
+              "make": "Canon",
+              "model": "Canon EOS 30D",
+              "focal_length_mm": 60.0,
+              "f_number": 4.0,
+              "exposure_time_s": 0.01667,
+              "iso": 400,
+              "flash_code": 25,
+              "flash_fired": true,
+              "orientation": 1
+            },
+            "laplacian_full_scaled": 30.85,
+            "laplacian_full_orig": 10.88,
+            "full_overexposed_all_pct": 0.0,
+            "full_overexposed_any_pct": 0.0,
+            "full_underexposed_pct": 0.0,
+            "board": {
+              "detected": true,
+              "kind": "aruco_charuco",
+              "aruco_count": 19,
+              "aruco_dict": "DICT_4X4_1000",
+              "tilt_deg": 1.3,
+              "tilt_persp_deg": 1.3,
+              "tilt_uv_deg": 9.75,
+              "px_per_mm": 64.94,
+              "board_lap_var": 37.36,
+              "inner_roi_xyxy": [
+                785,
+                695,
+                2666,
+                1904
+              ]
+            },
+            "part": {
+              "found": true,
+              "reliable": true,
+              "minor_over_major": 0.1582,
+              "area_frac": 0.1101,
+              "rectangularity": 0.7272,
+              "touches_roi_edge": false,
+              "lap_part_scaled": 68.53,
+              "lap_part_orig": 14.4,
+              "part_overexposed_all_pct": 0.0,
+              "part_overexposed_any_pct": 0.02,
+              "part_underexposed_pct": 0.0
+            },
+            "decision": "ACCEPT",
+            "reject_reasons": [],
+            "warn_reasons": [],
+            "info_notes": [
+              "side shallow-DOF soft focus (lap_full=30.9, lap_part=68.5, lap_board=37.4; acceptable for side silhouette, recommend f/8-f/11 for sharper edge)"
+            ]
+          },
+          {
+            "file": "金属_斜视_底板V2_手机对焦准.jpg",
+            "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+            "readable": true,
+            "view_hint": "oblique",
+            "width_px": 4096,
+            "height_px": 3072,
+            "long_edge_px": 4096,
+            "short_edge_px": 3072,
+            "file_size_bytes": 5748086,
+            "bpp": 3.6545,
+            "exif": {
+              "make": null,
+              "model": null,
+              "focal_length_mm": null,
+              "f_number": null,
+              "exposure_time_s": null,
+              "iso": null,
+              "flash_code": null,
+              "flash_fired": null,
+              "orientation": 0
+            },
+            "laplacian_full_scaled": 512.94,
+            "laplacian_full_orig": 173.39,
+            "full_overexposed_all_pct": 0.29,
+            "full_overexposed_any_pct": 0.51,
+            "full_underexposed_pct": 0.0,
+            "board": {
+              "detected": true,
+              "kind": "aruco_charuco",
+              "aruco_count": 33,
+              "aruco_dict": "DICT_4X4_1000",
+              "tilt_deg": 29.66,
+              "tilt_persp_deg": 19.25,
+              "tilt_uv_deg": 34.12,
+              "px_per_mm": 74.43,
+              "board_lap_var": 235.03,
+              "inner_roi_xyxy": [
+                983,
+                1027,
+                3079,
+                2256
+              ]
+            },
+            "part": {
+              "found": true,
+              "reliable": true,
+              "minor_over_major": 0.5608,
+              "area_frac": 0.1189,
+              "rectangularity": 0.5349,
+              "touches_roi_edge": false,
+              "lap_part_scaled": 2087.01,
+              "lap_part_orig": 388.81,
+              "part_overexposed_all_pct": 11.4,
+              "part_overexposed_any_pct": 21.47,
+              "part_underexposed_pct": 0.0
+            },
+            "decision": "ACCEPT_WITH_WARN",
+            "reject_reasons": [],
+            "warn_reasons": [
+              "highlight_overexposure (part_rgb>=250: any=21.5%, all=11.4% > 10%)"
+            ],
+            "info_notes": []
+          },
+          {
+            "file": "金属_斜视_底板V2_相机对焦不准.jpg",
+            "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg",
+            "readable": true,
+            "view_hint": "oblique",
+            "width_px": 3504,
+            "height_px": 2336,
+            "long_edge_px": 3504,
+            "short_edge_px": 2336,
+            "file_size_bytes": 2026276,
+            "bpp": 1.9804,
+            "exif": {
+              "make": "Canon",
+              "model": "Canon EOS 30D",
+              "focal_length_mm": 60.0,
+              "f_number": 2.8,
+              "exposure_time_s": 0.01667,
+              "iso": 100,
+              "flash_code": 16,
+              "flash_fired": false,
+              "orientation": 1
+            },
+            "laplacian_full_scaled": 33.32,
+            "laplacian_full_orig": 7.87,
+            "full_overexposed_all_pct": 0.15,
+            "full_overexposed_any_pct": 0.26,
+            "full_underexposed_pct": 4.08,
+            "board": {
+              "detected": true,
+              "kind": "aruco_charuco",
+              "aruco_count": 19,
+              "aruco_dict": "DICT_4X4_1000",
+              "tilt_deg": 2.16,
+              "tilt_persp_deg": 2.16,
+              "tilt_uv_deg": 12.15,
+              "px_per_mm": 63.8,
+              "board_lap_var": 16.39,
+              "inner_roi_xyxy": [
+                1075,
+                429,
+                3025,
+                1723
+              ]
+            },
+            "part": {
+              "found": true,
+              "reliable": true,
+              "minor_over_major": 0.2767,
+              "area_frac": 0.1287,
+              "rectangularity": 0.5449,
+              "touches_roi_edge": false,
+              "lap_part_scaled": 475.06,
+              "lap_part_orig": 41.85,
+              "part_overexposed_all_pct": 3.68,
+              "part_overexposed_any_pct": 5.84,
+              "part_underexposed_pct": 0.0
+            },
+            "decision": "REJECT",
+            "reject_reasons": [
+              "fake_oblique (board_tilt=2.16deg < 5.0deg; part propped on flat board instead of tilting camera)",
+              "severe_defocus (lap_full=33.3, lap_orig=7.9, lap_board=16.4)"
+            ],
+            "warn_reasons": [],
+            "info_notes": []
+          },
+          {
+            "file": "金属_正面_底板V2.jpg",
+            "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+            "readable": true,
+            "view_hint": "front",
+            "width_px": 2336,
+            "height_px": 3504,
+            "long_edge_px": 3504,
+            "short_edge_px": 2336,
+            "file_size_bytes": 1680817,
+            "bpp": 1.6428,
+            "exif": {
+              "make": "Canon",
+              "model": "Canon EOS 30D",
+              "focal_length_mm": 60.0,
+              "f_number": 4.0,
+              "exposure_time_s": 0.01667,
+              "iso": 400,
+              "flash_code": 25,
+              "flash_fired": true,
+              "orientation": 6
+            },
+            "laplacian_full_scaled": 656.67,
+            "laplacian_full_orig": 73.31,
+            "full_overexposed_all_pct": 0.0,
+            "full_overexposed_any_pct": 0.01,
+            "full_underexposed_pct": 0.0,
+            "board": {
+              "detected": true,
+              "kind": "aruco_charuco",
+              "aruco_count": 20,
+              "aruco_dict": "DICT_4X4_1000",
+              "tilt_deg": 1.73,
+              "tilt_persp_deg": 1.73,
+              "tilt_uv_deg": 5.98,
+              "px_per_mm": 67.63,
+              "board_lap_var": 368.99,
+              "inner_roi_xyxy": [
+                415,
+                841,
+                1670,
+                2368
+              ]
+            },
+            "part": {
+              "found": true,
+              "reliable": false,
+              "minor_over_major": 0.775,
+              "area_frac": 0.249,
+              "rectangularity": 0.4516,
+              "touches_roi_edge": false,
+              "lap_part_scaled": 2522.33,
+              "lap_part_orig": 221.4,
+              "part_overexposed_all_pct": 0.04,
+              "part_overexposed_any_pct": 0.32,
+              "part_underexposed_pct": 0.0
+            },
+            "decision": "ACCEPT",
+            "reject_reasons": [],
+            "warn_reasons": [],
+            "info_notes": []
+          }
+        ],
+        "precheck_mode": "auto_filtered_rejected_photos",
+        "excluded_from_downstream": [
+          "金属_斜视_底板V2_相机对焦不准.jpg"
+        ]
+      },
+      "defects": [
+        {
+          "defect_id": "INTAKE-SOFT-FOCUS-01",
+          "signature": "intake::side_soft_focus::金属_侧面_底板V2.jpg",
+          "severity": "INFO",
+          "source_tracks": [
+            "INTAKE"
+          ],
+          "zone_or_feature": "金属_侧面_底板V2.jpg",
+          "measured_vs_expected": "金属_侧面_底板V2.jpg: side shallow-DOF soft focus (lap_full=30.9, lap_part=68.5, lap_board=37.4; acceptable for side silhouette, recommend f/8-f/11 for sharper edge)",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Optional: stop down aperture to f/8-f/11 for deeper macro DOF",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "INTAKE-OVEREXPOSED-02",
+          "signature": "intake::highlight_overexposure::金属_斜视_底板V2_手机对焦准.jpg",
+          "severity": "P1",
+          "source_tracks": [
+            "INTAKE"
+          ],
+          "zone_or_feature": "金属_斜视_底板V2_手机对焦准.jpg",
+          "measured_vs_expected": "金属_斜视_底板V2_手机对焦准.jpg specular highlight overexposure > 10% (part RGB>=250 any=21.5%, all=11.4%; full all=0.3%)",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Use diffused lighting / lower EV so part RGB>=250 ratio <= 10%",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "INTAKE-FAKE-OBLIQUE",
+          "signature": "intake::fake_oblique::金属_斜视_底板V2_相机对焦不准.jpg",
+          "severity": "INFO",
+          "source_tracks": [
+            "INTAKE"
+          ],
+          "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+          "measured_vs_expected": "[AUTO-FILTERED BY INTAKE PRE-CHECK] 金属_斜视_底板V2_相机对焦不准.jpg declared/observed as oblique but ChArUco board tilt=2.16 deg (< 5.0 deg); propped-up fake oblique breaks camera pose & scale calibration",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Re-shoot true oblique view with camera tilted 20-45 deg relative to flat board (part lying flat)",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "INTAKE-DEFOCUS-03",
+          "signature": "intake::severe_defocus::金属_斜视_底板V2_相机对焦不准.jpg",
+          "severity": "INFO",
+          "source_tracks": [
+            "INTAKE"
+          ],
+          "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+          "measured_vs_expected": "[AUTO-FILTERED BY INTAKE PRE-CHECK] 金属_斜视_底板V2_相机对焦不准.jpg severely out of focus (lap_full_scaled=33.3, lap_full_orig=7.9, lap_board=16.4); unusable for relief/geometry audit",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Re-shoot in sharp focus (lap_board >= 80 and lap_full_scaled >= 50)",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "INTAKE-MISSING-BACK",
+          "signature": "intake::missing_back_view",
+          "severity": "INFO",
+          "source_tracks": [
+            "INTAKE"
+          ],
+          "zone_or_feature": "photo_package",
+          "measured_vs_expected": "No back-face photo detected in package; back-side relief/chirality remains a blind zone for downstream verification (non-blocking INFO).",
+          "evidence_images": [],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Optional: add a back-face photo (*_背面_* / *_back_*) to close back-side blind zone",
+          "step_verified": null,
+          "status": "OPEN"
+        }
+      ],
+      "artifacts": {
+        "intake_gate_json": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\intake\\intake_gate_report.json"
+      }
+    },
+    "T0": {
+      "track": "T0",
+      "status": "PASS",
+      "elapsed_s": 4.1999,
+      "metrics": {
+        "solid_count": 1,
+        "bbox": {
+          "L_mm": 21.6,
+          "W_mm": 8.0,
+          "T_mm": 2.25,
+          "axis_mapping": {
+            "u_long": "Y",
+            "v_width": "X",
+            "w_thick": "Z"
+          },
+          "raw_mins": [
+            -4.0,
+            0.0,
+            -0.0
+          ],
+          "raw_maxs": [
+            4.0,
+            21.6,
+            2.25
+          ]
+        },
+        "brep": {
+          "is_valid": true,
+          "watertight": true,
+          "shell_count": 1,
+          "open_shells": 0,
+          "face_count": 570,
+          "edge_count": 1380,
+          "free_edges": 0,
+          "non_manifold_edges": 0,
+          "volume_mm3": 142.452,
+          "surface_area_mm2": 340.8716,
+          "dihedral_audit": {
+            "measured_edges": 1380,
+            "max_deg": 95.19,
+            "p95_deg": 89.0,
+            "sharp_ge_60": 266,
+            "sharp_ge_90": 4,
+            "razor_ge_120": 0,
+            "knife_ge_155": 0
+          },
+          "symmetry": {
+            "global": {
+              "total_faces": 570,
+              "left_faces": 261,
+              "right_faces": 261,
+              "center_faces": 48,
+              "left_area_mm2": 126.1428,
+              "right_area_mm2": 126.0017,
+              "area_diff_pct": 0.1119,
+              "unmatched_faces": 126,
+              "sliver_faces_lt_002mm2": 208,
+              "is_symmetric": false
+            },
+            "tail": {
+              "total_faces": 110,
+              "left_faces": 50,
+              "right_faces": 50,
+              "center_faces": 10,
+              "left_area_mm2": 14.6461,
+              "right_area_mm2": 14.6461,
+              "area_diff_pct": 0.0,
+              "unmatched_faces": 0,
+              "sliver_faces_lt_002mm2": 50,
+              "is_symmetric": true
+            },
+            "body": {
+              "total_faces": 312,
+              "left_faces": 143,
+              "right_faces": 143,
+              "center_faces": 26,
+              "left_area_mm2": 104.667,
+              "right_area_mm2": 104.5259,
+              "area_diff_pct": 0.1348,
+              "unmatched_faces": 126,
+              "sliver_faces_lt_002mm2": 98,
+              "is_symmetric": false
+            },
+            "head": {
+              "total_faces": 148,
+              "left_faces": 68,
+              "right_faces": 68,
+              "center_faces": 12,
+              "left_area_mm2": 6.8297,
+              "right_area_mm2": 6.8297,
+              "area_diff_pct": 0.0,
+              "unmatched_faces": 0,
+              "sliver_faces_lt_002mm2": 60,
+              "is_symmetric": true
+            },
+            "front_back_area_diff_pct": 0.0111,
+            "front_back_symmetric": true
+          }
+        },
+        "through_holes": [
+          {
+            "u_center_mm": 3.408,
+            "v_center_mm": 0.0,
+            "u_span_mm": [
+              1.047,
+              5.587
+            ],
+            "v_span_mm": [
+              -2.5,
+              2.5
+            ],
+            "area_mm2": 21.296
+          },
+          {
+            "u_center_mm": 17.72,
+            "v_center_mm": 0.0,
+            "u_span_mm": [
+              14.367,
+              20.952
+            ],
+            "v_span_mm": [
+              -2.0,
+              2.0
+            ],
+            "area_mm2": 24.666
+          }
+        ],
+        "hole_flank_audit": {
+          "flank_offset_mm": [
+            0.12,
+            0.48
+          ],
+          "step_span_mm": 0.25,
+          "step_threshold_mm": 0.08,
+          "holes_checked": 2,
+          "suspended_step_count": 0,
+          "holes": [
+            {
+              "hole_id": "H01",
+              "u_span_mm": [
+                1.047,
+                5.587
+              ],
+              "v_span_mm": [
+                -2.5,
+                2.5
+              ],
+              "straight_columns": 71,
+              "sides": {
+                "left": {
+                  "samples": 71,
+                  "u_checked_mm": [
+                    1.696,
+                    5.188
+                  ],
+                  "max_dz_025mm": 0.0,
+                  "at_u_mm": 1.696,
+                  "med_dz_025mm": 0.0,
+                  "bg_dz_025mm": 0.0,
+                  "d2_peak_mm": 0.0,
+                  "suspended_step_detected": false
+                },
+                "right": {
+                  "samples": 71,
+                  "u_checked_mm": [
+                    1.696,
+                    5.188
+                  ],
+                  "max_dz_025mm": 0.0,
+                  "at_u_mm": 1.696,
+                  "med_dz_025mm": 0.0,
+                  "bg_dz_025mm": 0.0,
+                  "d2_peak_mm": 0.0,
+                  "suspended_step_detected": false
+                }
+              },
+              "suspended_step_detected": false
+            },
+            {
+              "hole_id": "H02",
+              "u_span_mm": [
+                14.367,
+                20.952
+              ],
+              "v_span_mm": [
+                -2.0,
+                2.0
+              ],
+              "straight_columns": 104,
+              "sides": {
+                "left": {
+                  "samples": 104,
+                  "u_checked_mm": [
+                    15.315,
+                    20.503
+                  ],
+                  "max_dz_025mm": 0.0155,
+                  "at_u_mm": 15.589,
+                  "med_dz_025mm": 0.0155,
+                  "bg_dz_025mm": 0.0207,
+                  "d2_peak_mm": 0.0106,
+                  "suspended_step_detected": false
+                },
+                "right": {
+                  "samples": 104,
+                  "u_checked_mm": [
+                    15.315,
+                    20.503
+                  ],
+                  "max_dz_025mm": 0.0155,
+                  "at_u_mm": 15.888,
+                  "med_dz_025mm": 0.0155,
+                  "bg_dz_025mm": 0.0155,
+                  "d2_peak_mm": 0.0,
+                  "suspended_step_detected": false
+                }
+              },
+              "suspended_step_detected": false
+            }
+          ]
+        },
+        "longitudinal_profile": {
+          "zones_mm": {
+            "tail_max_T_mm": 2.25,
+            "tail_center_T_mm": 2.25,
+            "body_rail_T_mm": 1.85,
+            "body_outer_T_mm": 1.85,
+            "tail_step_above_rail_mm": 0.4,
+            "char_zone_max_T_mm": 1.85,
+            "recess_center_T_mm": 1.269,
+            "head_median_T_mm": 0.7982,
+            "head_tip_T_mm": 0.6826,
+            "head_std_T_mm": 0.103,
+            "body_rail_z_top_canonical_mm": 0.925,
+            "body_rail_z_top_raw_mm": 2.05
+          },
+          "stations": [
+            {
+              "u_mm": 0.8,
+              "T_outer_mm": 2.25,
+              "T_center_mm": 2.25,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 1.7,
+              "T_outer_mm": 1.85,
+              "T_center_mm": null,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 2.59,
+              "T_outer_mm": 1.85,
+              "T_center_mm": null,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 3.49,
+              "T_outer_mm": 1.85,
+              "T_center_mm": null,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 4.44,
+              "T_outer_mm": 1.85,
+              "T_center_mm": null,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 5.34,
+              "T_outer_mm": 1.85,
+              "T_center_mm": null,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 6.24,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 7.13,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 8.03,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 8.98,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 9.88,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 10.78,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 11.67,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 12.57,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.269,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 13.52,
+              "T_outer_mm": 1.85,
+              "T_center_mm": 1.429,
+              "T_rail_mm": 1.85
+            },
+            {
+              "u_mm": 14.42,
+              "T_outer_mm": 1.644,
+              "T_center_mm": 1.415,
+              "T_rail_mm": 1.644
+            },
+            {
+              "u_mm": 15.31,
+              "T_outer_mm": 1.371,
+              "T_center_mm": null,
+              "T_rail_mm": 1.371
+            },
+            {
+              "u_mm": 16.21,
+              "T_outer_mm": 1.256,
+              "T_center_mm": null,
+              "T_rail_mm": 1.256
+            },
+            {
+              "u_mm": 17.11,
+              "T_outer_mm": 1.144,
+              "T_center_mm": null,
+              "T_rail_mm": 1.144
+            },
+            {
+              "u_mm": 18.06,
+              "T_outer_mm": 1.027,
+              "T_center_mm": null,
+              "T_rail_mm": 1.027
+            },
+            {
+              "u_mm": 18.96,
+              "T_outer_mm": 0.916,
+              "T_center_mm": null,
+              "T_rail_mm": 0.916
+            },
+            {
+              "u_mm": 19.85,
+              "T_outer_mm": 0.804,
+              "T_center_mm": null,
+              "T_rail_mm": 0.804
+            },
+            {
+              "u_mm": 20.75,
+              "T_outer_mm": 0.694,
+              "T_center_mm": null,
+              "T_rail_mm": 0.693
+            }
+          ]
+        },
+        "logo_analysis": {
+          "source": "spec",
+          "top_face": {
+            "box_uv": [
+              6.026,
+              -1.885,
+              8.136,
+              1.907
+            ],
+            "status": "ok",
+            "z_floor_canonical_mm": 0.7145,
+            "z_floor_raw_mm": 1.8395,
+            "z_rail_ref_canonical_mm": 0.925,
+            "z_rail_ref_raw_mm": 2.05,
+            "polarity_summary": "recessed",
+            "raised_island_count": 0,
+            "recessed_island_count": 3,
+            "max_delta_z_vs_rail_mm": -0.3705,
+            "any_protrudes_above_rail": false,
+            "islands": [
+              {
+                "island_id": 1,
+                "polarity": "recessed",
+                "area_mm2": 3.043,
+                "centroid_uv": [
+                  7.0,
+                  -0.799
+                ],
+                "bbox_uv": [
+                  6.036,
+                  -1.85,
+                  8.081,
+                  0.55
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": 1.6795,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              },
+              {
+                "island_id": 2,
+                "polarity": "recessed",
+                "area_mm2": 0.9329,
+                "centroid_uv": [
+                  7.138,
+                  0.967
+                ],
+                "bbox_uv": [
+                  6.036,
+                  0.25,
+                  8.131,
+                  1.4
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": 1.6795,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              },
+              {
+                "island_id": 3,
+                "polarity": "recessed",
+                "area_mm2": 0.3941,
+                "centroid_uv": [
+                  7.084,
+                  1.732
+                ],
+                "bbox_uv": [
+                  6.435,
+                  1.55,
+                  7.732,
+                  1.9
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": 1.6795,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              }
+            ]
+          },
+          "bottom_face": {
+            "box_uv": [
+              6.026,
+              -1.885,
+              8.136,
+              1.907
+            ],
+            "status": "ok",
+            "z_floor_canonical_mm": 0.7145,
+            "z_floor_raw_mm": -0.4105,
+            "z_rail_ref_canonical_mm": 0.925,
+            "z_rail_ref_raw_mm": -0.2,
+            "polarity_summary": "recessed",
+            "raised_island_count": 0,
+            "recessed_island_count": 3,
+            "max_delta_z_vs_rail_mm": -0.3705,
+            "any_protrudes_above_rail": false,
+            "islands": [
+              {
+                "island_id": 1,
+                "polarity": "recessed",
+                "area_mm2": 0.3592,
+                "centroid_uv": [
+                  7.093,
+                  -1.725
+                ],
+                "bbox_uv": [
+                  6.485,
+                  -1.85,
+                  7.732,
+                  -1.6
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": -0.5705,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              },
+              {
+                "island_id": 2,
+                "polarity": "recessed",
+                "area_mm2": 0.8356,
+                "centroid_uv": [
+                  7.113,
+                  -0.976
+                ],
+                "bbox_uv": [
+                  6.036,
+                  -1.35,
+                  8.131,
+                  -0.25
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": -0.5705,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              },
+              {
+                "island_id": 3,
+                "polarity": "recessed",
+                "area_mm2": 3.0056,
+                "centroid_uv": [
+                  7.006,
+                  0.803
+                ],
+                "bbox_uv": [
+                  6.086,
+                  -0.55,
+                  8.081,
+                  1.85
+                ],
+                "z_peak_canonical_mm": 0.5545,
+                "z_peak_raw_mm": -0.5705,
+                "delta_z_vs_floor_mm": -0.16,
+                "delta_z_vs_rail_mm": -0.3705,
+                "protrudes_above_rail": false
+              }
+            ]
+          }
+        },
+        "spec_checks": {
+          "length_diff_mm": -0.035,
+          "width_diff_mm": -0.0192,
+          "tail_boss_expected_T_mm": 2.2466,
+          "tail_boss_measured_T_mm": 2.25,
+          "tail_boss_diff_mm": 0.0034,
+          "tail_step_above_rail_mm": 0.4,
+          "head_tip_diff_mm": 0.0542,
+          "through_holes_expected": 2,
+          "through_holes_measured": 2,
+          "logo_polarity_expected": "recessed",
+          "logo_polarity_measured": "recessed"
+        },
+        "photo_checks": {
+          "status": "ok",
+          "photo_count": 3,
+          "excluded_photo_count": 1,
+          "low_res_count": 0,
+          "board_masked_count": 2,
+          "unreliable_board_segmentation_count": 1,
+          "step_W_over_L": 0.3704,
+          "step_T_over_L": 0.1042,
+          "photos": [
+            {
+              "file": "金属_侧面_底板V2.jpg",
+              "width_px": 3504,
+              "height_px": 2336,
+              "view_hint": "side",
+              "board_detected": true,
+              "board_kind": "aruco_charuco",
+              "aruco_count": 19,
+              "inner_roi_xyxy": [
+                785,
+                695,
+                2666,
+                1904
+              ],
+              "part_segmentation_reliable": true,
+              "silhouette_minor_over_major": 0.1582
+            },
+            {
+              "file": "金属_斜视_底板V2_手机对焦准.jpg",
+              "width_px": 4096,
+              "height_px": 3072,
+              "view_hint": "oblique"
+            },
+            {
+              "file": "金属_正面_底板V2.jpg",
+              "width_px": 2336,
+              "height_px": 3504,
+              "view_hint": "front",
+              "board_detected": true,
+              "board_kind": "aruco_charuco",
+              "aruco_count": 20,
+              "inner_roi_xyxy": [
+                415,
+                841,
+                1670,
+                2368
+              ],
+              "part_segmentation_reliable": false,
+              "silhouette_minor_over_major": 0.775
+            }
+          ],
+          "photo_side_T_over_L": 0.1582,
+          "side_aspect_err_pct": 34.16,
+          "side_aspect_source": "board_inner_roi"
+        }
+      },
+      "defects": [
+        {
+          "defect_id": "T0-PHOTO-BOARD-SEG-INFO",
+          "signature": "input_photos::board_segmentation_deferred",
+          "severity": "INFO",
+          "source_tracks": [
+            "T0"
+          ],
+          "zone_or_feature": "input_photos",
+          "measured_vs_expected": "1 ChArUco board photo(s) (金属_正面_底板V2.jpg) had tape/holder clutter inside inner gray window; aspect gate deferred to Track 1 overlay (non-blocking INFO)",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Verify silhouette alignment via Track 1 same-pose overlay",
+          "step_verified": null,
+          "status": "OPEN"
+        }
+      ],
+      "artifacts": {
+        "track0_metrics_json": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track0\\track0_geom_metrics.json"
+      }
+    },
+    "T1": {
+      "track": "T1",
+      "status": "WARN",
+      "elapsed_s": 69.318,
+      "metrics": {
+        "bbox": {
+          "xlen_mm": 8.0,
+          "ylen_mm": 21.596,
+          "zlen_mm": 2.25
+        },
+        "mesh": {
+          "n_faces": 570,
+          "n_verts": 60867,
+          "n_tris": 95236,
+          "analytical_normal_ratio": 1.0,
+          "linear_deflection": 0.01,
+          "angular_deflection": 0.12
+        },
+        "feature_centers_mm": {
+          "y_end_a": 2.16,
+          "y_end_b": 17.516,
+          "y_center": 9.779
+        },
+        "vlm_called": true,
+        "longitudinal_thickness_mm": {
+          "end_a_max_mm": 2.25,
+          "q1_wall_mm": 1.85,
+          "mid_band_a_mm": 1.85,
+          "mid_band_b_mm": 1.85,
+          "end_b_mm": 0.804
+        },
+        "front_light_estimation": {
+          "key_dir_cam": [
+            -0.3077,
+            -0.7629,
+            0.5686
+          ],
+          "ambient": 0.229,
+          "gain": 0.0878,
+          "r2": 0.0185,
+          "n_pixels": 186237,
+          "fallback_used": false
+        },
+        "front_alignment": {
+          "rotation_deg": -179.09,
+          "scale": 0.6944,
+          "internal_overlap": 0.9166
+        },
+        "photo_reverse_audit": {
+          "snr_threshold": 2.2,
+          "cad_flat_threshold_mm": 0.035,
+          "prev_present_threshold_mm": 0.06,
+          "has_prev_best": true,
+          "corridors": {
+            "head_ears": {
+              "label": "Head Outer Wings / Ears (u in [0.85L, 0.98L])",
+              "u_frac_range": [
+                0.85,
+                0.98
+              ],
+              "photo_step_snr": 4.428,
+              "photo_detail": {
+                "valid": true,
+                "photo_step_snr": 4.428,
+                "max_step_bilat": 28.21,
+                "max_step_sym": 38.39,
+                "step_left_at_peak": 42.19,
+                "step_right_at_peak": 28.21,
+                "noise_floor": 6.37,
+                "peak_radial_mm": [
+                  2.88,
+                  3.22
+                ]
+              },
+              "cad_delta_z_mm": 0.12,
+              "cad_detail": {
+                "delta_z_mm": 0.12,
+                "median_mm": 0.12,
+                "max_mm": 0.1274,
+                "columns": 56
+              },
+              "prev_cad_delta_z_mm": 0.12,
+              "verdict": "OK"
+            },
+            "neck_rail_head_trans": {
+              "label": "Neck Rail-Head Transition (u in [0.58L, 0.72L])",
+              "u_frac_range": [
+                0.58,
+                0.72
+              ],
+              "photo_step_snr": 8.168,
+              "photo_detail": {
+                "valid": true,
+                "photo_step_snr": 8.168,
+                "max_step_bilat": 25.29,
+                "max_step_sym": 30.29,
+                "step_left_at_peak": 25.29,
+                "step_right_at_peak": 26.67,
+                "noise_floor": 3.1,
+                "peak_radial_mm": [
+                  2.53,
+                  2.88
+                ]
+              },
+              "cad_delta_z_mm": 0.2105,
+              "cad_detail": {
+                "delta_z_mm": 0.2105,
+                "median_mm": 0.1661,
+                "max_mm": 0.2905,
+                "columns": 60
+              },
+              "prev_cad_delta_z_mm": 0.2,
+              "verdict": "OK"
+            }
+          },
+          "defect_count": 0
+        },
+        "prev_vs_curr_regression_ab": {
+          "ok": true,
+          "path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg",
+          "max_abs_dz_mm": 0.8409,
+          "p99_abs_dz_mm": 0.0905,
+          "max_pos_dz_mm": 0.1303,
+          "min_neg_dz_mm": -0.8409,
+          "changed_area_ge_003mm_pct": 3.09,
+          "vlim_mm": 0.2
+        },
+        "side_envelope_comparison": {
+          "mae_mm": 0.5221,
+          "max_abs_mm": 2.6563
+        },
+        "cpu_render_elapsed_s": 19.945,
+        "vlm_profile": "staging_qwen4_cloud",
+        "vlm_model": "qwen4-max",
+        "vlm_image_count": 9,
+        "vlm_meta": {
+          "vlm_elapsed_s": 49.167,
+          "usage": {
+            "prompt_tokens": 9657,
+            "total_tokens": 13860,
+            "completion_tokens": 4203,
+            "prompt_tokens_details": {
+              "cached_tokens": 0,
+              "image_tokens": 8338,
+              "text_tokens": 1319
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 2257
+            }
+          },
+          "endpoint": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions"
+        },
+        "vlm_slot_verdicts": {
+          "slot1_silhouette_contour": "PASS with minor note. Same-pose green contour overlay (img 7) tracks the real outer silhouette closely: End-A V-taper tail bar and End-B flared head ears both present, bilateral symmetry preserved. BBox 21.60 x 8.00 mm consistent across views. Only sub-0.2 mm ear-tip deviation visible in dZ inset (see V02).",
+          "slot2_through_holes": "PASS. Upper rounded-rectangle hole and lower V-bottom trapezoid hole match real photo cyan overlay (img 7); corner radii and inner walls clean in >=3x raking macros (imgs 3-4), no residual spikes or burrs. Lower-hole V apex reproduced. Minor blue dZ at tail hole flank corners noted as V05.",
+          "slot3_thickness_taper": "FAIL (P1). Longitudinal section (img 6) shows a premature flat shelf at 1.85 mm from Y~1.5-14 mm before a late linear taper to 0.80 mm at End B; same-pose side envelope (img 8) shows the real part as a continuous wedge ramp (0.6->2.5 mm) while CAD stays flat, giving signed residual T_cad - T_real ~ -0.5 to -0.7 mm over the mid/taper span. End-A 2.25 mm boss thickness correct.",
+          "slot4_end_boss_ears": "PASS with regression note. End-A boss height 2.25 mm and end-on drafted wall confirmed in macro 1; End-B ear flare present in macro 2 and A/B strips. However dZ End-B ears inset shows blue (lowered) ear-tip cuts and neck corridor grew 0.200->0.210 mm (V02/V03).",
+          "slot5_recessed_pocket": "PASS. Frosted grip pad outline (flat trapezoid with arched upper boundary) matches real photo and PBR relit (img 7); Z-map shows pad half-height ~0.6-0.7 mm vs rail ~1.0-1.2 mm, i.e. a genuine sunken pad, no pinched corners or domed-arch error. Transverse arc crease present in both real and CAD.",
+          "slot6_logo_polarity_chirality": "PASS chirality, polarity flagged. 'U50' reads upright and non-mirrored on BOTH front (+Z) and back (-Z) per die-cast prior (imgs 1, 5). Z-map + centerline section notches + 3x raking macro 3 cross-check show the CAD logo uniformly RECESSED (~0.3-0.4 mm below pad) on both faces; real front photo strokes read as raised, so per-character polarity needs human confirmation (V04). Logo tops stay below side-rail height (no protrusion violation).",
+          "slot7_surface_continuity": "PASS with minor dZ notes. No broken fillets or overcuts in raking macros; rail fade and neck step are real geometry, not lighting. dZ map shows localized red added bands (+0.10..+0.136 mm) at the neck rail-head transition and a thin blue transverse line at the mid crease (V03/V06); 96.9% of pixels unchanged (|dZ|<0.03).",
+          "slot8_drawing_2d": "N/A"
+        }
+      },
+      "defects": [
+        {
+          "defect_id": "V01",
+          "signature": "mid_taper::premature_flat_shelf_envelope_mismatch",
+          "severity": "P1",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "Longitudinal thickness profile, End-B wedge / mid band",
+          "measured_vs_expected": "CAD side envelope flat at 1.85 mm over ~Y1.5-14 mm then late taper (img 6); real side envelope is a continuous wedge 0.6->2.5 mm (img 8). Signed residual T_cad - T_real ~ -0.5 to -0.7 mm across the mid/taper span instead of ~0.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "modeling_plan",
+          "falsifiable_recheck": "Re-plot same-pose side envelope: |T_cad - T_real| <= 0.15 mm at Y = 3, 6, 9, 12 mm and no flat shelf longer than 2 mm before the taper begins.",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "V02",
+          "signature": "endB_ears::ear_tip_lowering_regression",
+          "severity": "P2",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "End-B head ear tips (Z1 corridor)",
+          "measured_vs_expected": "dZ End-B ears inset shows blue (cut) patches at outer ear tips, local dZ ~ -0.1..-0.2 mm vs Prev Best; ear corridor nominal 0.120->0.120 mm but tip flare material removed in Current CAD.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "cad_rule",
+          "falsifiable_recheck": "dZ at ear-tip pixels within +/-0.03 mm (gray) and ear-tip flare width in Current CAD equals Prev Best and real photo overlay.",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "V03",
+          "signature": "neck_rail_fade::added_raised_step",
+          "severity": "P2",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "Neck rail-head transition (Z2 corridor)",
+          "measured_vs_expected": "dZ map red bands +0.10..+0.136 mm (max +dZ 0.1363) at side-rail fade; neck corridor 0.200->0.210 mm. Real photo and Prev Best show a smoother fade without the added shelf.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "modeling_plan",
+          "falsifiable_recheck": "dZ in Z2 corridor gray (|dZ|<0.03 mm) and neck step height returns to 0.200 mm matching Prev Best / real raking macro.",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "V04",
+          "signature": "logo_zone::uniform_deboss_vs_real_raised_polarity",
+          "severity": "P2",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "U50 logo, front and back faces",
+          "measured_vs_expected": "CAD Z-map logo half-height ~0.55 mm vs pad ~0.75 mm and centerline section notches confirm uniformly recessed characters on both faces; real front photo strokes read as raised emboss. Per-character mixed polarity not evidenced in CAD (all characters same polarity).",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "human_ruling",
+          "falsifiable_recheck": "Compare per-character (U, 5, 0) polarity against >=3x real raking macro and real Z-scan: each character's emboss/deboss sign must match real; confirm whether any character is mixed-polarity.",
+          "step_verified": false,
+          "status": "FALSE_POSITIVE_OVERRIDDEN",
+          "adjudication_note": "STEP numerical override: measured polarity=recessed matches spec=recessed (raised=0, recessed=3, max_delta=+0.000mm)."
+        },
+        {
+          "defect_id": "V05",
+          "signature": "endA_tail::hole_flank_corner_cut",
+          "severity": "INFO",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "End-A tail bar / lower hole bottom corners (Z3)",
+          "measured_vs_expected": "dZ End-A tail & hole inset shows small blue cuts (~-0.05..-0.1 mm) at lower-hole V-flank corners vs Prev Best; tail bar outline otherwise unchanged.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "cad_rule",
+          "falsifiable_recheck": "dZ at lower-hole corner fillets within +/-0.03 mm and corner radius equals Prev Best value.",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "V06",
+          "signature": "mid_crease::transverse_line_lowered",
+          "severity": "INFO",
+          "source_tracks": [
+            "T1"
+          ],
+          "zone_or_feature": "Transverse arc crease at pad upper boundary",
+          "measured_vs_expected": "Full-length dZ map shows a thin blue transverse line (~-0.1 mm) at the mid crease position, indicating the crease was slightly lowered/shifted in Current CAD; crease still present (no erasure).",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+          ],
+          "route_target": "modeling_plan",
+          "falsifiable_recheck": "Crease line dZ gray (|dZ|<0.03 mm) and crease Y-position matches Prev Best and real photo arc boundary.",
+          "step_verified": null,
+          "status": "OPEN"
+        }
+      ],
+      "artifacts": {
+        "ortho_6views": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "oblique_4views": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "macro_end_a": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "macro_end_b": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "macro_center_fb": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "zmap_and_section": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "aligned_real_front": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\aligned_real_front.png",
+        "real_front_source": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+        "same_pose_front_overlay": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "cad_pbr_front": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_pbr_rgb.png",
+        "cad_pbr_front_mask": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_pbr_mask.png",
+        "cad_oracle_normal_front": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_oracle_normal.npy",
+        "cad_control_gt_front_npz": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_control_gt_5ch.npz",
+        "prev_vs_curr_regression_ab": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg",
+        "prev_best_step": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_m1\\delivery\\deliver\\ykk_u50_v2-creo12_4.stp",
+        "cad_pbr_oblique": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\oblique_pbr_rgb.png",
+        "cad_oracle_normal_oblique": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\oblique_oracle_normal.npy",
+        "aligned_real_side": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\aligned_real_side.png",
+        "real_side_source": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+        "same_pose_side_thickness": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "vlm_raw_response": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\vlm_blind_audit_raw.txt",
+        "vlm_parsed_json": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\vlm_blind_audit_parsed.json"
+      }
+    },
+    "T2": {
+      "track": "T2",
+      "status": "WARN",
+      "elapsed_s": 6.5245,
+      "metrics": {
+        "n_rois": 5,
+        "evaluable_rois": [
+          "Z1_tail_hole",
+          "Z2_head_hole",
+          "Z3_center_relief",
+          "Z4_side_rail_upper",
+          "Z6_side_rail_lower"
+        ],
+        "not_evaluable_rois": [],
+        "cache_hits": 10,
+        "cache_misses": 0,
+        "cache_hit_rate": 1.0,
+        "subprocess_invocations": 0,
+        "max_peak_vram_mb": 0.0,
+        "cache_stats": {
+          "root": "E:\\DWG-2D-3D-cache\\photo_infer",
+          "entry_count": 296,
+          "total_bytes": 1451835845,
+          "max_bytes": 10737418240,
+          "hits": 10,
+          "misses": 0
+        },
+        "rois": [
+          {
+            "roi": {
+              "roi_id": "Z1_tail_hole",
+              "zone_type": "hole",
+              "model_preference": "moge3",
+              "bbox_xyxy": [
+                66,
+                0,
+                494,
+                701
+              ],
+              "has_hole": true,
+              "is_free_end_hole": true,
+              "major_axis": "y",
+              "source": "auto_hole",
+              "description": "Auto-detected through-hole (area=52530 px, u=0.18)"
+            },
+            "card_png": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z1_tail_hole_same_model_3row.png",
+            "theta_star": {
+              "sigma_px": 1.8,
+              "crop_px_per_mm": 40.0,
+              "dnx_lim": 0.4,
+              "dny_lim": 0.21261,
+              "sdiv_lim": 0.04664,
+              "ngrad_lim": 0.05169,
+              "asinh_ngrad_s": 0.0,
+              "asinh_sdiv_s": 0.0
+            },
+            "track_b": {
+              "alignment_rot_deg": 10.895,
+              "normal_mean_deg_unaligned": 11.697,
+              "normal_mean_deg_aligned": 9.812,
+              "normal_p90_deg_aligned": 26.304,
+              "sdiv_r": 0.0877,
+              "grad_r": 0.3652,
+              "dnx_r": 0.4855,
+              "dny_r": 0.3968,
+              "grad_f1": 0.5775,
+              "real_grad_p90": 0.04706,
+              "cad_grad_p90": 0.04897,
+              "real_sdiv_p95": 0.0513,
+              "cad_sdiv_p95": 0.0594,
+              "hotspot_frac": 0.2377
+            },
+            "track_c": {
+              "oracle_perceptible": true,
+              "blind_reason": null,
+              "evaluable_fraction": 0.93,
+              "alignment_rot_deg": 4.726,
+              "oracle_normal_mean_deg": 9.157,
+              "oracle_sdiv_r": 0.781,
+              "oracle_grad_r": 0.7375,
+              "oracle_edge_f1": 0.9604,
+              "grad_retention_ratio": 0.3265,
+              "div_retention_ratio": 0.3837,
+              "oracle_relief_p90": 0.14523
+            },
+            "radial_lockstep": {
+              "valid": true,
+              "major_axis": "y",
+              "flagged_ghost_sectors": [],
+              "flagged_missing_shoulder_sectors": [
+                "upper_rail",
+                "lower_rail"
+              ],
+              "any_ghost_detected": false,
+              "any_missing_shoulder_detected": true,
+              "sectors": {
+                "end_arch": {
+                  "valid": true,
+                  "n_px": 7088,
+                  "parallax_shift": {
+                    "dr0": 0.0,
+                    "dr1": 0.0,
+                    "scale": 1.0
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.76,
+                  "mid_prominence": {
+                    "real": 0.0444,
+                    "cad_moge": 0.0,
+                    "cad_oracle": 0.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.2814,
+                    "cad_moge": 0.136
+                  },
+                  "peak_excess_moge": -0.0465,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": true,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    0.9369,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.8681,
+                    0.9179,
+                    0.7779,
+                    0.632,
+                    0.3677,
+                    0.3754,
+                    0.2853,
+                    0.1419,
+                    0.1863,
+                    0.1591,
+                    0.1282,
+                    0.1242,
+                    0.1143,
+                    0.108,
+                    0.0952,
+                    0.1445,
+                    0.1859,
+                    0.2551,
+                    0.3741,
+                    0.5719,
+                    0.8169,
+                    0.9228,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    1.0,
+                    0.1919,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.8841,
+                    0.5233,
+                    0.2796,
+                    0.1597,
+                    0.1081,
+                    0.07,
+                    0.0484,
+                    0.0462,
+                    0.0409,
+                    0.036,
+                    0.0304,
+                    0.0292,
+                    0.0311,
+                    0.0487,
+                    0.0409,
+                    0.0597,
+                    0.1073,
+                    0.2192,
+                    0.4236,
+                    0.6692,
+                    0.8287,
+                    0.8969,
+                    0.9645,
+                    0.677,
+                    0.2101,
+                    0.4683,
+                    0.9076,
+                    1.0
+                  ]
+                },
+                "upper_rail": {
+                  "valid": true,
+                  "n_px": 24301,
+                  "parallax_shift": {
+                    "dr0": 0.1125,
+                    "dr1": 0.2109,
+                    "scale": 1.0984
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.78,
+                  "mid_prominence": {
+                    "real": 0.0433,
+                    "cad_moge": 0.0,
+                    "cad_oracle": 0.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.2286,
+                    "cad_moge": 0.0574
+                  },
+                  "peak_excess_moge": -0.0538,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": true,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    0.3885,
+                    0.9029,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.7622,
+                    0.5364,
+                    0.3334,
+                    0.1953,
+                    0.1645,
+                    0.1527,
+                    0.1375,
+                    0.1117,
+                    0.0903,
+                    0.1112,
+                    0.1267,
+                    0.1394,
+                    0.2105,
+                    0.2571,
+                    0.2214,
+                    0.2138,
+                    0.2313,
+                    0.2473,
+                    0.2582,
+                    0.3414,
+                    0.4745,
+                    0.6254,
+                    0.7526,
+                    0.7853,
+                    0.8316,
+                    0.9653,
+                    0.7936,
+                    0.4065,
+                    0.3325,
+                    0.5167
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    0.4145,
+                    1.0,
+                    0.9835,
+                    0.6034,
+                    0.3237,
+                    0.1711,
+                    0.089,
+                    0.051,
+                    0.0342,
+                    0.0258,
+                    0.0255,
+                    0.0258,
+                    0.0268,
+                    0.0366,
+                    0.0283,
+                    0.0409,
+                    0.0553,
+                    0.0634,
+                    0.0683,
+                    0.0778,
+                    0.0707,
+                    0.0573,
+                    0.0833,
+                    0.0578,
+                    0.0663,
+                    0.0817,
+                    0.1408,
+                    0.2139,
+                    0.3743,
+                    0.7326,
+                    0.9148,
+                    0.7553,
+                    0.3805,
+                    0.5024,
+                    1.0
+                  ]
+                },
+                "lower_rail": {
+                  "valid": true,
+                  "n_px": 24301,
+                  "parallax_shift": {
+                    "dr0": -0.1687,
+                    "dr1": -0.0844,
+                    "scale": 1.0844
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.78,
+                  "mid_prominence": {
+                    "real": 0.0,
+                    "cad_moge": 0.0,
+                    "cad_oracle": 0.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.2299,
+                    "cad_moge": 0.0643
+                  },
+                  "peak_excess_moge": -0.0498,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": true,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    0.3165,
+                    0.6386,
+                    0.9243,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9851,
+                    0.8011,
+                    0.6998,
+                    0.5533,
+                    0.4087,
+                    0.3028,
+                    0.2299,
+                    0.2163,
+                    0.1821,
+                    0.1572,
+                    0.1234,
+                    0.1158,
+                    0.1144,
+                    0.1254,
+                    0.1555,
+                    0.1802,
+                    0.1837,
+                    0.2068,
+                    0.267,
+                    0.3541,
+                    0.3943,
+                    0.4202,
+                    0.4789,
+                    0.6095,
+                    0.7782,
+                    0.8866,
+                    0.9667,
+                    0.7619,
+                    0.8769,
+                    1.0
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    0.7299,
+                    1.0,
+                    1.0,
+                    0.5972,
+                    0.2642,
+                    0.1102,
+                    0.0439,
+                    0.0271,
+                    0.024,
+                    0.0173,
+                    0.0155,
+                    0.0222,
+                    0.0215,
+                    0.0272,
+                    0.0356,
+                    0.0525,
+                    0.0574,
+                    0.0647,
+                    0.0615,
+                    0.0753,
+                    0.0781,
+                    0.0778,
+                    0.0951,
+                    0.0991,
+                    0.0983,
+                    0.1046,
+                    0.1543,
+                    0.2704,
+                    0.4697,
+                    0.7776,
+                    0.6811,
+                    0.3937,
+                    0.3925,
+                    0.6192,
+                    0.8325
+                  ]
+                }
+              }
+            },
+            "defects": [
+              "T2-01"
+            ]
+          },
+          {
+            "roi": {
+              "roi_id": "Z2_head_hole",
+              "zone_type": "hole",
+              "model_preference": "moge3",
+              "bbox_xyxy": [
+                13,
+                635,
+                547,
+                1120
+              ],
+              "has_hole": true,
+              "is_free_end_hole": false,
+              "major_axis": "y",
+              "source": "auto_hole",
+              "description": "Auto-detected through-hole (area=45348 px, u=0.84)"
+            },
+            "card_png": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z2_head_hole_same_model_3row.png",
+            "theta_star": {
+              "sigma_px": 1.8,
+              "crop_px_per_mm": 40.0,
+              "dnx_lim": 0.4,
+              "dny_lim": 0.24535,
+              "sdiv_lim": 0.04224,
+              "ngrad_lim": 0.04535,
+              "asinh_ngrad_s": 0.0,
+              "asinh_sdiv_s": 0.0
+            },
+            "track_b": {
+              "alignment_rot_deg": 5.848,
+              "normal_mean_deg_unaligned": 15.264,
+              "normal_mean_deg_aligned": 13.434,
+              "normal_p90_deg_aligned": 34.932,
+              "sdiv_r": -0.0572,
+              "grad_r": 0.1408,
+              "dnx_r": 0.4317,
+              "dny_r": 0.6318,
+              "grad_f1": 0.4012,
+              "real_grad_p90": 0.05071,
+              "cad_grad_p90": 0.08471,
+              "real_sdiv_p95": 0.05542,
+              "cad_sdiv_p95": 0.09999,
+              "hotspot_frac": 0.3454
+            },
+            "track_c": {
+              "oracle_perceptible": true,
+              "blind_reason": null,
+              "evaluable_fraction": 0.8644,
+              "alignment_rot_deg": 5.046,
+              "oracle_normal_mean_deg": 11.614,
+              "oracle_sdiv_r": 0.7536,
+              "oracle_grad_r": 0.6462,
+              "oracle_edge_f1": 0.7572,
+              "grad_retention_ratio": 0.4646,
+              "div_retention_ratio": 0.587,
+              "oracle_relief_p90": 0.16908
+            },
+            "radial_lockstep": {
+              "valid": true,
+              "major_axis": "y",
+              "flagged_ghost_sectors": [],
+              "flagged_missing_shoulder_sectors": [],
+              "any_ghost_detected": false,
+              "any_missing_shoulder_detected": false,
+              "sectors": {
+                "end_arch": {
+                  "valid": true,
+                  "n_px": 12342,
+                  "parallax_shift": {
+                    "dr0": -0.0563,
+                    "dr1": 0.2812,
+                    "scale": 1.3375
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.76,
+                  "mid_prominence": {
+                    "real": 0.0,
+                    "cad_moge": 0.0,
+                    "cad_oracle": 0.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.303,
+                    "cad_moge": 0.0943
+                  },
+                  "peak_excess_moge": 0.1242,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": true,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    0.3538,
+                    0.3883,
+                    0.4228,
+                    0.5656,
+                    0.6783,
+                    0.763,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.8969,
+                    0.5613,
+                    0.3107,
+                    0.1708,
+                    0.1036,
+                    0.0856,
+                    0.0682,
+                    0.0616,
+                    0.0563,
+                    0.0565,
+                    0.0576,
+                    0.0611,
+                    0.0659,
+                    0.1194,
+                    0.2452,
+                    0.5331,
+                    0.8618,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    1.0,
+                    0.9818,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.7897,
+                    0.411,
+                    0.201,
+                    0.0903,
+                    0.0467,
+                    0.0301,
+                    0.028,
+                    0.0311,
+                    0.0287,
+                    0.0231,
+                    0.0201,
+                    0.0196,
+                    0.0229,
+                    0.0344,
+                    0.0446,
+                    0.0494,
+                    0.0506,
+                    0.0616,
+                    0.1077,
+                    0.197,
+                    0.3693,
+                    0.5322,
+                    0.6126,
+                    0.6124,
+                    0.4754,
+                    0.4398,
+                    0.4197,
+                    0.2431,
+                    0.3383,
+                    0.7998
+                  ]
+                },
+                "upper_rail": {
+                  "valid": true,
+                  "n_px": 16403,
+                  "parallax_shift": {
+                    "dr0": 0.1125,
+                    "dr1": 0.0,
+                    "scale": 0.8875
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.78,
+                  "mid_prominence": {
+                    "real": 0.5173,
+                    "cad_moge": 0.9634,
+                    "cad_oracle": 1.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.4929,
+                    "cad_moge": 0.5537
+                  },
+                  "peak_excess_moge": 0.7413,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": false,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.9033,
+                    0.511,
+                    0.1736,
+                    0.133,
+                    0.2845,
+                    0.4117,
+                    0.5147,
+                    0.5335,
+                    0.4375,
+                    0.183,
+                    0.2587,
+                    0.4971,
+                    0.7218,
+                    0.8148,
+                    0.7822,
+                    0.7107,
+                    0.6439,
+                    0.5635,
+                    0.4674,
+                    0.411,
+                    0.3233,
+                    0.3006,
+                    0.2975,
+                    0.3438,
+                    0.4008,
+                    0.4616,
+                    0.5925,
+                    0.7625,
+                    0.901,
+                    0.9622,
+                    0.9395
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    0.8628,
+                    1.0,
+                    1.0,
+                    0.4294,
+                    0.1257,
+                    0.0366,
+                    0.0646,
+                    0.1581,
+                    0.4227,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.5043,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.6202,
+                    0.2552,
+                    0.1112,
+                    0.0503,
+                    0.0334,
+                    0.0285,
+                    0.044,
+                    0.0883,
+                    0.2311,
+                    0.4669,
+                    0.6784,
+                    0.6035,
+                    0.1852,
+                    0.1229,
+                    0.1113,
+                    0.2442,
+                    0.6227
+                  ]
+                },
+                "lower_rail": {
+                  "valid": true,
+                  "n_px": 16403,
+                  "parallax_shift": {
+                    "dr0": -0.2672,
+                    "dr1": -0.0703,
+                    "scale": 1.1969
+                  },
+                  "outer_rim_margin": 0.2,
+                  "r_hi_eff": 0.78,
+                  "mid_prominence": {
+                    "real": 0.3179,
+                    "cad_moge": 0.9609,
+                    "cad_oracle": 1.0
+                  },
+                  "rail_mid_mean": {
+                    "real": 0.3966,
+                    "cad_moge": 0.5193
+                  },
+                  "peak_excess_moge": 0.8898,
+                  "ghost_detected_moge": false,
+                  "ghost_confirmed_oracle": false,
+                  "missing_shoulder_moge": false,
+                  "r_centers": [
+                    0.014,
+                    0.042,
+                    0.069,
+                    0.097,
+                    0.125,
+                    0.153,
+                    0.181,
+                    0.208,
+                    0.236,
+                    0.264,
+                    0.292,
+                    0.319,
+                    0.347,
+                    0.375,
+                    0.403,
+                    0.431,
+                    0.458,
+                    0.486,
+                    0.514,
+                    0.542,
+                    0.569,
+                    0.597,
+                    0.625,
+                    0.653,
+                    0.681,
+                    0.708,
+                    0.736,
+                    0.764,
+                    0.792,
+                    0.819,
+                    0.847,
+                    0.875,
+                    0.903,
+                    0.931,
+                    0.958,
+                    0.986
+                  ],
+                  "prof_real": [
+                    0.6236,
+                    0.3506,
+                    0.5082,
+                    1.0,
+                    1.0,
+                    0.9643,
+                    0.4138,
+                    0.1371,
+                    0.1703,
+                    0.2043,
+                    0.1767,
+                    0.1102,
+                    0.1245,
+                    0.1289,
+                    0.2326,
+                    0.3666,
+                    0.5824,
+                    0.6682,
+                    0.6355,
+                    0.4986,
+                    0.3928,
+                    0.3669,
+                    0.3503,
+                    0.3905,
+                    0.458,
+                    0.4587,
+                    0.5197,
+                    0.6778,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.7027,
+                    1.0,
+                    1.0,
+                    1.0
+                  ],
+                  "prof_cad_moge": [
+                    1.0,
+                    0.9853,
+                    1.0,
+                    1.0,
+                    0.4707,
+                    0.141,
+                    0.0445,
+                    0.0391,
+                    0.0396,
+                    0.0594,
+                    0.3953,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.6948,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.5444,
+                    0.2019,
+                    0.0803,
+                    0.0487,
+                    0.0403,
+                    0.0384,
+                    0.0505,
+                    0.0875,
+                    0.1647,
+                    0.319,
+                    0.5129,
+                    0.5621,
+                    0.2754,
+                    0.1637,
+                    0.2933,
+                    0.4082,
+                    0.5178
+                  ]
+                }
+              }
+            },
+            "defects": []
+          },
+          {
+            "roi": {
+              "roi_id": "Z3_center_relief",
+              "zone_type": "relief",
+              "model_preference": "moge2",
+              "bbox_xyxy": [
+                132,
+                359,
+                487,
+                893
+              ],
+              "has_hole": false,
+              "is_free_end_hole": true,
+              "major_axis": "auto",
+              "source": "auto_gradient",
+              "description": "Auto-localized primary interior relief / logo hotspot"
+            },
+            "card_png": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z3_center_relief_same_model_3row.png",
+            "theta_star": {
+              "sigma_px": 1.8,
+              "crop_px_per_mm": 40.0,
+              "dnx_lim": 0.36934,
+              "dny_lim": 0.10637,
+              "sdiv_lim": 0.03032,
+              "ngrad_lim": 0.03469,
+              "asinh_ngrad_s": 0.0,
+              "asinh_sdiv_s": 0.0
+            },
+            "track_b": {
+              "alignment_rot_deg": 3.858,
+              "normal_mean_deg_unaligned": 11.438,
+              "normal_mean_deg_aligned": 9.858,
+              "normal_p90_deg_aligned": 26.345,
+              "sdiv_r": 0.0106,
+              "grad_r": 0.1313,
+              "dnx_r": -0.0716,
+              "dny_r": -0.239,
+              "grad_f1": 0.4409,
+              "real_grad_p90": 0.01725,
+              "cad_grad_p90": 0.06316,
+              "real_sdiv_p95": 0.02711,
+              "cad_sdiv_p95": 0.09938,
+              "hotspot_frac": 0.2007
+            },
+            "track_c": {
+              "oracle_perceptible": true,
+              "blind_reason": null,
+              "evaluable_fraction": 0.9563,
+              "alignment_rot_deg": 7.18,
+              "oracle_normal_mean_deg": 6.254,
+              "oracle_sdiv_r": 0.7366,
+              "oracle_grad_r": 0.6917,
+              "oracle_edge_f1": 0.9602,
+              "grad_retention_ratio": 0.4956,
+              "div_retention_ratio": 0.6744,
+              "oracle_relief_p90": 0.125
+            },
+            "radial_lockstep": null,
+            "defects": [
+              "T2-02"
+            ]
+          },
+          {
+            "roi": {
+              "roi_id": "Z4_side_rail_upper",
+              "zone_type": "rail",
+              "model_preference": "moge2",
+              "bbox_xyxy": [
+                58,
+                240,
+                273,
+                880
+              ],
+              "has_hole": false,
+              "is_free_end_hole": true,
+              "major_axis": "auto",
+              "source": "auto_geom",
+              "description": "Auto upper/left side rail & bevel zone"
+            },
+            "card_png": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z4_side_rail_upper_same_model_3row.png",
+            "theta_star": {
+              "sigma_px": 1.8,
+              "crop_px_per_mm": 40.0,
+              "dnx_lim": 0.4,
+              "dny_lim": 0.12853,
+              "sdiv_lim": 0.04248,
+              "ngrad_lim": 0.04791,
+              "asinh_ngrad_s": 0.0,
+              "asinh_sdiv_s": 0.0
+            },
+            "track_b": {
+              "alignment_rot_deg": 8.041,
+              "normal_mean_deg_unaligned": 12.257,
+              "normal_mean_deg_aligned": 9.313,
+              "normal_p90_deg_aligned": 29.13,
+              "sdiv_r": 0.0376,
+              "grad_r": 0.2157,
+              "dnx_r": 0.4534,
+              "dny_r": 0.223,
+              "grad_f1": 0.5212,
+              "real_grad_p90": 0.0309,
+              "cad_grad_p90": 0.05575,
+              "real_sdiv_p95": 0.03751,
+              "cad_sdiv_p95": 0.07522,
+              "hotspot_frac": 0.2687
+            },
+            "track_c": {
+              "oracle_perceptible": true,
+              "blind_reason": null,
+              "evaluable_fraction": 0.9734,
+              "alignment_rot_deg": 5.392,
+              "oracle_normal_mean_deg": 7.944,
+              "oracle_sdiv_r": 0.7433,
+              "oracle_grad_r": 0.6802,
+              "oracle_edge_f1": 0.9516,
+              "grad_retention_ratio": 0.4084,
+              "div_retention_ratio": 0.4848,
+              "oracle_relief_p90": 0.13682
+            },
+            "radial_lockstep": null,
+            "defects": []
+          },
+          {
+            "roi": {
+              "roi_id": "Z6_side_rail_lower",
+              "zone_type": "rail",
+              "model_preference": "moge2",
+              "bbox_xyxy": [
+                287,
+                240,
+                502,
+                880
+              ],
+              "has_hole": false,
+              "is_free_end_hole": true,
+              "major_axis": "auto",
+              "source": "auto_geom",
+              "description": "Auto lower/right side rail & bevel zone"
+            },
+            "card_png": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z6_side_rail_lower_same_model_3row.png",
+            "theta_star": {
+              "sigma_px": 1.8,
+              "crop_px_per_mm": 40.0,
+              "dnx_lim": 0.37236,
+              "dny_lim": 0.12753,
+              "sdiv_lim": 0.03589,
+              "ngrad_lim": 0.03878,
+              "asinh_ngrad_s": 0.0,
+              "asinh_sdiv_s": 0.0
+            },
+            "track_b": {
+              "alignment_rot_deg": 16.346,
+              "normal_mean_deg_unaligned": 11.529,
+              "normal_mean_deg_aligned": 8.796,
+              "normal_p90_deg_aligned": 24.647,
+              "sdiv_r": 0.1826,
+              "grad_r": 0.3196,
+              "dnx_r": 0.6952,
+              "dny_r": 0.2071,
+              "grad_f1": 0.6306,
+              "real_grad_p90": 0.04689,
+              "cad_grad_p90": 0.04326,
+              "real_sdiv_p95": 0.05506,
+              "cad_sdiv_p95": 0.05674,
+              "hotspot_frac": 0.1913
+            },
+            "track_c": {
+              "oracle_perceptible": true,
+              "blind_reason": null,
+              "evaluable_fraction": 0.9008,
+              "alignment_rot_deg": 6.621,
+              "oracle_normal_mean_deg": 9.811,
+              "oracle_sdiv_r": 0.4297,
+              "oracle_grad_r": 0.5257,
+              "oracle_edge_f1": 0.9524,
+              "grad_retention_ratio": 0.3371,
+              "div_retention_ratio": 0.3786,
+              "oracle_relief_p90": 0.13716
+            },
+            "radial_lockstep": null,
+            "defects": []
+          }
+        ]
+      },
+      "defects": [
+        {
+          "defect_id": "T2-01",
+          "signature": "Z1_tail_hole::missing_rail_shoulder",
+          "severity": "P1",
+          "source_tracks": [
+            "T2"
+          ],
+          "zone_or_feature": "Z1_tail_hole",
+          "measured_vs_expected": "Lock-Step radial ||∂n/∂r|| detected missing rail shoulder in CAD along sector(s) [upper_rail,lower_rail] present in Real photo.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z1_tail_hole_same_model_3row.png"
+          ],
+          "route_target": "modeling_plan",
+          "falsifiable_recheck": "Matched mid-band rail shoulder radial profile in Z1_tail_hole [upper_rail,lower_rail].",
+          "step_verified": null,
+          "status": "OPEN"
+        },
+        {
+          "defect_id": "T2-02",
+          "signature": "Z3_center_relief::extra_spurious_relief",
+          "severity": "P1",
+          "source_tracks": [
+            "T2"
+          ],
+          "zone_or_feature": "Z3_center_relief",
+          "measured_vs_expected": "Spurious extra relief in CAD absent in Real: cad_grad_p90=0.0632 vs real_grad_p90=0.0173, grad_f1=0.441, ΔN=9.9°.",
+          "evidence_images": [
+            "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z3_center_relief_same_model_3row.png"
+          ],
+          "route_target": "modeling_plan",
+          "falsifiable_recheck": "Z3_center_relief same-domain grad_f1 >= 0.50, sdiv_r >= 0.25, and aligned ΔN <= 16°.",
+          "step_verified": null,
+          "status": "OPEN"
+        }
+      ],
+      "artifacts": {
+        "metrics_json": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\track2_spectral_metrics.json",
+        "cards_dir": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards",
+        "cards": {
+          "Z1_tail_hole": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z1_tail_hole_same_model_3row.png",
+          "Z2_head_hole": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z2_head_hole_same_model_3row.png",
+          "Z3_center_relief": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z3_center_relief_same_model_3row.png",
+          "Z4_side_rail_upper": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z4_side_rail_upper_same_model_3row.png",
+          "Z6_side_rail_lower": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z6_side_rail_lower_same_model_3row.png"
+        }
+      }
+    }
+  },
+  "defects": [
+    {
+      "defect_id": "INTAKE-OVEREXPOSED-02",
+      "signature": "intake::highlight_overexposure::金属_斜视_底板V2_手机对焦准.jpg",
+      "severity": "P1",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_手机对焦准.jpg",
+      "measured_vs_expected": "金属_斜视_底板V2_手机对焦准.jpg specular highlight overexposure > 10% (part RGB>=250 any=21.5%, all=11.4%; full all=0.3%)",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Use diffused lighting / lower EV so part RGB>=250 ratio <= 10%",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "T2-01",
+      "signature": "Z1_tail_hole::missing_rail_shoulder",
+      "severity": "P1",
+      "source_tracks": [
+        "T2"
+      ],
+      "zone_or_feature": "Z1_tail_hole",
+      "measured_vs_expected": "Lock-Step radial ||∂n/∂r|| detected missing rail shoulder in CAD along sector(s) [upper_rail,lower_rail] present in Real photo.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z1_tail_hole_same_model_3row.png"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Matched mid-band rail shoulder radial profile in Z1_tail_hole [upper_rail,lower_rail].",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "T2-02",
+      "signature": "Z3_center_relief::extra_spurious_relief",
+      "severity": "P1",
+      "source_tracks": [
+        "T2"
+      ],
+      "zone_or_feature": "Z3_center_relief",
+      "measured_vs_expected": "Spurious extra relief in CAD absent in Real: cad_grad_p90=0.0632 vs real_grad_p90=0.0173, grad_f1=0.441, ΔN=9.9°.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z3_center_relief_same_model_3row.png"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Z3_center_relief same-domain grad_f1 >= 0.50, sdiv_r >= 0.25, and aligned ΔN <= 16°.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V01",
+      "signature": "mid_taper::premature_flat_shelf_envelope_mismatch",
+      "severity": "P1",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Longitudinal thickness profile, End-B wedge / mid band",
+      "measured_vs_expected": "CAD side envelope flat at 1.85 mm over ~Y1.5-14 mm then late taper (img 6); real side envelope is a continuous wedge 0.6->2.5 mm (img 8). Signed residual T_cad - T_real ~ -0.5 to -0.7 mm across the mid/taper span instead of ~0.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Re-plot same-pose side envelope: |T_cad - T_real| <= 0.15 mm at Y = 3, 6, 9, 12 mm and no flat shelf longer than 2 mm before the taper begins.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V02",
+      "signature": "endB_ears::ear_tip_lowering_regression",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "End-B head ear tips (Z1 corridor)",
+      "measured_vs_expected": "dZ End-B ears inset shows blue (cut) patches at outer ear tips, local dZ ~ -0.1..-0.2 mm vs Prev Best; ear corridor nominal 0.120->0.120 mm but tip flare material removed in Current CAD.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "cad_rule",
+      "falsifiable_recheck": "dZ at ear-tip pixels within +/-0.03 mm (gray) and ear-tip flare width in Current CAD equals Prev Best and real photo overlay.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V03",
+      "signature": "neck_rail_fade::added_raised_step",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Neck rail-head transition (Z2 corridor)",
+      "measured_vs_expected": "dZ map red bands +0.10..+0.136 mm (max +dZ 0.1363) at side-rail fade; neck corridor 0.200->0.210 mm. Real photo and Prev Best show a smoother fade without the added shelf.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "dZ in Z2 corridor gray (|dZ|<0.03 mm) and neck step height returns to 0.200 mm matching Prev Best / real raking macro.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-DEFOCUS-03",
+      "signature": "intake::severe_defocus::金属_斜视_底板V2_相机对焦不准.jpg",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+      "measured_vs_expected": "[AUTO-FILTERED BY INTAKE PRE-CHECK] 金属_斜视_底板V2_相机对焦不准.jpg severely out of focus (lap_full_scaled=33.3, lap_full_orig=7.9, lap_board=16.4); unusable for relief/geometry audit",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Re-shoot in sharp focus (lap_board >= 80 and lap_full_scaled >= 50)",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-FAKE-OBLIQUE",
+      "signature": "intake::fake_oblique::金属_斜视_底板V2_相机对焦不准.jpg",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+      "measured_vs_expected": "[AUTO-FILTERED BY INTAKE PRE-CHECK] 金属_斜视_底板V2_相机对焦不准.jpg declared/observed as oblique but ChArUco board tilt=2.16 deg (< 5.0 deg); propped-up fake oblique breaks camera pose & scale calibration",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Re-shoot true oblique view with camera tilted 20-45 deg relative to flat board (part lying flat)",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-MISSING-BACK",
+      "signature": "intake::missing_back_view",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "photo_package",
+      "measured_vs_expected": "No back-face photo detected in package; back-side relief/chirality remains a blind zone for downstream verification (non-blocking INFO).",
+      "evidence_images": [],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Optional: add a back-face photo (*_背面_* / *_back_*) to close back-side blind zone",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-SOFT-FOCUS-01",
+      "signature": "intake::side_soft_focus::金属_侧面_底板V2.jpg",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_侧面_底板V2.jpg",
+      "measured_vs_expected": "金属_侧面_底板V2.jpg: side shallow-DOF soft focus (lap_full=30.9, lap_part=68.5, lap_board=37.4; acceptable for side silhouette, recommend f/8-f/11 for sharper edge)",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Optional: stop down aperture to f/8-f/11 for deeper macro DOF",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "T0-PHOTO-BOARD-SEG-INFO",
+      "signature": "input_photos::board_segmentation_deferred",
+      "severity": "INFO",
+      "source_tracks": [
+        "T0"
+      ],
+      "zone_or_feature": "input_photos",
+      "measured_vs_expected": "1 ChArUco board photo(s) (金属_正面_底板V2.jpg) had tape/holder clutter inside inner gray window; aspect gate deferred to Track 1 overlay (non-blocking INFO)",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Verify silhouette alignment via Track 1 same-pose overlay",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V05",
+      "signature": "endA_tail::hole_flank_corner_cut",
+      "severity": "INFO",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "End-A tail bar / lower hole bottom corners (Z3)",
+      "measured_vs_expected": "dZ End-A tail & hole inset shows small blue cuts (~-0.05..-0.1 mm) at lower-hole V-flank corners vs Prev Best; tail bar outline otherwise unchanged.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "cad_rule",
+      "falsifiable_recheck": "dZ at lower-hole corner fillets within +/-0.03 mm and corner radius equals Prev Best value.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V06",
+      "signature": "mid_crease::transverse_line_lowered",
+      "severity": "INFO",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Transverse arc crease at pad upper boundary",
+      "measured_vs_expected": "Full-length dZ map shows a thin blue transverse line (~-0.1 mm) at the mid crease position, indicating the crease was slightly lowered/shifted in Current CAD; crease still present (no erasure).",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Crease line dZ gray (|dZ|<0.03 mm) and crease Y-position matches Prev Best and real photo arc boundary.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V04",
+      "signature": "logo_zone::uniform_deboss_vs_real_raised_polarity",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "U50 logo, front and back faces",
+      "measured_vs_expected": "CAD Z-map logo half-height ~0.55 mm vs pad ~0.75 mm and centerline section notches confirm uniformly recessed characters on both faces; real front photo strokes read as raised emboss. Per-character mixed polarity not evidenced in CAD (all characters same polarity).",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Compare per-character (U, 5, 0) polarity against >=3x real raking macro and real Z-scan: each character's emboss/deboss sign must match real; confirm whether any character is mixed-polarity.",
+      "step_verified": false,
+      "status": "FALSE_POSITIVE_OVERRIDDEN",
+      "adjudication_note": "STEP numerical override: measured polarity=recessed matches spec=recessed (raised=0, recessed=3, max_delta=+0.000mm)."
+    }
+  ]
+}

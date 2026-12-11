@@ -1,0 +1,127 @@
+{
+ "key": "diamond_knurl",
+ "step": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_diamond_knurl.stp",
+ "step_bytes": 2725862,
+ "instances": 178,
+ "build_s": 1.510662,
+ "render_s": 5.632799,
+ "timings": {
+  "blank_s": 0.011515,
+  "layout_s": 0.009018,
+  "tools_s": 0.297609,
+  "boolean_s": 0.449613,
+  "unify_s": 0.042908,
+  "checks_s": 0.697698,
+  "total_s": 1.508379
+ },
+ "build_report": {
+  "solids": 1,
+  "shells": 1,
+  "closed_shells": 1,
+  "valid": true,
+  "faces": 907,
+  "free_edges": 0,
+  "non_manifold_edges": 0,
+  "micro_edges": 0,
+  "shortest_edge_mm": 0.23094,
+  "degenerate_faces": 0,
+  "sliver_faces": 0,
+  "min_face_half_width_mm": 0.1,
+  "volume_mm3": 1671.357859,
+  "parting_faces": 1,
+  "min_draft_deg": 3.0,
+  "min_draft_at": [
+   -15.421388,
+   0.5,
+   1.5
+  ],
+  "texture_faces": 890,
+  "min_texture_draft_deg": 51.340192,
+  "mesh": {
+   "triangulated": true,
+   "nodes": 1125,
+   "triangles": 2246,
+   "unpaired_edges": 0,
+   "watertight": true,
+   "euler": 2
+  },
+  "watertight": true,
+  "releases": true,
+  "clean": true,
+  "blank_side_wall_mm": 2.255288,
+  "layout": {
+   "instances": 178,
+   "candidates": 322,
+   "phases_tried": 1,
+   "floor_area_mm2": 384.102751,
+   "texture_base_area_mm2": 295.972842,
+   "coverage": 0.770556,
+   "certificate": {
+    "instances": 178,
+    "min_clearance_over_margin_mm": 0.18029,
+    "min_neighbour_gap_mm": 0.0,
+    "touching_pairs": 640,
+    "shared_edge_tiling": true,
+    "ok": true
+   },
+   "outside_safe_zone": 0
+  },
+  "clearance": {
+   "walls_mm": 0.58029,
+   "islands_mm": null,
+   "margin_mm": 0.4,
+   "island_margin_mm": 0.4,
+   "ok": true
+  },
+  "min_residual_mm": 2.0,
+  "min_residual_required_mm": 0.5,
+  "faces_added": 890,
+  "faces_per_instance": 5.0,
+  "ok": true
+ },
+ "step_report": {
+  "solids": 1,
+  "shells": 1,
+  "closed_shells": 1,
+  "valid": true,
+  "faces": 907,
+  "free_edges": 0,
+  "non_manifold_edges": 0,
+  "micro_edges": 0,
+  "shortest_edge_mm": 0.23094,
+  "degenerate_faces": 0,
+  "sliver_faces": 0,
+  "min_face_half_width_mm": 0.1,
+  "volume_mm3": 1671.357859,
+  "parting_faces": 1,
+  "min_draft_deg": 3.0,
+  "min_draft_at": [
+   -15.421388,
+   0.5,
+   1.5
+  ],
+  "texture_faces": 890,
+  "min_texture_draft_deg": 51.340192,
+  "mesh": {
+   "triangulated": true,
+   "nodes": 1125,
+   "triangles": 2246,
+   "unpaired_edges": 0,
+   "watertight": true,
+   "euler": 2
+  },
+  "watertight": true,
+  "releases": true,
+  "clean": true
+ },
+ "trimesh": {
+  "watertight": true,
+  "triangles": 3172,
+  "euler": 2,
+  "volume_mm3": 1671.346473
+ },
+ "drawing_note_zh": "防滑滚花（菱形，交叉角 60°）：节距 1.2，沟深 0.4，顶宽 0.2，沟底平台 0，侧面拔模 51.3°（≥3°），距凹区侧壁 ≥0.4",
+ "drawing_note_en": "ANTI-SLIP KNURL (diamond, 60 deg crossing): pitch 1.2, depth 0.4, top flat 0.2, land 0, flank draft 51.3 deg (>= 3), >= 0.4 from recess walls",
+ "cad_features": 5,
+ "cad_strategy": "seed_pattern"
+}

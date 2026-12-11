@@ -1,0 +1,1290 @@
+{
+ "schema": "photocad_studio.dwg_audit_dashboard/1",
+ "source_schema": "3-pack drawing audit dashboard_summary (sanitised)",
+ "ok": true,
+ "input_brick": "input_dwg",
+ "domain_brick": "domain_mechanical",
+ "cad_brick": "cad_solidworks",
+ "verify_profile": "dev_hydrogen",
+ "solidworks_target_version": 2024,
+ "solidworks_api_ceiling": 32,
+ "totals": {
+  "packs": 3,
+  "drawings": 35,
+  "findings": 141,
+  "assumptions": 115,
+  "high_risk_assumptions": 57,
+  "crc_anomalies": 2,
+  "crc": {
+   "active_total": 35,
+   "active_passed": 35,
+   "active_failed": 0,
+   "superseded_total": 3,
+   "superseded_passed": 1,
+   "superseded_failed": 2
+  },
+  "counts_by_class": {
+   "DIM_GEOM_MISMATCH": 47,
+   "OVERCONSTRAINED_OR_CONFLICTING_CHAIN": 11,
+   "OMITTED_SIMPLIFIED_FEATURE": 30,
+   "BOM_VIEW_OR_BALLOON_MISMATCH": 28,
+   "UNSCALED_OR_BROKEN_ENTITY": 25
+  },
+  "counts_by_severity": {
+   "blocker": 0,
+   "error": 58,
+   "warning": 62,
+   "info": 21
+  },
+  "counts_by_risk": {
+   "high": 57,
+   "medium": 39,
+   "low": 19
+  },
+  "counts_by_status": {
+   "pending_customer": 115
+  },
+  "proxy_class_counts": {
+   "ZWMBALLOON": 31,
+   "ZWMDATUMID": 1,
+   "ZWMPARTREF": 8,
+   "ZWMSURFSYM": 14
+  }
+ },
+ "high_risk_assumptions_by_category": {
+  "conflict_resolution": 6,
+  "dim_override_ruling": 26,
+  "material_or_bom_ruling": 18,
+  "omitted_feature_default": 1,
+  "scale_interpretation": 3,
+  "simplified_geometry_policy": 3
+ },
+ "crc_anomalies": [
+  {
+   "pack_id": "tlj300-01-03",
+   "scope": "superseded",
+   "file": "TLJ300-01-03-02M4碟形弹簧.dwg",
+   "version": "AC1015",
+   "warnings": [
+    "dwg_container_anomaly: header_vars start sentinel mismatch",
+    "dwg_crc_error: header_vars size field disagrees with locator",
+    "dwg_container_anomaly: classes start sentinel mismatch",
+    "dwg_crc_error: classes size field disagrees with locator",
+    "dwg_crc_error: 1 object map section(s) failed CRC16"
+   ],
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "scope": "superseded",
+   "file": "TLJ300-01-03-03M4 盖板.dwg",
+   "version": "AC1015",
+   "warnings": [
+    "dwg_container_anomaly: header_vars start sentinel mismatch",
+    "dwg_crc_error: header_vars size field disagrees with locator",
+    "dwg_container_anomaly: classes start sentinel mismatch",
+    "dwg_crc_error: classes size field disagrees with locator",
+    "dwg_crc_error: 1 object map section(s) failed CRC16"
+   ],
+   "pack_no": 2
+  }
+ ],
+ "high_risk_assumptions": [
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0005",
+   "drawing_id": "TLJ300-01-01-04",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.766",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 13.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-01-04 中标注“6-Ø13”为人工改字（标注 13 mm，图面实测折算 14.000 mm），默认严格按标注值 13 mm 建模，是否确认？",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0007",
+   "drawing_id": "TLJ300-01-01-08-00",
+   "category": "conflict_resolution",
+   "target_feature": "tol.linear.14.0",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": {
+    "nominal": 14.0,
+    "tolerance": "+0.027/0"
+   },
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-01-08-00 中公称尺寸 14 mm 标注了冲突公差（+0.027/0 vs +0.03/0），默认按公称值建模并以 +0.027/0 为准，请确认最终公差。",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0009",
+   "drawing_id": "TLJ300-01-01-08-00",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "paperspace:A3: TLJ300-01-01-08-00 底座",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TLJ300-01-01-08-00 含多个冲突标题栏（主用“paperspace:A3: TLJ300-01-01-08-00 底座” vs 其余“paperspace:A2: TLJ300-01-01-04-00 底座”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0016",
+   "drawing_id": "TLJ300-01-01-08-02",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "paperspace:A4: TLJ300-01-01-08-02 导条",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TLJ300-01-01-08-02 含多个冲突标题栏（主用“paperspace:A4: TLJ300-01-01-08-02 导条” vs 其余“paperspace:A2: TLJ300-01-01-04-00 底座; paperspace:A3: TLJ300-01-01-08-00 底座”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0017",
+   "drawing_id": "TLJ300-01-01-08-02",
+   "category": "conflict_resolution",
+   "target_feature": "tol.linear.14.0",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": {
+    "nominal": 14.0,
+    "tolerance": "+0.027/0"
+   },
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-01-08-02 中公称尺寸 14 mm 多处公差冲突（+0.027/0 vs +0.03/0 vs +0.043/0），默认按公称值建模并以 +0.027/0 为准，请确认最终公差。",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-01",
+   "assumption_id": "ASM-0019",
+   "drawing_id": "GD300-T-12.5",
+   "category": "material_or_bom_ruling",
+   "target_feature": "bom.code_mapping.item_14",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": {
+    "bom_code": "",
+    "part_drawing": "GD300-T-12.5"
+   },
+   "unit": "policy",
+   "customer_question_zh": "明细表序号 14 代号“”（300铜刮刀）与零件图 GD300-T-12.5（GD300-T-12.5）图号不一致，默认按同名称关联并纳入装配，是否确认？",
+   "pack_no": 1
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0001",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.11EE",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 10.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-08M4A 标注显示为“10+0.1^0”，但底层图元实测为 9.750 mm（疑为整数取整显示），默认按图面显示值 10 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0003",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.120A",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 15.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-08M4A 中标注“15”为人工改字（标注 15 mm，图面实测折算 12.000 mm），默认严格按标注值 15 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0005",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.1229",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 15.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-08M4A 中标注“15”为人工改字（标注 15 mm，图面实测折算 12.000 mm），默认严格按标注值 15 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0006",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.124B",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 0.8,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-08M4A 中标注“R0.8”为人工改字（标注 0.8 mm，图面实测折算 1.000 mm），默认严格按标注值 0.8 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0007",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.124C",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 0.8,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-08M4A 中标注“R0.8”为人工改字（标注 0.8 mm，图面实测折算 1.000 mm），默认严格按标注值 0.8 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0013",
+   "drawing_id": "TLJ300-01-03-01M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.5E3",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 25.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-01M4 标注显示为“Ø25”，但底层图元实测为 24.500 mm（疑为整数取整显示），默认按图面显示值 25 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0015",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "scale_interpretation",
+   "target_feature": "view.V0.scale",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 2.0,
+   "unit": "ratio",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中视图 V0 按约 2:1 绘制且未设置 dimlfac，三维建模将按标注文字为准并按该视图比例折算无标注几何，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0016",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "scale_interpretation",
+   "target_feature": "view.V1.scale",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 2.0,
+   "unit": "ratio",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中视图 V1 按约 2:1 绘制且未设置 dimlfac，三维建模将按标注文字为准并按该视图比例折算无标注几何，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0017",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.3794",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 0.5,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中标注“0.5”为人工改字（标注 0.5 mm，图面实测折算 0.565 mm），默认严格按标注值 0.5 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0018",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.379D",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 3.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中标注“3”为人工改字（标注 3 mm，图面实测折算 6.137 mm），默认严格按标注值 3 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0019",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.379E",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 0.825,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中标注“0.825”为人工改字（标注 0.825 mm，图面实测折算 11.363 mm），默认严格按标注值 0.825 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0020",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.37AA",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 4.1,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中标注“4.1”为人工改字（标注 4.1 mm，图面实测折算 22.642 mm），默认严格按标注值 4.1 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0021",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.3960",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 0.5,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-02M4 中标注“0.5”为人工改字（标注 0.5 mm，图面实测折算 0.565 mm），默认严格按标注值 0.5 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0023",
+   "drawing_id": "TLJ300-01-03-03M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.8BA",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 35.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-03M4 中标注“Ø35”为人工改字（标注 35 mm，图面实测折算 32.000 mm），默认严格按标注值 35 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0026",
+   "drawing_id": "TLJ300-01-03-04M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.72F",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 22.5,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-04M4 中标注“22.5”为人工改字（标注 22.5 mm，图面实测折算 20.000 mm），默认严格按标注值 22.5 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0028",
+   "drawing_id": "TLJ300-01-03-05M5",
+   "category": "conflict_resolution",
+   "target_feature": "note.variant.2E22",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": [
+    1.0,
+    2.0
+   ],
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-05M5 技术要求含多规格尺寸“D=1,2mm\n各两个”，默认在三维零件中建立对应多配置（1mm, 2mm），是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0029",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "scale_interpretation",
+   "target_feature": "view.V3.scale",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 4.0,
+   "unit": "ratio",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 中视图 V3 按约 4:1 绘制且未设置 dimlfac，三维建模将按标注文字为准并按该视图比例折算无标注几何，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0032",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.22E6",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 3.85,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 中标注“3.85”为人工改字（标注 3.85 mm，图面实测折算 4.000 mm），默认严格按标注值 3.85 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0033",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.260D",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 3.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 标注显示为“R3”，但底层图元实测为 3.330 mm（疑为整数取整显示），默认按图面显示值 3 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0034",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "conflict_resolution",
+   "target_feature": "cross_view.diam.22DC",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 86.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 主视图 Φ81 与局部放大图 Φ86 矛盾，默认暂按局部放大图 Φ86 建模，请确认以哪个视图为准。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0035",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "conflict_resolution",
+   "target_feature": "cross_view.diam.22E0",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 90.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 主视图 Φ87 与局部放大图 Φ90 矛盾，默认暂按局部放大图 Φ90 建模，请确认以哪个视图为准。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0039",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "paperspace:A2: TLJ300-01-03-06M4-I 支架",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 含多个冲突标题栏（主用“paperspace:A2: TLJ300-01-03-06M4-I 支架” vs 其余“paperspace:A3: TLJ300-01-03-05 立板1”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0040",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.material",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "35",
+   "unit": "material",
+   "customer_question_zh": "图纸 TLJ300-01-03-06M4-I 不同布局标题栏材料不一致（paperspace:A2:35 vs paperspace:A3:45），默认采用 35，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0042",
+   "drawing_id": "TLJ300-01-03-09M5A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.4C2E",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 4.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-09M5A 中标注“4 0^-0.1”为人工改字（标注 4 mm，图面实测折算 3.400 mm），默认严格按标注值 4 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0043",
+   "drawing_id": "TLJ300-01-03-09M5A",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.4C3D",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 64.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-09M5A 标注显示为“Ø64+0.074^0”，但底层图元实测为 64.460 mm（疑为整数取整显示），默认按图面显示值 64 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0045",
+   "drawing_id": "TLJ300-01-03-09M5A",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.material",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)",
+   "unit": "material",
+   "customer_question_zh": "图纸 TLJ300-01-03-09M5A 不同布局标题栏材料不一致（paperspace:A4:QT600-3球墨铸铁 vs modelspace:ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)），默认采用 ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0046",
+   "drawing_id": "TLJ300-01-03-11M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.3ACA",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 7.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-11M4 中标注“2-Ø7”为人工改字（标注 7 mm，图面实测折算 5.000 mm），默认严格按标注值 7 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0049",
+   "drawing_id": "TLJ300-01-03-12M4",
+   "category": "conflict_resolution",
+   "target_feature": "dim.conflict.62B",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 1.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-12M4 同一特征存在冲突标注 1 mm 与 0.893575 mm，默认暂取 1 mm，请确认正确尺寸。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0051",
+   "drawing_id": "TLJ300-01-03-13M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.46B",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 34.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-13M4 中标注“34”为人工改字（标注 34 mm，图面实测折算 33.000 mm），默认严格按标注值 34 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0053",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.670",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 86.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 标注显示为“86”，但底层图元实测为 86.281 mm（疑为整数取整显示），默认按图面显示值 86 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0054",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.8A7",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 335.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 中标注“335”为人工改字（标注 335 mm，图面实测折算 338.000 mm），默认严格按标注值 335 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0056",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.8FE",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 374.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 标注显示为“374”，但底层图元实测为 373.532 mm（疑为整数取整显示），默认按图面显示值 374 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0059",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.9F1",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 15.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 中标注“15”为人工改字（标注 15 mm，图面实测折算 15.619 mm），默认严格按标注值 15 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0060",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.rounding.FD6",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 6.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 标注显示为“8-R6”，但底层图元实测为 6.500 mm（疑为整数取整显示），默认按图面显示值 6 mm 建模，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0061",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.material",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "Q355-B",
+   "unit": "material",
+   "customer_question_zh": "图纸 TLJ300-01-03-14M4 不同布局标题栏材料不一致（paperspace:A2:35 vs modelspace:Q355-B），默认采用 Q355-B，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0062",
+   "drawing_id": "TLJ300-01-03-02M4",
+   "category": "material_or_bom_ruling",
+   "target_feature": "bom.code_mapping.item_5",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": {
+    "bom_code": "210122030",
+    "part_drawing": "TLJ300-01-03-02M4"
+   },
+   "unit": "policy",
+   "customer_question_zh": "明细表序号 5 代号“210122030”（碟形弹簧50*25.4*3*4.1）与零件图 TLJ300-01-03-02M4（TLJ300-01-03-02M4）图号不一致，默认按同名称关联并纳入装配，是否确认？",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0063",
+   "drawing_id": "TLJ300-01-03-06M4-I",
+   "category": "material_or_bom_ruling",
+   "target_feature": "part.material.bom_vs_titleblock",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "35",
+   "unit": "material",
+   "customer_question_zh": "零件 TLJ300-01-03-06M4-I 标题栏材料（35）与总装明细表材料（Q235-A）冲突，默认采用零件图材料 35，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0064",
+   "drawing_id": "TLJ300-01-03-07M4",
+   "category": "material_or_bom_ruling",
+   "target_feature": "part.material.bom_vs_titleblock",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "A3",
+   "unit": "material",
+   "customer_question_zh": "零件 TLJ300-01-03-07M4 标题栏材料（A3）与总装明细表材料（45）冲突，默认采用零件图材料 A3，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0065",
+   "drawing_id": "TLJ300-01-03-08M4A",
+   "category": "material_or_bom_ruling",
+   "target_feature": "part.material.bom_vs_titleblock",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "42CrMo",
+   "unit": "material",
+   "customer_question_zh": "零件 TLJ300-01-03-08M4A 标题栏材料（42CrMo）与总装明细表材料（40Cr）冲突，默认采用零件图材料 42CrMo，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0066",
+   "drawing_id": "TLJ300-01-03-09M5A",
+   "category": "material_or_bom_ruling",
+   "target_feature": "part.material.bom_vs_titleblock",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)",
+   "unit": "material",
+   "customer_question_zh": "零件 TLJ300-01-03-09M5A 标题栏材料（ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)）与总装明细表材料（QT600-3）冲突，默认采用零件图材料 ZCuAl9Fe4Ni4Mn2(ZQAl9-4-4-2)，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "assumption_id": "ASM-0067",
+   "drawing_id": "TLJ300-01-03-14M4",
+   "category": "material_or_bom_ruling",
+   "target_feature": "part.material.bom_vs_titleblock",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "Q355-B",
+   "unit": "material",
+   "customer_question_zh": "零件 TLJ300-01-03-14M4 标题栏材料（Q355-B）与总装明细表材料（45）冲突，默认采用零件图材料 Q355-B，请确认最终材料牌号。",
+   "pack_no": 2
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0008",
+   "drawing_id": "TFX18C-00M1",
+   "category": "simplified_geometry_policy",
+   "target_feature": "modelspace.duplicate.V1",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "exclude_duplicate_copy_outside_viewport",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00M1 模型空间存在两套并排图纸，默认忽略视口外副本（V1）仅按有效视口内图纸建模，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0009",
+   "drawing_id": "TFX18C-00-01",
+   "category": "omitted_feature_default",
+   "target_feature": "part.tubular.wall_thickness",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 2.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TFX18C-00-01 为空心/管类零件但未标注壁厚，暂按壁厚 2.0 mm 建模，请甲方提供确切管材壁厚规格。",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0011",
+   "drawing_id": "TFX18C-00-02M1",
+   "category": "simplified_geometry_policy",
+   "target_feature": "modelspace.duplicate.V1",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "exclude_duplicate_copy_outside_viewport",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-02M1 模型空间存在两套并排图纸，默认忽略视口外副本（V1）仅按有效视口内图纸建模，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0012",
+   "drawing_id": "TFX18C-00-02M1",
+   "category": "simplified_geometry_policy",
+   "target_feature": "modelspace.duplicate.V3",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "exclude_duplicate_copy_outside_viewport",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-02M1 模型空间存在两套并排图纸，默认忽略视口外副本（V3）仅按有效视口内图纸建模，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0013",
+   "drawing_id": "TFX18C-00-03",
+   "category": "dim_override_ruling",
+   "target_feature": "dim.override.302FB",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": 99.0,
+   "unit": "mm",
+   "customer_question_zh": "图纸 TFX18C-00-03 中标注“Ø99”为人工改字（标注 99 mm，图面实测折算 98.000 mm），默认严格按标注值 99 mm 建模，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0017",
+   "drawing_id": "TFX18C-00-03",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "paperspace:A3: TFX18C-00-03 芯轴",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-03 含多个冲突标题栏（主用“paperspace:A3: TFX18C-00-03 芯轴” vs 其余“paperspace:A2: TFX18C-00 铜放线盘”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0023",
+   "drawing_id": "TFX18C-00-05",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "modelspace: TFX18C-00-05 轴套",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-05 含多个冲突标题栏（主用“modelspace: TFX18C-00-05 轴套” vs 其余“paperspace:A2: TFX18C-00 铜放线盘; paperspace:A3: TFX18C-00-05 轴套”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0025",
+   "drawing_id": "TFX18C-00-07",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "modelspace: TFX18C-00-07 圆螺母",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-07 含多个冲突标题栏（主用“modelspace: TFX18C-00-07 圆螺母” vs 其余“paperspace:A2: TFX18C-00 铜放线盘; paperspace:A4: TFX18C-00-07 圆螺母”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0027",
+   "drawing_id": "TFX18C-00-09",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.active_selection",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "modelspace: TFX18C-00-09 电木垫板",
+   "unit": "policy",
+   "customer_question_zh": "图纸 TFX18C-00-09 含多个冲突标题栏（主用“modelspace: TFX18C-00-09 电木垫板” vs 其余“paperspace:A4: TFX18C-00-06 下压盖”），默认采用主用标题栏信息，是否确认？",
+   "pack_no": 3
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "assumption_id": "ASM-0028",
+   "drawing_id": "TFX18C-00-09",
+   "category": "material_or_bom_ruling",
+   "target_feature": "titleblock.material",
+   "risk_level": "high",
+   "signoff_status": "pending_customer",
+   "default_value": "电木板",
+   "unit": "material",
+   "customer_question_zh": "图纸 TFX18C-00-09 不同布局标题栏材料不一致（paperspace:A4:A3 vs modelspace:电木板），默认采用 电木板，请确认最终材料牌号。",
+   "pack_no": 3
+  }
+ ],
+ "packs": [
+  {
+   "pack_id": "tlj300-01-01",
+   "pack_no": 1,
+   "label_zh": "通用工业总成 Demo · Pack 1",
+   "drawing_no": "TLJ300-01-01",
+   "live_delivered": true,
+   "drawing_count": 11,
+   "expected_dxf_count": 11,
+   "dimension_entry_count": 190,
+   "dimension_ledger_head_hash": "a103ba69c4c3e6bc3f8122edd698d6f63697a43a9a1cf2fb22e8985500d7fab5",
+   "finding_count": 24,
+   "assumption_count": 19,
+   "assumption_counts_by_risk": {
+    "high": 6,
+    "medium": 9,
+    "low": 4
+   },
+   "assumption_counts_by_status": {
+    "pending_customer": 19
+   },
+   "high_risk_assumption_count": 6,
+   "counts_by_class": {
+    "DIM_GEOM_MISMATCH": 3,
+    "OVERCONSTRAINED_OR_CONFLICTING_CHAIN": 3,
+    "OMITTED_SIMPLIFIED_FEATURE": 9,
+    "BOM_VIEW_OR_BALLOON_MISMATCH": 4,
+    "UNSCALED_OR_BROKEN_ENTITY": 5
+   },
+   "counts_by_severity": {
+    "blocker": 0,
+    "error": 6,
+    "warning": 15,
+    "info": 3
+   },
+   "passed_strict": false,
+   "assumption_ledger_head_hash": "ff78371e5685d1a3fc3bed592423bbab8af8cf650013d65e4f79bd47323d5784",
+   "proxy_class_counts": {
+    "ZWMSURFSYM": 5
+   },
+   "crc_anomaly_count": 0,
+   "elapsed_s": 0.77,
+   "crc": {
+    "active": {
+     "total": 11,
+     "passed": 11,
+     "failed": 0
+    },
+    "active_files": [
+     {
+      "file": "GD300-T-12.5铜刮刀.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-00铜刮刀总成.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-01螺板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-02压板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-03滑板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-04压盖   R2.dwg",
+      "version": "AC1027",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-05挡块.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-07M1螺杆  R1.dwg",
+      "version": "AC1027",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-08-00底座.dwg",
+      "version": "AC1018",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-08-01底板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-01-08-02导条.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     }
+    ],
+    "superseded": null,
+    "superseded_files": []
+   },
+   "crc_anomalies": []
+  },
+  {
+   "pack_id": "tlj300-01-03",
+   "pack_no": 2,
+   "label_zh": "通用工业总成 Demo · Pack 2",
+   "drawing_no": "TLJ300-01-03",
+   "live_delivered": false,
+   "drawing_count": 14,
+   "expected_dxf_count": 14,
+   "dimension_entry_count": 234,
+   "dimension_ledger_head_hash": "210a29139a1458246a3d11c1faa68150851f3d70564f34ad72e3a4e7b4342d5b",
+   "finding_count": 78,
+   "assumption_count": 67,
+   "assumption_counts_by_risk": {
+    "high": 41,
+    "medium": 19,
+    "low": 7
+   },
+   "assumption_counts_by_status": {
+    "pending_customer": 67
+   },
+   "high_risk_assumption_count": 41,
+   "counts_by_class": {
+    "DIM_GEOM_MISMATCH": 38,
+    "OVERCONSTRAINED_OR_CONFLICTING_CHAIN": 5,
+    "OMITTED_SIMPLIFIED_FEATURE": 13,
+    "BOM_VIEW_OR_BALLOON_MISMATCH": 11,
+    "UNSCALED_OR_BROKEN_ENTITY": 11
+   },
+   "counts_by_severity": {
+    "blocker": 0,
+    "error": 41,
+    "warning": 28,
+    "info": 9
+   },
+   "passed_strict": false,
+   "assumption_ledger_head_hash": "5bd1287c9aa72ba87bbaa09e7131ee8aec36f7bda4743c3eda4e71a0e6330a5d",
+   "proxy_class_counts": {
+    "ZWMBALLOON": 28,
+    "ZWMDATUMID": 1,
+    "ZWMPARTREF": 8,
+    "ZWMSURFSYM": 4
+   },
+   "crc_anomaly_count": 2,
+   "elapsed_s": 1.259,
+   "crc": {
+    "active": {
+     "total": 14,
+     "passed": 14,
+     "failed": 0
+    },
+    "active_files": [
+     {
+      "file": "(50060108009)  TLJ300-01-03-08M4A   300压实轮轴.dwg",
+      "version": "AC1024",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-00M5A压实轮总成 R3.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-01M4弹簧压垫.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-02M4碟形弹簧.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-03M4 盖板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-04M4垫板.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-05M5调整垫.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-06M4-I支架.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-07M4端盖.dwg",
+      "version": "AC1024",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-09M5A 间隔套 R1.dwg",
+      "version": "AC1027",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-11M4轴端挡圈.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-12M4轴端盖.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-13M4固定轴.dwg",
+      "version": "AC1027",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TLJ300-01-03-14M4 固定支座 R1.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     }
+    ],
+    "superseded": {
+     "total": 3,
+     "passed": 1,
+     "failed": 2
+    },
+    "superseded_files": [
+     {
+      "file": "TLJ300-01-03-02M4碟形弹簧.dwg",
+      "version": "AC1015",
+      "ok": false,
+      "warnings": [
+       "dwg_container_anomaly: header_vars start sentinel mismatch",
+       "dwg_crc_error: header_vars size field disagrees with locator",
+       "dwg_container_anomaly: classes start sentinel mismatch",
+       "dwg_crc_error: classes size field disagrees with locator",
+       "dwg_crc_error: 1 object map section(s) failed CRC16"
+      ]
+     },
+     {
+      "file": "TLJ300-01-03-03M4 盖板.dwg",
+      "version": "AC1015",
+      "ok": false,
+      "warnings": [
+       "dwg_container_anomaly: header_vars start sentinel mismatch",
+       "dwg_crc_error: header_vars size field disagrees with locator",
+       "dwg_container_anomaly: classes start sentinel mismatch",
+       "dwg_crc_error: classes size field disagrees with locator",
+       "dwg_crc_error: 1 object map section(s) failed CRC16"
+      ]
+     },
+     {
+      "file": "TLJ300-01-03-05M4调整垫.dwg",
+      "version": "AC1015",
+      "ok": true,
+      "warnings": []
+     }
+    ]
+   },
+   "crc_anomalies": [
+    {
+     "scope": "superseded",
+     "file": "TLJ300-01-03-02M4碟形弹簧.dwg",
+     "version": "AC1015",
+     "warnings": [
+      "dwg_container_anomaly: header_vars start sentinel mismatch",
+      "dwg_crc_error: header_vars size field disagrees with locator",
+      "dwg_container_anomaly: classes start sentinel mismatch",
+      "dwg_crc_error: classes size field disagrees with locator",
+      "dwg_crc_error: 1 object map section(s) failed CRC16"
+     ]
+    },
+    {
+     "scope": "superseded",
+     "file": "TLJ300-01-03-03M4 盖板.dwg",
+     "version": "AC1015",
+     "warnings": [
+      "dwg_container_anomaly: header_vars start sentinel mismatch",
+      "dwg_crc_error: header_vars size field disagrees with locator",
+      "dwg_container_anomaly: classes start sentinel mismatch",
+      "dwg_crc_error: classes size field disagrees with locator",
+      "dwg_crc_error: 1 object map section(s) failed CRC16"
+     ]
+    }
+   ]
+  },
+  {
+   "pack_id": "tfx18c-00",
+   "pack_no": 3,
+   "label_zh": "通用工业总成 Demo · Pack 3",
+   "drawing_no": "TFX18C-00",
+   "live_delivered": false,
+   "drawing_count": 10,
+   "expected_dxf_count": 10,
+   "dimension_entry_count": 180,
+   "dimension_ledger_head_hash": "2b57bf9354786bc15d4fd77e91357b3462532728b2f703fe1d25c973e80b0861",
+   "finding_count": 39,
+   "assumption_count": 29,
+   "assumption_counts_by_risk": {
+    "high": 10,
+    "medium": 11,
+    "low": 8
+   },
+   "assumption_counts_by_status": {
+    "pending_customer": 29
+   },
+   "high_risk_assumption_count": 10,
+   "counts_by_class": {
+    "DIM_GEOM_MISMATCH": 6,
+    "OVERCONSTRAINED_OR_CONFLICTING_CHAIN": 3,
+    "OMITTED_SIMPLIFIED_FEATURE": 8,
+    "BOM_VIEW_OR_BALLOON_MISMATCH": 13,
+    "UNSCALED_OR_BROKEN_ENTITY": 9
+   },
+   "counts_by_severity": {
+    "blocker": 0,
+    "error": 11,
+    "warning": 19,
+    "info": 9
+   },
+   "passed_strict": false,
+   "assumption_ledger_head_hash": "d5ebc4377563bb06a915c7f27bd6d39d9a99c8e0f422d361bf0fc53f89f89de0",
+   "proxy_class_counts": {
+    "ZWMBALLOON": 3,
+    "ZWMSURFSYM": 5
+   },
+   "crc_anomaly_count": 0,
+   "elapsed_s": 2.287,
+   "crc": {
+    "active": {
+     "total": 10,
+     "passed": 10,
+     "failed": 0
+    },
+    "active_files": [
+     {
+      "file": "TFX18C- 00M1铜放线盘.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-01芯轴架.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-02M1托盘.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-03芯轴.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-04上压盖R1.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-05轴套.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-06下压盖.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-07圆螺母.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-08底盘.dwg",
+      "version": "AC1032",
+      "ok": true,
+      "warnings": []
+     },
+     {
+      "file": "TFX18C-00-09电木垫板.dwg",
+      "version": "AC1021",
+      "ok": true,
+      "warnings": []
+     }
+    ],
+    "superseded": null,
+    "superseded_files": []
+   },
+   "crc_anomalies": []
+  }
+ ],
+ "redaction": "customer names, confidential terms and internal paths removed; drawing numbers kept",
+ "elapsed_s": 4.416
+}

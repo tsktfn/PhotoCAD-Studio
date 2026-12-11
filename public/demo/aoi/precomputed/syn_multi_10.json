@@ -1,0 +1,192 @@
+{
+ "schema": "photocad_studio.aoi_inspection/1",
+ "mode": "live_cpu",
+ "created": "2026-12-11T17:10:59Z",
+ "source": {
+  "kind": "sample",
+  "sample_id": "syn_multi_10",
+  "title": "4 类缺陷同框 · 压铸支架（全景）",
+  "origin": "synthetic_val",
+  "has_gt": true,
+  "url": "/demo/aoi/samples/syn_multi_10.jpg"
+ },
+ "model": {
+  "model_id": "metal_aoi_defect",
+  "version": "v1.0",
+  "status": "candidate",
+  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "sha256_verified": true,
+  "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
+ },
+ "engine": {
+  "runtime": "onnxruntime 1.24.1",
+  "providers": [
+   "CPUExecutionProvider"
+  ],
+  "device": "cpu",
+  "threads": 8,
+  "cuda_visible_devices": ""
+ },
+ "image": {
+  "width": 1024,
+  "height": 1024,
+  "processed_width": 1024,
+  "processed_height": 1024,
+  "scale": 1.0,
+  "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
+ },
+ "timing_ms": {
+  "decode": 8.3,
+  "preprocess": 30.8,
+  "inference": 7310.5,
+  "postprocess": 120.8,
+  "total": 7517.1
+ },
+ "class_pixels": {
+  "background": 736368,
+  "good_metal": 310996,
+  "scratch": 354,
+  "dent_pit": 438,
+  "burr_chip": 89,
+  "stain_blister": 331
+ },
+ "class_pct_of_image": {
+  "background": 70.2255,
+  "good_metal": 29.6589,
+  "scratch": 0.0338,
+  "dent_pit": 0.0418,
+  "burr_chip": 0.0085,
+  "stain_blister": 0.0316
+ },
+ "part_px": 312208,
+ "defect_px": 1212,
+ "defect_pct_of_part": 0.3882,
+ "defect_pct_by_class_of_part": {
+  "scratch": 0.1134,
+  "dent_pit": 0.1403,
+  "burr_chip": 0.0285,
+  "stain_blister": 0.106
+ },
+ "components": [
+  {
+   "class": "dent_pit",
+   "area_px": 438,
+   "bbox": [
+    240,
+    790,
+    264,
+    813
+   ],
+   "mean_prob": 0.9686
+  },
+  {
+   "class": "scratch",
+   "area_px": 351,
+   "bbox": [
+    489,
+    478,
+    572,
+    505
+   ],
+   "mean_prob": 0.9068
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 331,
+   "bbox": [
+    424,
+    457,
+    444,
+    484
+   ],
+   "mean_prob": 0.9484
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 89,
+   "bbox": [
+    445,
+    212,
+    457,
+    229
+   ],
+   "mean_prob": 0.9243
+  }
+ ],
+ "components_total": 4,
+ "components_by_class": {
+  "scratch": 1,
+  "dent_pit": 1,
+  "burr_chip": 1,
+  "stain_blister": 1
+ },
+ "components_below_threshold": 1,
+ "verdict": {
+  "state": "review",
+  "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
+  "min_component_px": 25
+ },
+ "masks": {
+  "label_png": "/demo/aoi/precomputed/syn_multi_10_label.png",
+  "heat_png": {
+   "scratch": "/demo/aoi/precomputed/syn_multi_10_scratch.png",
+   "dent_pit": "/demo/aoi/precomputed/syn_multi_10_dent_pit.png",
+   "burr_chip": "/demo/aoi/precomputed/syn_multi_10_burr_chip.png",
+   "stain_blister": "/demo/aoi/precomputed/syn_multi_10_stain_blister.png"
+  },
+  "encoding": "label: uint8 class id per pixel; heat: uint8 = round(255 x softmax probability)"
+ },
+ "ground_truth": {
+  "per_class": {
+   "background": {
+    "iou": 0.9984,
+    "gt_px": 737240,
+    "pred_px": 736368,
+    "recall": 0.9986
+   },
+   "good_metal": {
+    "iou": 0.9948,
+    "gt_px": 310056,
+    "pred_px": 310996,
+    "recall": 0.9989
+   },
+   "scratch": {
+    "iou": 0.5224,
+    "gt_px": 529,
+    "pred_px": 354,
+    "recall": 0.5728
+   },
+   "dent_pit": {
+    "iou": 0.8333,
+    "gt_px": 442,
+    "pred_px": 438,
+    "recall": 0.905
+   },
+   "burr_chip": {
+    "iou": 0.4889,
+    "gt_px": 45,
+    "pred_px": 89,
+    "recall": 0.9778
+   },
+   "stain_blister": {
+    "iou": 0.7708,
+    "gt_px": 264,
+    "pred_px": 331,
+    "recall": 0.9811
+   }
+  },
+  "defect_any": {
+   "iou": 0.677,
+   "note": null,
+   "gt_px": 1280,
+   "pred_px": 1212
+  },
+  "gt_defect_classes": [
+   "scratch",
+   "dent_pit",
+   "burr_chip",
+   "stain_blister"
+  ],
+  "gt_verdict": "review"
+ }
+}

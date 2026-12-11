@@ -1,0 +1,792 @@
+{
+  "schema": "stage2_parametric_spec/1.0",
+  "source_job": "v24_boardless_original_r2",
+  "material": "Zn Alloy",
+  "derivation": "photocad_core_stage_a2_coldstart_charuco_sam3_moge3_logoforge",
+  "outer_planform": {
+    "mode": "parametric_g1_profile",
+    "outline_family": "straight_rounded_tab",
+    "length_mm": 17.096799,
+    "side_half_width_tail_mm": 2.3138,
+    "side_half_width_head_mm": 3.411506,
+    "side_profile": "convex_knee",
+    "side_slope_tail": 0.128306,
+    "side_slope_head": -0.008349,
+    "side_knee_radius_mm": 22.8281,
+    "tail_end_cap": "flat",
+    "tail_end_corner_radius_mm": 1.754,
+    "head_end_cap": "flat",
+    "head_end_corner_radius_mm": 0.3409,
+    "outline_family_selection": {
+      "family": "straight_rounded_tab",
+      "variant": "convex_knee:flat+flat",
+      "rms_mm": 0.03798,
+      "status": "accepted",
+      "criterion": "lowest BIC = 2 NLL + k log(n_eff) over admissible candidates; NLL: Gaussian rim residuals plus log(half width) per hidden effective sample (rim > 0.35 mm inside the outline); n_eff = arc length / 0.5 mm per view",
+      "thresholds": {
+        "accept_rms_mm": 0.12,
+        "reject_rms_mm": 0.25,
+        "hidden_depth_mm": 0.35,
+        "max_hidden_frac": 0.4,
+        "max_hidden_runs": 2,
+        "corr_len_mm": 0.5
+      },
+      "family_best": {
+        "waisted_ear_tab": {
+          "variant": null,
+          "rms_mm": null,
+          "bic": null,
+          "error": "hides the rim in 4 separate runs (> 2)"
+        },
+        "straight_rounded_tab": {
+          "variant": "convex_knee:flat+flat",
+          "rms_mm": 0.03798,
+          "bic": -166.312,
+          "hidden_frac": 0.2993,
+          "k": 8
+        }
+      }
+    },
+    "subpixel_fit_rms_mm": 0.038,
+    "head_completion": {
+      "visible_length_mm": 14.9535,
+      "length_mm": 17.096799,
+      "basis": "slot run-on 0.4 + end bar 1.0 side beams past the last visible column"
+    }
+  },
+  "side_wedge_profile": {
+    "mode": "piecewise_tangent_wedge",
+    "h_tail_mm": 0.4533,
+    "h_mid_mm": 0.4533,
+    "h_tip_mm": 0.4533,
+    "x_knee1_mm": 6.867,
+    "x_knee2_mm": 9.919,
+    "x_knee3_mm": 14.039,
+    "knee_blend_radii_mm": [
+      13.0,
+      11.0,
+      11.0
+    ],
+    "tip_uncertainty_1sigma_mm": 0.035,
+    "tip_uncertainty_95ci_mm": 0.068,
+    "views": [
+      {
+        "ok": true,
+        "T_plate_mm": 0.9066,
+        "h_half_plate_mm": 0.4533,
+        "axial_slope_norm": 0.01849,
+        "is_uniform_plate": true,
+        "bump_detected": true,
+        "bump_height_mm": 0.2869,
+        "bump_x_range_mm": [
+          0.9297,
+          1.2463
+        ],
+        "bump_snr": 19.124
+      }
+    ]
+  },
+  "through_holes": [
+    {
+      "id": "H01",
+      "loop_xy": [
+        {
+          "line": [
+            [
+              1.877822,
+              1.14412
+            ],
+            [
+              1.877822,
+              -1.14412
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              1.877822,
+              -1.14412
+            ],
+            [
+              2.032609,
+              -1.517807
+            ],
+            [
+              2.406296,
+              -1.672594
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              2.406296,
+              -1.672594
+            ],
+            [
+              3.782669,
+              -1.672594
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              3.782669,
+              -1.672594
+            ],
+            [
+              3.811448,
+              -1.660673
+            ],
+            [
+              3.823369,
+              -1.631894
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              3.823369,
+              -1.631894
+            ],
+            [
+              3.823369,
+              1.631894
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              3.823369,
+              1.631894
+            ],
+            [
+              3.811448,
+              1.660673
+            ],
+            [
+              3.782669,
+              1.672594
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              3.782669,
+              1.672594
+            ],
+            [
+              2.406296,
+              1.672594
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              2.406296,
+              1.672594
+            ],
+            [
+              2.032609,
+              1.517807
+            ],
+            [
+              1.877822,
+              1.14412
+            ]
+          ]
+        }
+      ],
+      "template": "rounded_rect",
+      "wall_draft_deg": 3.0,
+      "corner_radius_evidence": {
+        "method": "see_through_rim_line_arc_line",
+        "radii_before_mm": [
+          0.5285,
+          0.1552,
+          0.1552,
+          0.5285
+        ],
+        "radii_after_mm": [
+          0.5285,
+          0.0407,
+          0.0407,
+          0.5285
+        ],
+        "corner_vertices_xy": [
+          [
+            3.823369,
+            -1.672594
+          ],
+          [
+            3.823369,
+            1.672594
+          ]
+        ]
+      }
+    },
+    {
+      "id": "H02",
+      "loop_xy": [
+        {
+          "line": [
+            [
+              9.460967,
+              -2.007343
+            ],
+            [
+              14.273546,
+              -2.007343
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              14.273546,
+              -2.007343
+            ],
+            [
+              15.225996,
+              -1.612825
+            ],
+            [
+              15.620514,
+              -0.660375
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              15.620514,
+              -0.660375
+            ],
+            [
+              15.620514,
+              0.660375
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              15.620514,
+              0.660375
+            ],
+            [
+              15.225996,
+              1.612825
+            ],
+            [
+              14.273546,
+              2.007343
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              14.273546,
+              2.007343
+            ],
+            [
+              9.460967,
+              2.007343
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              9.460967,
+              2.007343
+            ],
+            [
+              8.508517,
+              1.612825
+            ],
+            [
+              8.113999,
+              0.660375
+            ]
+          ]
+        },
+        {
+          "line": [
+            [
+              8.113999,
+              0.660375
+            ],
+            [
+              8.113999,
+              -0.660375
+            ]
+          ]
+        },
+        {
+          "arc": [
+            [
+              8.113999,
+              -0.660375
+            ],
+            [
+              8.508517,
+              -1.612825
+            ],
+            [
+              9.460967,
+              -2.007343
+            ]
+          ]
+        }
+      ],
+      "template": "rounded_rect",
+      "wall_draft_deg": 3.0,
+      "window_closure": {
+        "x_visible_end_mm": 15.03,
+        "side_beam_mm": 1.4763,
+        "x_close_mm": 15.6205,
+        "rim_rms_mm": 0.0486
+      }
+    }
+  ],
+  "side_rails": {
+    "enabled": false,
+    "both_faces": true,
+    "rail_width_mm": 0.0,
+    "rail_width_source": "normal_field_wall_lobe",
+    "rail_width_evidence": {
+      "normal_field_wall_lobe_mm": 0.1392,
+      "n_wall_lobes": 4,
+      "subpixel_straight_ridge_mm": -0.0146,
+      "subpixel_straight_ridge_fit_rms_mm": 0.0085,
+      "guard_mm": [
+        0.2403,
+        2.1022
+      ]
+    },
+    "x_start_mm": 1.8778,
+    "x_end_mm": 9.919,
+    "depth_tail_mm": 0.0,
+    "depth_head_mm": 0.0,
+    "depth_evidence": {
+      "source": "normal_field_wall_integral",
+      "gain": 1.95,
+      "gain_rel_1sigma": 0.25,
+      "domain_mm": [
+        0.05,
+        0.3133
+      ],
+      "tail": {
+        "ok": true,
+        "depth_mm": 0.3133,
+        "depth_read_mm": 0.7381,
+        "sigma_mm": 0.339,
+        "n_readings": 4,
+        "n_fields": 4,
+        "wall_drop_raw_mm": [
+          0.1728,
+          0.1867,
+          0.5703,
+          0.7622
+        ],
+        "fields": [
+          {
+            "view_id": "v24_p11",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.1728
+            ]
+          },
+          {
+            "view_id": "v24_p13",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.1867
+            ]
+          },
+          {
+            "view_id": "v24_p10",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.5703
+            ]
+          },
+          {
+            "view_id": "v24_p12",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.7622
+            ]
+          }
+        ],
+        "domain_bound": "max_web"
+      },
+      "head": {
+        "ok": true,
+        "depth_mm": 0.3133,
+        "depth_read_mm": 0.7635,
+        "sigma_mm": 0.3453,
+        "n_readings": 4,
+        "n_fields": 4,
+        "wall_drop_raw_mm": [
+          0.1584,
+          0.2212,
+          0.5619,
+          0.7857
+        ],
+        "fields": [
+          {
+            "view_id": "v24_p11",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.1584
+            ]
+          },
+          {
+            "view_id": "v24_p13",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.2212
+            ]
+          },
+          {
+            "view_id": "v24_p10",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.5619
+            ]
+          },
+          {
+            "view_id": "v24_p12",
+            "face": "",
+            "wall_drop_raw_mm": [
+              0.7857
+            ]
+          }
+        ],
+        "domain_bound": "max_web"
+      }
+    },
+    "inner_draft_deg": 35.0,
+    "tail_basin_corner_radius_mm": 0.7624,
+    "tail_mode": "concentric_tail_arch",
+    "crossbar_wall_mode": "independent_basin_draft",
+    "open_past_ramp": true,
+    "chan_vese_snr": 0.717
+  },
+  "taper_coupling": {
+    "schema": "taper_coupling/1.0",
+    "mode": "undetermined",
+    "x_range_mm": [
+      4.2234,
+      8.851
+    ],
+    "outer_taper_deg_measured": -6.5548,
+    "rail_ridges": [
+      {
+        "side": "+y",
+        "grad_sign": 1,
+        "taper_deg": -6.742,
+        "rms_mm": 0.0034,
+        "coverage": 0.91,
+        "strength": 9.17,
+        "bend_deg": 0.124,
+        "clean": true
+      },
+      {
+        "side": "+y",
+        "grad_sign": 1,
+        "taper_deg": -6.214,
+        "rms_mm": 0.0145,
+        "coverage": 0.897,
+        "strength": 5.1,
+        "bend_deg": 1.32,
+        "clean": false
+      },
+      {
+        "side": "+y",
+        "grad_sign": 1,
+        "taper_deg": -6.112,
+        "rms_mm": 0.0258,
+        "coverage": 0.503,
+        "strength": 3.55,
+        "bend_deg": 1.855,
+        "clean": false
+      },
+      {
+        "side": "+y",
+        "grad_sign": -1,
+        "taper_deg": -6.559,
+        "rms_mm": 0.0049,
+        "coverage": 1.0,
+        "strength": 15.86,
+        "bend_deg": 0.488,
+        "clean": true
+      },
+      {
+        "side": "-y",
+        "grad_sign": 1,
+        "taper_deg": -6.317,
+        "rms_mm": 0.0053,
+        "coverage": 0.974,
+        "strength": 33.53,
+        "bend_deg": 0.645,
+        "clean": true
+      },
+      {
+        "side": "-y",
+        "grad_sign": 1,
+        "taper_deg": -5.871,
+        "rms_mm": 0.0247,
+        "coverage": 0.465,
+        "strength": 7.28,
+        "bend_deg": 3.197,
+        "clean": false
+      },
+      {
+        "side": "-y",
+        "grad_sign": -1,
+        "taper_deg": -6.564,
+        "rms_mm": 0.0083,
+        "coverage": 0.929,
+        "strength": 27.13,
+        "bend_deg": 0.255,
+        "clean": true
+      },
+      {
+        "side": "-y",
+        "grad_sign": -1,
+        "taper_deg": -5.74,
+        "rms_mm": 0.0248,
+        "coverage": 0.542,
+        "strength": 6.92,
+        "bend_deg": 1.773,
+        "clean": false
+      }
+    ],
+    "rail_ridge_taper_deg": {
+      "+y": -6.5589,
+      "-y": -6.3172
+    },
+    "n_stations": 155,
+    "rail_width_mean_mm": -0.0146,
+    "outer_half_width_mean_mm": 3.15,
+    "rail_w_fit_rms_mm": 0.0085,
+    "rail_dw_per_10mm_mm": 0.0206,
+    "shared_vp_pred_dw_per_10mm_mm": -0.0053,
+    "shared_vp_pred_from_body_taper_dw_per_10mm_mm": 0.0074,
+    "body_taper_deg": 9.041,
+    "reason": "body taper too small: shared-VP narrowing 0.0053 mm/10 mm cannot be told from 0",
+    "rail_width_guess_mm": 0.1392,
+    "fit_regulariser_body_taper_deg": 9.041,
+    "corner_see_through": {
+      "H01": {
+        "method": "see_through_rim_line_arc_line",
+        "corner_window_mm": 0.85,
+        "corners": [
+          {
+            "index": 0,
+            "vertex_xy": [
+              1.877822,
+              -1.672594
+            ],
+            "r_before_mm": 0.5285,
+            "turn_deg": 90.0,
+            "side": "-y",
+            "ok": false,
+            "reason": "see-through rim not hard at the corner: radius 0.409 mm at level 0.35, 0.371 mm at 0.5, a hard rim moves 0 .. 0.024 mm (sigma 0.1139 mm > 0.05)",
+            "corner_xy": [
+              1.8778,
+              -1.6726
+            ],
+            "smooth_mm": 0.06,
+            "texture_frac": 0.2181,
+            "n_rays": 813,
+            "n_rim": 813,
+            "r_mm": 0.371,
+            "r_sigma_mm": 0.1139,
+            "r_sigma_fit_mm": 0.0123,
+            "r_level_spread_mm": 0.1132,
+            "r_by_level": {
+              "0.50": 0.371,
+              "0.35": 0.4087
+            },
+            "offset_a_mm": -0.0059,
+            "offset_b_mm": -0.0216,
+            "rms_mm": 0.0217,
+            "blur_mm": 0.0618,
+            "n_inliers": 731,
+            "inlier_frac": 0.899,
+            "n_arc": 218,
+            "applicable": true,
+            "upper_bound_mm": 0.7
+          },
+          {
+            "index": 1,
+            "vertex_xy": [
+              3.823369,
+              -1.672594
+            ],
+            "r_before_mm": 0.1552,
+            "turn_deg": 90.0,
+            "side": "-y",
+            "ok": true,
+            "reason": "",
+            "corner_xy": [
+              3.8234,
+              -1.6726
+            ],
+            "smooth_mm": 0.06,
+            "texture_frac": 0.1937,
+            "n_rays": 813,
+            "n_rim": 813,
+            "r_mm": 0.1794,
+            "r_sigma_mm": 0.0157,
+            "r_sigma_fit_mm": 0.0092,
+            "r_level_spread_mm": 0.0127,
+            "r_by_level": {
+              "0.50": 0.1794,
+              "0.35": 0.1513
+            },
+            "offset_a_mm": 0.0946,
+            "offset_b_mm": -0.0066,
+            "rms_mm": 0.0157,
+            "blur_mm": 0.0618,
+            "n_inliers": 730,
+            "inlier_frac": 0.898,
+            "n_arc": 76,
+            "applicable": true,
+            "upper_bound_mm": 0.7
+          },
+          {
+            "index": 2,
+            "vertex_xy": [
+              3.823369,
+              1.672594
+            ],
+            "r_before_mm": 0.1552,
+            "turn_deg": 90.0,
+            "side": "+y",
+            "ok": true,
+            "reason": "",
+            "corner_xy": [
+              3.8234,
+              1.6726
+            ],
+            "smooth_mm": 0.06,
+            "texture_frac": 0.1595,
+            "n_rays": 813,
+            "n_rim": 813,
+            "r_mm": 0.0407,
+            "r_sigma_mm": 0.0056,
+            "r_sigma_fit_mm": 0.0056,
+            "r_level_spread_mm": 0.0,
+            "r_by_level": {
+              "0.50": 0.0407,
+              "0.35": 0.0397
+            },
+            "offset_a_mm": -0.0047,
+            "offset_b_mm": 0.1008,
+            "rms_mm": 0.0115,
+            "blur_mm": 0.0618,
+            "n_inliers": 703,
+            "inlier_frac": 0.865,
+            "n_arc": 8,
+            "applicable": true,
+            "upper_bound_mm": 0.7
+          },
+          {
+            "index": 3,
+            "vertex_xy": [
+              1.877822,
+              1.672594
+            ],
+            "r_before_mm": 0.5285,
+            "turn_deg": 90.0,
+            "side": "+y",
+            "ok": false,
+            "reason": "see-through rim not hard at the corner: radius 0.542 mm at level 0.35, 0.440 mm at 0.5, a hard rim moves 0 .. 0.024 mm (sigma 0.3073 mm > 0.05)",
+            "corner_xy": [
+              1.8778,
+              1.6726
+            ],
+            "smooth_mm": 0.06,
+            "texture_frac": 0.1911,
+            "n_rays": 813,
+            "n_rim": 813,
+            "r_mm": 0.4396,
+            "r_sigma_mm": 0.3073,
+            "r_sigma_fit_mm": 0.0041,
+            "r_level_spread_mm": 0.3073,
+            "r_by_level": {
+              "0.50": 0.4396,
+              "0.35": 0.542
+            },
+            "offset_a_mm": -0.0338,
+            "offset_b_mm": -0.0437,
+            "rms_mm": 0.0103,
+            "blur_mm": 0.0618,
+            "n_inliers": 623,
+            "inlier_frac": 0.766,
+            "n_arc": 213,
+            "applicable": true,
+            "upper_bound_mm": 0.7
+          }
+        ],
+        "groups": [
+          {
+            "members": [
+              0,
+              3
+            ],
+            "r_before_mm": 0.5285,
+            "pick": {
+              "ok": false,
+              "reason": "[0] see-through rim not hard at the corner: radius 0.409 mm at level 0.35, 0.371 mm at 0.5, a hard rim moves 0 .. 0.024 mm (sigma 0.1139 mm > 0.05); [1] see-through rim not hard at the corner: radius 0.542 mm at level 0.35, 0.440 mm at 0.5, a hard rim moves 0 .. 0.024 mm (sigma 0.3073 mm > 0.05)",
+              "n_clean": 0
+            },
+            "applied": false
+          },
+          {
+            "members": [
+              1,
+              2
+            ],
+            "r_before_mm": 0.1552,
+            "pick": {
+              "ok": true,
+              "reason": "",
+              "r_mm": 0.0407,
+              "r_sigma_mm": 0.0056,
+              "chosen": 1,
+              "spread_mm": 0.1387,
+              "n_clean": 2
+            },
+            "applied": true,
+            "r_after_mm": 0.0407
+          }
+        ],
+        "corner_vertices_xy": [
+          [
+            3.823369,
+            -1.672594
+          ],
+          [
+            3.823369,
+            1.672594
+          ]
+        ]
+      }
+    },
+    "image_view_id": "v24_p11"
+  },
+  "front_back_symmetric": true
+}

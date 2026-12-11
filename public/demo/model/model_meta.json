@@ -1,0 +1,48 @@
+{
+  "schema": "photocad_studio.model_meta/1",
+  "source_step": "/demo/deliver/ykk_u50_v2-creo12_4.stp",
+  "source_step_sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9",
+  "tessellator": "OCP BRepMesh_IncrementalMesh",
+  "linear_deflection_mm": 0.003,
+  "angular_deflection_rad": 0.12,
+  "solids": 1,
+  "brep_faces": 570,
+  "triangles": 101184,
+  "vertices": 64290,
+  "edge_segments_sharp": 1601,
+  "edge_segments_tangent": 11533,
+  "bbox_step_mm": [
+    -4.0,
+    0.0,
+    -0.0,
+    4.0,
+    21.6,
+    2.25
+  ],
+  "size_mm": {
+    "width_x": 8.0,
+    "length_y": 21.6,
+    "thickness_z": 2.25
+  },
+  "volume_mm3": 142.452,
+  "surface_area_mm2": 340.8716,
+  "gl_axes": "glTF (x, y, z) = STEP (x, z, -y) - centre; units mm",
+  "centre_step_mm": [
+    0.0,
+    10.8,
+    1.125
+  ],
+  "files": {
+    "glb": {
+      "path": "/demo/model/u50_v03.glb",
+      "bytes": 3074388,
+      "sha256": "d0bf912ba1f4538940ac3a992753d55a17664bc6cf05c881c1efdd3dce8f1de6"
+    },
+    "stl": {
+      "path": "/demo/model/ykk_u50_v2-creo12_4.stl",
+      "bytes": 5059284,
+      "sha256": "323585985d40a884203dbd2884d7607d061da5529afa9d7712dc55c9df0f4129"
+    }
+  },
+  "elapsed_s": 3.09
+}

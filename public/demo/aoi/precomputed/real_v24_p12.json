@@ -1,0 +1,403 @@
+{
+ "schema": "photocad_studio.aoi_inspection/1",
+ "mode": "live_cpu",
+ "created": "2026-12-11T17:11:28Z",
+ "source": {
+  "kind": "sample",
+  "sample_id": "real_v24_p12",
+  "title": "实拍 · V24 裤链拉片 p12（手持 + 布带 + 拉链牙）",
+  "origin": "real_photo",
+  "has_gt": false,
+  "url": "/demo/aoi/samples/real_v24_p12.jpg"
+ },
+ "model": {
+  "model_id": "metal_aoi_defect",
+  "version": "v1.0",
+  "status": "candidate",
+  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "sha256_verified": true,
+  "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
+ },
+ "engine": {
+  "runtime": "onnxruntime 1.24.1",
+  "providers": [
+   "CPUExecutionProvider"
+  ],
+  "device": "cpu",
+  "threads": 8,
+  "cuda_visible_devices": ""
+ },
+ "image": {
+  "width": 1600,
+  "height": 1200,
+  "processed_width": 1024,
+  "processed_height": 768,
+  "scale": 0.64,
+  "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
+ },
+ "timing_ms": {
+  "decode": 30.9,
+  "preprocess": 68.8,
+  "inference": 6912.9,
+  "postprocess": 118.9,
+  "total": 7143.2
+ },
+ "class_pixels": {
+  "background": 642909,
+  "good_metal": 99194,
+  "scratch": 731,
+  "dent_pit": 5037,
+  "burr_chip": 9712,
+  "stain_blister": 28849
+ },
+ "class_pct_of_image": {
+  "background": 81.7501,
+  "good_metal": 12.6132,
+  "scratch": 0.093,
+  "dent_pit": 0.6405,
+  "burr_chip": 1.2349,
+  "stain_blister": 3.6683
+ },
+ "part_px": 143523,
+ "defect_px": 44329,
+ "defect_pct_of_part": 30.8863,
+ "defect_pct_by_class_of_part": {
+  "scratch": 0.5093,
+  "dent_pit": 3.5095,
+  "burr_chip": 6.7669,
+  "stain_blister": 20.1006
+ },
+ "components": [
+  {
+   "class": "stain_blister",
+   "area_px": 24178,
+   "bbox": [
+    0,
+    0,
+    270,
+    266
+   ],
+   "mean_prob": 0.9286
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 5018,
+   "bbox": [
+    315,
+    3,
+    384,
+    189
+   ],
+   "mean_prob": 0.9425
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 4519,
+   "bbox": [
+    246,
+    211,
+    337,
+    334
+   ],
+   "mean_prob": 0.8057
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 1809,
+   "bbox": [
+    340,
+    199,
+    389,
+    310
+   ],
+   "mean_prob": 0.8581
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 1528,
+   "bbox": [
+    272,
+    3,
+    339,
+    60
+   ],
+   "mean_prob": 0.6381
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 1162,
+   "bbox": [
+    28,
+    587,
+    96,
+    616
+   ],
+   "mean_prob": 0.7726
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 922,
+   "bbox": [
+    73,
+    547,
+    126,
+    586
+   ],
+   "mean_prob": 0.8567
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 785,
+   "bbox": [
+    301,
+    353,
+    341,
+    387
+   ],
+   "mean_prob": 0.8408
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 733,
+   "bbox": [
+    146,
+    514,
+    198,
+    543
+   ],
+   "mean_prob": 0.8552
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 615,
+   "bbox": [
+    195,
+    461,
+    232,
+    491
+   ],
+   "mean_prob": 0.8533
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 557,
+   "bbox": [
+    117,
+    550,
+    152,
+    576
+   ],
+   "mean_prob": 0.8159
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 466,
+   "bbox": [
+    249,
+    213,
+    290,
+    240
+   ],
+   "mean_prob": 0.7373
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 375,
+   "bbox": [
+    1,
+    626,
+    30,
+    644
+   ],
+   "mean_prob": 0.7032
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 292,
+   "bbox": [
+    136,
+    510,
+    158,
+    534
+   ],
+   "mean_prob": 0.8106
+  },
+  {
+   "class": "scratch",
+   "area_px": 180,
+   "bbox": [
+    558,
+    300,
+    579,
+    323
+   ],
+   "mean_prob": 0.9035
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 149,
+   "bbox": [
+    62,
+    561,
+    78,
+    578
+   ],
+   "mean_prob": 0.5761
+  },
+  {
+   "class": "scratch",
+   "area_px": 133,
+   "bbox": [
+    559,
+    334,
+    580,
+    349
+   ],
+   "mean_prob": 0.8634
+  },
+  {
+   "class": "scratch",
+   "area_px": 101,
+   "bbox": [
+    612,
+    354,
+    624,
+    375
+   ],
+   "mean_prob": 0.8415
+  },
+  {
+   "class": "scratch",
+   "area_px": 83,
+   "bbox": [
+    614,
+    327,
+    621,
+    348
+   ],
+   "mean_prob": 0.821
+  },
+  {
+   "class": "scratch",
+   "area_px": 80,
+   "bbox": [
+    562,
+    322,
+    587,
+    333
+   ],
+   "mean_prob": 0.8364
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 79,
+   "bbox": [
+    231,
+    421,
+    243,
+    432
+   ],
+   "mean_prob": 0.7032
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 69,
+   "bbox": [
+    310,
+    67,
+    325,
+    79
+   ],
+   "mean_prob": 0.5956
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 57,
+   "bbox": [
+    350,
+    223,
+    359,
+    235
+   ],
+   "mean_prob": 0.589
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 46,
+   "bbox": [
+    292,
+    64,
+    299,
+    75
+   ],
+   "mean_prob": 0.5246
+  },
+  {
+   "class": "stain_blister",
+   "area_px": 42,
+   "bbox": [
+    218,
+    412,
+    228,
+    420
+   ],
+   "mean_prob": 0.6009
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 41,
+   "bbox": [
+    279,
+    431,
+    285,
+    442
+   ],
+   "mean_prob": 0.7153
+  },
+  {
+   "class": "scratch",
+   "area_px": 39,
+   "bbox": [
+    574,
+    289,
+    587,
+    296
+   ],
+   "mean_prob": 0.7812
+  },
+  {
+   "class": "scratch",
+   "area_px": 27,
+   "bbox": [
+    614,
+    298,
+    619,
+    307
+   ],
+   "mean_prob": 0.7481
+  }
+ ],
+ "components_total": 28,
+ "components_by_class": {
+  "scratch": 7,
+  "dent_pit": 2,
+  "burr_chip": 9,
+  "stain_blister": 10
+ },
+ "components_below_threshold": 24,
+ "verdict": {
+  "state": "review",
+  "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
+  "min_component_px": 25
+ },
+ "masks": {
+  "label_png": "/demo/aoi/precomputed/real_v24_p12_label.png",
+  "heat_png": {
+   "scratch": "/demo/aoi/precomputed/real_v24_p12_scratch.png",
+   "dent_pit": "/demo/aoi/precomputed/real_v24_p12_dent_pit.png",
+   "burr_chip": "/demo/aoi/precomputed/real_v24_p12_burr_chip.png",
+   "stain_blister": "/demo/aoi/precomputed/real_v24_p12_stain_blister.png"
+  },
+  "encoding": "label: uint8 class id per pixel; heat: uint8 = round(255 x softmax probability)"
+ }
+}

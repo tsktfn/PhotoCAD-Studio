@@ -1,0 +1,177 @@
+{
+  "schema_version": "evidence_gate.audit_ledger.v1",
+  "entry_count": 10,
+  "entries": [
+    {
+      "stage": "outline_family",
+      "feature_id": "outer_planform",
+      "action": "override",
+      "before": {
+        "default_family": "waisted_ear_tab",
+        "family_best": {
+          "waisted_ear_tab": {
+            "variant": null,
+            "rms_mm": null,
+            "bic": null,
+            "error": "hides the rim in 4 separate runs (> 2)"
+          },
+          "straight_rounded_tab": {
+            "variant": "convex_knee:flat+flat",
+            "rms_mm": 0.03798,
+            "bic": -166.312,
+            "hidden_frac": 0.2993,
+            "k": 8
+          }
+        }
+      },
+      "after": {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:flat+flat",
+        "rms_mm": 0.03798
+      },
+      "reason": "outline family chosen by rim BIC: straight_rounded_tab (convex_knee:flat+flat), RMS 0.0380 mm",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "outer_planform.outline_family",
+      "timestamp": "2026-12-11T15:43:46Z"
+    },
+    {
+      "stage": "v24_acceptance",
+      "feature_id": "outer_planform",
+      "action": "override",
+      "before": 14.9535,
+      "after": 17.096799,
+      "reason": "head end hidden under the slider: outline run on along its head-side line to close the window (slot +0.4, end bar 1.0 side beams; side beam 1.476 mm measured)",
+      "sensor_name": null,
+      "blind_zone_triggered": true,
+      "approved_non_blind": false,
+      "param_name": "length_mm",
+      "timestamp": "2026-12-11T15:43:50Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "outer_planform",
+      "action": "clamp",
+      "before": 17.0968,
+      "after": 17.1,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.1 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "outer_planform.length_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 0.4533,
+      "after": 0.45,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.h_tail_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 0.4533,
+      "after": 0.45,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.h_mid_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 0.4533,
+      "after": 0.45,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.h_tip_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 6.867,
+      "after": 6.85,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.x_knee1_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 9.919,
+      "after": 9.9,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.x_knee2_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "side_wedge_profile",
+      "action": "clamp",
+      "before": 14.039,
+      "after": 14.05,
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the 0.05 mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "side_wedge_profile.x_knee3_mm",
+      "timestamp": "2026-12-11T15:43:51Z"
+    },
+    {
+      "stage": "plan_compiler",
+      "feature_id": "through_holes",
+      "action": "clamp",
+      "before": {
+        "x": [
+          8.114,
+          15.6205
+        ],
+        "W": 4.0147,
+        "r": [
+          1.347,
+          1.347
+        ]
+      },
+      "after": {
+        "x": [
+          8.1,
+          15.6
+        ],
+        "W": 4.0,
+        "r": [
+          1.35,
+          1.35
+        ]
+      },
+      "reason": "G02f drawing-friendly regularization (G02f): snapped to the None mm grid within the move cap 0.05 mm.",
+      "sensor_name": null,
+      "blind_zone_triggered": false,
+      "approved_non_blind": true,
+      "param_name": "through_holes.H02",
+      "timestamp": "2026-12-11T15:43:51Z"
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "schema": "photocad_studio.asset_index/1",
+  "release": "0.4.0",
+  "copies": [
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_diamond_knurl.stp",
+      "dst": "/demo/patterns/anti_slip_diamond_knurl.stp",
+      "bytes": 2725862,
+      "sha256": "94af994847560a0c9f29fa8725e7cd1fa981562587ca7293f9e91b8c7eb718f7"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_diamond_knurl.report.json",
+      "dst": "/demo/patterns/anti_slip_diamond_knurl.report.json",
+      "bytes": 3064,
+      "sha256": "0127e30aee01ff15a08363e90781d32bfd6190559fbb64b4edc74366b52c3216"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_diamond_knurl.cad_ops.json",
+      "dst": "/demo/patterns/anti_slip_diamond_knurl.cad_ops.json",
+      "bytes": 18204,
+      "sha256": "4e723c501b2cca3b6e00cc687bd23afa9b3aa3f7cb81a32e1cb51f186875e47f"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_hex_dots.stp",
+      "dst": "/demo/patterns/anti_slip_hex_dots.stp",
+      "bytes": 807245,
+      "sha256": "9c322d6e0fd6018ca79840810ffef45a8f641c6dbd8bca943fd994124c280d1b"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_hex_dots.report.json",
+      "dst": "/demo/patterns/anti_slip_hex_dots.report.json",
+      "bytes": 3059,
+      "sha256": "b47bc1ea1da320b3f54aeb3e1494cf389d89bfa208f8ac7e9c2c3c883640e4ee"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_hex_dots.cad_ops.json",
+      "dst": "/demo/patterns/anti_slip_hex_dots.cad_ops.json",
+      "bytes": 22706,
+      "sha256": "f718b497462622602f275be94551b4b9931c103e42f2411fc797b9facb29167a"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_arc_ribs.stp",
+      "dst": "/demo/patterns/anti_slip_arc_ribs.stp",
+      "bytes": 488478,
+      "sha256": "3285c2cdca7e38e8abb2727105adaa5c2d1e36eb071af0f56331aedbb1d6f705"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_arc_ribs.report.json",
+      "dst": "/demo/patterns/anti_slip_arc_ribs.report.json",
+      "bytes": 3048,
+      "sha256": "7fb779402c8bdad1ae352878ea87b068f237edd0e66fef97b07884cacc255f6e"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_arc_ribs.cad_ops.json",
+      "dst": "/demo/patterns/anti_slip_arc_ribs.cad_ops.json",
+      "bytes": 18326,
+      "sha256": "d5a0ca9dd5db05ec63b909573ef050664af33a30e1e66019f5a75c571cae4613"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\showcase_summary.json",
+      "dst": "/demo/patterns/showcase_summary.json",
+      "bytes": 10058,
+      "sha256": "9f2c84f0acb82df204b64b72753a3b9e6f649372dd1744c1890dace7e3d96b58"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/anti_slip_3d_showcase.png",
+      "bytes": 1794003,
+      "sha256": "385f2b0d7bec30bd032734969226033ee9d953cddcf57c8c506c0cf8253b4abe"
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate3\\gate3_u50_blind_test.jpg",
+      "dst": "/demo/synthlab/gate3_u50_blind_test.jpg",
+      "bytes": 1428263,
+      "sha256": "c545241bdf04f3d6e3eb79f33f6b3110cb88c9f0b865a3bf50d2e28b1bff6301"
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate3\\gate3_v24_blind_test.jpg",
+      "dst": "/demo/synthlab/gate3_v24_blind_test.jpg",
+      "bytes": 1537762,
+      "sha256": "4443cc86d62def05a7b416656803ad7f13413bb0fc8321339637d376be773e6e"
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate3\\gate3_blind_stats.json",
+      "dst": "/demo/synthlab/gate3_blind_stats.json",
+      "bytes": 1845,
+      "sha256": "0104fbae79464cf89a277e40aff94feccf74602e27c7878e95adcd522a9f535e"
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate2\\training_curves.png",
+      "dst": "/demo/synthlab/training_curves.png",
+      "bytes": 164607,
+      "sha256": "ce71b534c3db98237eebc802efd7dc980c940eeea2574efa7a661bb865fb66bd"
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate2\\gate2_val_metrics.json",
+      "dst": "/demo/synthlab/gate2_val_metrics.json",
+      "bytes": 36512,
+      "sha256": "b522554c0389c13e3ac2c3caf6b75dd3340c036471a27a7d9a1d0a94d6a82333"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\u50_v03_auto_layout_a4.svg",
+      "dst": "/demo/drawing_v2/u50_v03_auto_layout_a4.svg",
+      "bytes": 498527,
+      "sha256": "3ea704c19d3b6d6989fafad737cef8ebbcbddefa99462e7b7f68417d2c824412"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\u50_v03_auto_layout_a4.png",
+      "dst": "/demo/drawing_v2/u50_v03_auto_layout_a4.png",
+      "bytes": 602997,
+      "sha256": "fdf93090661656cf33a88cdff0c6116c77fb8e7c8ba52350147bfe24aebcc3f7"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\u50_v03_auto_layout_a4.json",
+      "dst": "/demo/drawing_v2/u50_v03_auto_layout_a4.json",
+      "bytes": 5616,
+      "sha256": "99291f47c2cab620e6f7cc7ed3d099ae080eee3638c03072270a2aca999d661f"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\stress_grid.png",
+      "dst": "/demo/drawing_v2/stress_grid.png",
+      "bytes": 916879,
+      "sha256": "f67f60a8f294f15f3cf8cd0b7e96e83c37300adb8b2b0009d2933b791250c46b"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/preview_before_after.png",
+      "bytes": 263074,
+      "sha256": "c61cdc2a288663e301a8d843fa3e03b3f9dc2bbc8bc769f700cb55c7e511e358"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_conflict.png",
+      "dst": "/demo/sketch2d/preview_conflict.png",
+      "bytes": 69964,
+      "sha256": "fe79e8a8d732c731ede2a0f0bb5c41abc0deeaaefe15caa30ac761bf96242fe6"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\demo_summary.json",
+      "dst": "/demo/sketch2d/demo_summary.json",
+      "bytes": 6217,
+      "sha256": "fe9d5f5b45b03c4365a1d8ee3a5d68d7d16251b8c23f36cfa6d66761cb88eb8c"
+    }
+  ],
+  "derived": [
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/showcase.jpg",
+      "w": 2400,
+      "h": 1389,
+      "bytes": 352058,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/diamond_knurl_whole.jpg",
+      "w": 720,
+      "h": 515,
+      "bytes": 37379,
+      "crop": [
+        22,
+        224,
+        1254,
+        1106
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/diamond_knurl_closeup.jpg",
+      "w": 1200,
+      "h": 860,
+      "bytes": 53844,
+      "crop": [
+        22,
+        1122,
+        1254,
+        2005
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/hex_dots_whole.jpg",
+      "w": 720,
+      "h": 515,
+      "bytes": 37626,
+      "crop": [
+        1300,
+        224,
+        2532,
+        1106
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/hex_dots_closeup.jpg",
+      "w": 1200,
+      "h": 860,
+      "bytes": 75588,
+      "crop": [
+        1300,
+        1122,
+        2532,
+        2005
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/arc_ribs_whole.jpg",
+      "w": 720,
+      "h": 515,
+      "bytes": 34853,
+      "crop": [
+        2576,
+        224,
+        3808,
+        1106
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\patterns\\anti_slip_3d_showcase.png",
+      "dst": "/demo/patterns/web/arc_ribs_closeup.jpg",
+      "w": 1200,
+      "h": 860,
+      "bytes": 63354,
+      "crop": [
+        2576,
+        1122,
+        3808,
+        2005
+      ]
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\oblique_pbr_rgb.png",
+      "dst": "/demo/patterns/web/u50_whole.jpg",
+      "w": 720,
+      "h": 480,
+      "bytes": 27228,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate3\\gate3_u50_blind_test.jpg",
+      "dst": "/demo/synthlab/web/u50_thumb.jpg",
+      "w": 520,
+      "h": 445,
+      "bytes": 72255,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate3\\gate3_v24_blind_test.jpg",
+      "dst": "/demo/synthlab/web/v24_thumb.jpg",
+      "w": 416,
+      "h": 520,
+      "bytes": 63427,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-SynthLab\\outputs\\gate2\\training_curves.png",
+      "dst": "/demo/synthlab/web/training_curves_thumb.jpg",
+      "w": 520,
+      "h": 201,
+      "bytes": 17045,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\stress_grid.png",
+      "dst": "/demo/drawing_v2/web/stress_grid_thumb.jpg",
+      "w": 516,
+      "h": 520,
+      "bytes": 53229,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing\\u50_v03_auto_layout_a4.png",
+      "dst": "/demo/drawing_v2/web/a4_thumb.jpg",
+      "w": 520,
+      "h": 368,
+      "bytes": 32669,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/plate_fillets_holes_before.png",
+      "w": 715,
+      "h": 452,
+      "bytes": 33688,
+      "crop": [
+        0,
+        104,
+        715,
+        556
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/plate_fillets_holes_after.png",
+      "w": 715,
+      "h": 452,
+      "bytes": 26616,
+      "crop": [
+        715,
+        104,
+        1430,
+        556
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/l_bracket_before.png",
+      "w": 715,
+      "h": 444,
+      "bytes": 27959,
+      "crop": [
+        0,
+        560,
+        715,
+        1004
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/l_bracket_after.png",
+      "w": 715,
+      "h": 444,
+      "bytes": 21053,
+      "crop": [
+        715,
+        560,
+        1430,
+        1004
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/slot_link_before.png",
+      "w": 715,
+      "h": 288,
+      "bytes": 31260,
+      "crop": [
+        0,
+        1068,
+        715,
+        1356
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/slot_link_after.png",
+      "w": 715,
+      "h": 288,
+      "bytes": 26718,
+      "crop": [
+        715,
+        1068,
+        1430,
+        1356
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/trapezoid_60deg_before.png",
+      "w": 715,
+      "h": 436,
+      "bytes": 31273,
+      "crop": [
+        0,
+        1452,
+        715,
+        1888
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+      "dst": "/demo/sketch2d/web/trapezoid_60deg_after.png",
+      "w": 715,
+      "h": 436,
+      "bytes": 32665,
+      "crop": [
+        715,
+        1452,
+        1430,
+        1888
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_conflict.png",
+      "dst": "/demo/sketch2d/web/conflict_before.png",
+      "w": 715,
+      "h": 423,
+      "bytes": 30551,
+      "crop": [
+        0,
+        50,
+        715,
+        473
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_conflict.png",
+      "dst": "/demo/sketch2d/web/conflict_after.png",
+      "w": 715,
+      "h": 423,
+      "bytes": 23051,
+      "crop": [
+        715,
+        50,
+        1430,
+        473
+      ]
+    }
+  ]
+}

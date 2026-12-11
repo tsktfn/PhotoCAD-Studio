@@ -1,0 +1,200 @@
+{
+  "source": "stepped_flange",
+  "profile": "asme_y14_5_a4",
+  "standard": "asme_y14_5_a4",
+  "family": "ASME",
+  "legacy": false,
+  "base_standard": null,
+  "declared_overrides": {},
+  "projection": "third_angle",
+  "text_orientation": "unidirectional",
+  "general_tolerance": "ASME Y14.5-2018",
+  "orientation": "vertical",
+  "scale": "1:1",
+  "iso_scale": "1:2",
+  "quality": {
+    "text_collisions": 0,
+    "text_line_hits": 0,
+    "view_overlaps": 0,
+    "out_of_frame": 0,
+    "line_crossings": 0,
+    "line_overlaps": 0,
+    "ext_crossings": 0,
+    "line_spacing": 0,
+    "must_show_total": 6,
+    "must_show_placed": 6,
+    "dims_total": 6,
+    "dims_placed": 6,
+    "dropped_optional": 0,
+    "balance": 0.5,
+    "readability": 93.5,
+    "score": 84.575,
+    "hard_violations": 0,
+    "must_show_coverage": 1.0,
+    "hard_ok": true
+  },
+  "solver": {
+    "status": "optimal",
+    "solve_time_s": 0.055,
+    "candidates": 194,
+    "rows": 385
+  },
+  "dimensions": [
+    {
+      "key": "overall.D",
+      "view": "front",
+      "role": "overall",
+      "text": "Ø60",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 1
+    },
+    {
+      "key": "front.hole0.D",
+      "view": "front",
+      "role": "hole_d",
+      "text": "6X Ø6",
+      "must_show": true,
+      "placed": true,
+      "form": "leader",
+      "side": "leader",
+      "tier": 0
+    },
+    {
+      "key": "front.pcd0",
+      "view": "front",
+      "role": "pcd",
+      "text": "Ø46",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 0
+    },
+    {
+      "key": "front.hole1.D",
+      "view": "front",
+      "role": "hole_d",
+      "text": "Ø20",
+      "must_show": true,
+      "placed": true,
+      "form": "leader",
+      "side": "leader",
+      "tier": 0
+    },
+    {
+      "key": "overall.T",
+      "view": "A-A",
+      "role": "overall",
+      "text": "10",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 0
+    },
+    {
+      "key": "A-A.step0",
+      "view": "A-A",
+      "role": "step_thickness",
+      "text": "6",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "bottom",
+      "tier": 0
+    }
+  ],
+  "must_show_missing": [],
+  "hole_dims_placed": 2,
+  "hole_dims_total": 2,
+  "holes": [
+    {
+      "id": 0,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 4
+    },
+    {
+      "id": 1,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 3
+    },
+    {
+      "id": 2,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 4
+    },
+    {
+      "id": 3,
+      "W": 20.0,
+      "L": 20.0,
+      "circular": true,
+      "D": 20.0,
+      "exact_extremes": 4
+    },
+    {
+      "id": 4,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 3
+    },
+    {
+      "id": 5,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 4
+    },
+    {
+      "id": 6,
+      "W": 6.0,
+      "L": 6.0,
+      "circular": true,
+      "D": 6.0,
+      "exact_extremes": 4
+    }
+  ],
+  "general_notes": [],
+  "draft_angles_deg": [],
+  "exact_extremes": {
+    "refined": 30,
+    "total": 32,
+    "ratio": 0.9375
+  },
+  "timings": {
+    "view:front": 0.05706460005603731,
+    "view:A-A": 0.051105499966070056,
+    "view:back": 0.0016742999432608485,
+    "view:end": 0.003323800046928227,
+    "view:iso": 0.004763799952343106,
+    "features": 0.009398499969393015,
+    "total": 0.12970459996722639,
+    "compose": 0.06662950001191348,
+    "pipeline": 0.20114669995382428
+  },
+  "attempts": [
+    {
+      "scale": "1:1",
+      "status": "optimal",
+      "hard_ok": true,
+      "violations": 0,
+      "must_show": "6/6",
+      "solve_time_s": 0.055
+    }
+  ],
+  "warnings": []
+}

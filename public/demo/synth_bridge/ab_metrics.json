@@ -1,0 +1,2891 @@
+{
+  "schema": "synth-bridge-ab/1",
+  "generated": "2026-12-11T23:18:43",
+  "inputs": {
+    "u50_front": {
+      "photo": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+      "sam3_mask": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\u50_master_baseline\\stage1_coldstart\\work\\seg\\v2_front_bare_pull.png"
+    },
+    "u50_oblique": {
+      "photo": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+      "sam3_mask": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\u50_master_baseline\\stage1_coldstart\\work\\seg\\v2_oblique_phone_sharp_pull.png"
+    },
+    "v24_p9": {
+      "photo": "E:\\DWG-2D-3D-photo-lab\\实验\\2026-11-30-V24换件YKK裤链拉片\\photos\\p9.jpg",
+      "sam3_mask": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\v24_smoke\\original_final\\work\\seg\\v24_p9_pull.png"
+    },
+    "v24_p10": {
+      "photo": "E:\\DWG-2D-3D-photo-lab\\实验\\2026-11-30-V24换件YKK裤链拉片\\photos\\p10.jpg",
+      "sam3_mask": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\v24_smoke\\original_final\\work\\seg\\v24_p10_pull.png"
+    },
+    "v24_p12": {
+      "photo": "E:\\DWG-2D-3D-photo-lab\\实验\\2026-11-30-V24换件YKK裤链拉片\\photos\\p12.jpg",
+      "sam3_mask": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\v24_smoke\\original_final\\work\\seg\\v24_p12_pull.png"
+    }
+  },
+  "model": {
+    "weights_path": "E:\\PhotoCAD-SynthLab\\checkpoints\\best_model_v2.pt",
+    "weights_sha256": "ab843019377638e9ac8fffeba0fedc8b9578327c275cfbd459e816470d28b271",
+    "weights_bytes": 362265639,
+    "weights_format": "pt"
+  },
+  "runner": {
+    "kind": "torch_subprocess",
+    "weights": "E:\\PhotoCAD-SynthLab\\checkpoints\\best_model_v2.pt",
+    "device": "cuda",
+    "precision": "bf16",
+    "worker": {
+      "pid": 29740,
+      "torch": "2.11.0+cu128",
+      "transformers": "5.27.0",
+      "device": "cuda",
+      "precision": "bf16",
+      "checkpoint_load": "weights_only",
+      "epoch": 17,
+      "class_names": [
+        "background",
+        "metal_body",
+        "see_through_hole",
+        "rail_bevel_slope",
+        "frosted_recess"
+      ],
+      "fpn_dim": 192,
+      "strict_state_dict": true,
+      "cuda_visible_devices": "0",
+      "cuda_device_name": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+    }
+  },
+  "infer_started": "2026-12-11T23:04:25",
+  "infer_finished": "2026-12-11T23:04:52",
+  "cuda_visible_devices": "0",
+  "protocol": "SynthSegBackend default: global 1022 + overlapping 2x2 tiles, work <= 2048, raw argmax; ROI-refined = same protocol on the first pass's part bbox (+8 %)",
+  "references_v03": {
+    "r_leg_end_contour_fit_sam3_mm": 0.8556,
+    "r_leg_end_see_through_mm": {
+      "-y": 0.2489,
+      "+y": 0.455
+    },
+    "recess_tail_x_mm": 8.3916,
+    "recess_head_chord_x_mm": 12.4587,
+    "recess_head_apex_x_mm": 12.7163,
+    "recess_chord_half_width_mm": 2.4706
+  },
+  "images": {
+    "u50_front": {
+      "image_hw": [
+        3504,
+        2336
+      ],
+      "sam3_alignment": {
+        "rot90_k": 0,
+        "flip": false,
+        "mean_abs_diff": 0.882
+      },
+      "inference_ms": 595.96,
+      "runner_calls": [
+        {
+          "input_hw": [
+            1022,
+            686
+          ],
+          "runner_ms": 67.58
+        },
+        {
+          "input_hw": [
+            1022,
+            686
+          ],
+          "runner_ms": 45.68
+        },
+        {
+          "input_hw": [
+            1022,
+            686
+          ],
+          "runner_ms": 46.7
+        },
+        {
+          "input_hw": [
+            1022,
+            686
+          ],
+          "runner_ms": 43.13
+        },
+        {
+          "input_hw": [
+            1022,
+            686
+          ],
+          "runner_ms": 43.79
+        }
+      ],
+      "class_pixel_counts": {
+        "background": 7475692,
+        "metal_body": 351913,
+        "see_through_hole": 180982,
+        "rail_bevel_slope": 28214,
+        "frosted_recess": 148543
+      },
+      "fp_synthlab_v2": {
+        "tol_px": 51,
+        "fp_px": 0,
+        "bg_px": 7263513,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 100.0,
+        "regions_fp_pct": {
+          "tape_right": 0.0,
+          "tape_bottom": 0.0
+        }
+      },
+      "fp_sam3": {
+        "tol_px": 51,
+        "fp_px": 0,
+        "bg_px": 7263513,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 63.57,
+        "regions_fp_pct": {
+          "tape_right": 0.0,
+          "tape_bottom": 0.0
+        }
+      },
+      "part_coverage_filled_pct": {
+        "synthlab_v2": 100.0,
+        "sam3": 100.0
+      },
+      "hole_components_raw": 2,
+      "roi_refined": {
+        "roi_xyxy": [
+          634,
+          961,
+          1308,
+          2700
+        ],
+        "inference_ms": 253.64,
+        "hole_components_raw": 3
+      }
+    },
+    "u50_oblique": {
+      "image_hw": [
+        3072,
+        4096
+      ],
+      "sam3_alignment": {
+        "rot90_k": 0,
+        "flip": false,
+        "mean_abs_diff": 0.671
+      },
+      "inference_ms": 576.65,
+      "runner_calls": [
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 45.49
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 55.84
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 46.93
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 50.23
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 43.8
+        }
+      ],
+      "class_pixel_counts": {
+        "background": 11808696,
+        "metal_body": 423032,
+        "see_through_hole": 180496,
+        "rail_bevel_slope": 49928,
+        "frosted_recess": 120760
+      },
+      "fp_synthlab_v2": {
+        "tol_px": 61,
+        "fp_px": 0,
+        "bg_px": 11555479,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 100.0,
+        "regions_fp_pct": {
+          "tape_above": 0.0,
+          "tape_right": 0.0,
+          "tape_below": 0.0
+        }
+      },
+      "fp_sam3": {
+        "tol_px": 61,
+        "fp_px": 0,
+        "bg_px": 11555479,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 56.02,
+        "regions_fp_pct": {
+          "tape_above": 0.0,
+          "tape_right": 0.0,
+          "tape_below": 0.0
+        }
+      },
+      "part_coverage_filled_pct": {
+        "synthlab_v2": 100.0,
+        "sam3": 72.88
+      },
+      "hole_components_raw": 6,
+      "roi_refined": {
+        "roi_xyxy": [
+          1020,
+          1211,
+          2908,
+          1907
+        ],
+        "inference_ms": 294.04,
+        "hole_components_raw": 4
+      }
+    },
+    "v24_p9": {
+      "image_hw": [
+        1500,
+        2000
+      ],
+      "sam3_alignment": {
+        "rot90_k": 0,
+        "flip": false,
+        "mean_abs_diff": 0.239
+      },
+      "inference_ms": 543.4,
+      "runner_calls": [
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 39.71
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 47.51
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 46.57
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 42.35
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 45.96
+        }
+      ],
+      "class_pixel_counts": {
+        "background": 2991891,
+        "metal_body": 5597,
+        "see_through_hole": 0,
+        "rail_bevel_slope": 319,
+        "frosted_recess": 2193
+      },
+      "fp_synthlab_v2": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2571305,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 1.68,
+        "regions_fp_pct": {
+          "slider_teeth": 2.458,
+          "cloth": 0.0,
+          "table_glare": 0.0,
+          "wood": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 2.09
+      },
+      "fp_sam3": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2571305,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 99.93,
+        "regions_fp_pct": {
+          "slider_teeth": 0.0,
+          "cloth": 0.0,
+          "table_glare": 0.0,
+          "wood": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 2.88
+      },
+      "part_coverage_filled_pct": {
+        "synthlab_v2": 1.68,
+        "sam3": 99.93
+      },
+      "hole_components_raw": 0
+    },
+    "v24_p10": {
+      "image_hw": [
+        2000,
+        1500
+      ],
+      "sam3_alignment": {
+        "rot90_k": 0,
+        "flip": false,
+        "mean_abs_diff": 0.245
+      },
+      "inference_ms": 589.55,
+      "runner_calls": [
+        {
+          "input_hw": [
+            1022,
+            770
+          ],
+          "runner_ms": 54.96
+        },
+        {
+          "input_hw": [
+            1022,
+            770
+          ],
+          "runner_ms": 47.69
+        },
+        {
+          "input_hw": [
+            1022,
+            770
+          ],
+          "runner_ms": 49.13
+        },
+        {
+          "input_hw": [
+            1022,
+            770
+          ],
+          "runner_ms": 49.39
+        },
+        {
+          "input_hw": [
+            1022,
+            770
+          ],
+          "runner_ms": 49.21
+        }
+      ],
+      "class_pixel_counts": {
+        "background": 2741652,
+        "metal_body": 157634,
+        "see_through_hole": 57543,
+        "rail_bevel_slope": 9690,
+        "frosted_recess": 33481
+      },
+      "fp_synthlab_v2": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2330452,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 99.95,
+        "regions_fp_pct": {
+          "slider_teeth": 2.415,
+          "cloth": 0.0,
+          "finger": 0.0,
+          "table_glare": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 4.86
+      },
+      "fp_sam3": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2330452,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 65.36,
+        "regions_fp_pct": {
+          "slider_teeth": 0.683,
+          "cloth": 0.0,
+          "finger": 0.0,
+          "table_glare": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 1.66
+      },
+      "part_coverage_filled_pct": {
+        "synthlab_v2": 99.95,
+        "sam3": 71.53
+      },
+      "hole_components_raw": 3
+    },
+    "v24_p12": {
+      "image_hw": [
+        1500,
+        2000
+      ],
+      "sam3_alignment": {
+        "rot90_k": 0,
+        "flip": false,
+        "mean_abs_diff": 0.264
+      },
+      "inference_ms": 573.0,
+      "runner_calls": [
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 44.95
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 45.57
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 46.31
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 50.57
+        },
+        {
+          "input_hw": [
+            770,
+            1022
+          ],
+          "runner_ms": 50.6
+        }
+      ],
+      "class_pixel_counts": {
+        "background": 2767229,
+        "metal_body": 144944,
+        "see_through_hole": 54595,
+        "rail_bevel_slope": 3414,
+        "frosted_recess": 29818
+      },
+      "fp_synthlab_v2": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2406508,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 100.0,
+        "regions_fp_pct": {
+          "slider_teeth": 7.339,
+          "cloth": 0.0,
+          "table_glare": 0.0,
+          "wood": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 8.92
+      },
+      "fp_sam3": {
+        "tol_px": 30,
+        "fp_px": 0,
+        "bg_px": 2406508,
+        "fp_pct_of_bg": 0.0,
+        "part_coverage_pct": 56.38,
+        "regions_fp_pct": {
+          "slider_teeth": 6.73,
+          "cloth": 0.0,
+          "table_glare": 0.0,
+          "wood": 0.0
+        },
+        "fp_pct_in_excluded_slider_teeth": 5.98
+      },
+      "part_coverage_filled_pct": {
+        "synthlab_v2": 100.0,
+        "sam3": 68.9
+      },
+      "hole_components_raw": 2
+    }
+  },
+  "guards": {
+    "u50_front": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "u50_front",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 8185344,
+          "fg_px": 709652,
+          "n_components": 1,
+          "main_px": 709652,
+          "filled_px": 709652,
+          "part_image_frac": 0.086698,
+          "main_share": 1.0,
+          "long_side_px": 1472.01,
+          "short_side_px": 541.2,
+          "aspect": 2.72,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": 2,
+      "hole_count_raw": 2,
+      "hole_count_kept": 2,
+      "hole_count_status": "matches_cad",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 100662,
+          "bbox_xyxy": [
+            829,
+            2069,
+            1084,
+            2502
+          ],
+          "centroid_xy": [
+            955.72,
+            2289.31
+          ],
+          "frac_of_part": 0.141847,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0741,
+            "metal_body": 0.9168,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0091,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (14.185 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 80320,
+          "bbox_xyxy": [
+            819,
+            1198,
+            1142,
+            1477
+          ],
+          "centroid_xy": [
+            979.72,
+            1339.55
+          ],
+          "frac_of_part": 0.113182,
+          "frac_of_largest": 0.797918,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.7296,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0792,
+            "frosted_recess": 0.1913
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (11.318 % of the part, 79.8 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        }
+      ],
+      "priors": [
+        "cad_hole_area_ratio_min",
+        "expected_hole_count",
+        "relief_zone"
+      ]
+    },
+    "u50_front_roi_refined": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "u50_front_roi",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 8185344,
+          "fg_px": 718140,
+          "n_components": 1,
+          "main_px": 718140,
+          "filled_px": 718140,
+          "part_image_frac": 0.087735,
+          "main_share": 1.0,
+          "long_side_px": 1474.41,
+          "short_side_px": 542.17,
+          "aspect": 2.719,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": 2,
+      "hole_count_raw": 3,
+      "hole_count_kept": 2,
+      "hole_count_status": "matches_cad_after_filter",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 99405,
+          "bbox_xyxy": [
+            832,
+            2070,
+            1081,
+            2502
+          ],
+          "centroid_xy": [
+            955.25,
+            2290.26
+          ],
+          "frac_of_part": 0.13842,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0671,
+            "metal_body": 0.9281,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0048,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (13.842 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 79498,
+          "bbox_xyxy": [
+            820,
+            1202,
+            1133,
+            1479
+          ],
+          "centroid_xy": [
+            975.67,
+            1342.91
+          ],
+          "frac_of_part": 0.1107,
+          "frac_of_largest": 0.799738,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.8395,
+            "see_through_hole": 0.0022,
+            "rail_bevel_slope": 0.0801,
+            "frosted_recess": 0.0782
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (11.070 % of the part, 80.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 3,
+          "area_px": 262,
+          "bbox_xyxy": [
+            1041,
+            1534,
+            1056,
+            1559
+          ],
+          "centroid_xy": [
+            1048.83,
+            1545.01
+          ],
+          "frac_of_part": 0.000365,
+          "frac_of_largest": 0.002636,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.036 % of the part / 0.3 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        }
+      ],
+      "priors": [
+        "cad_hole_area_ratio_min",
+        "expected_hole_count",
+        "relief_zone"
+      ]
+    },
+    "u50_oblique": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "u50_oblique",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 12582912,
+          "fg_px": 774216,
+          "n_components": 1,
+          "main_px": 774216,
+          "filled_px": 774216,
+          "part_image_frac": 0.061529,
+          "main_share": 1.0,
+          "long_side_px": 1608.57,
+          "short_side_px": 551.11,
+          "aspect": 2.919,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": 2,
+      "hole_count_raw": 6,
+      "hole_count_kept": 2,
+      "hole_count_status": "matches_cad_after_filter",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 93168,
+          "bbox_xyxy": [
+            2228,
+            1476,
+            2694,
+            1706
+          ],
+          "centroid_xy": [
+            2463.34,
+            1589.94
+          ],
+          "frac_of_part": 0.120339,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0509,
+            "metal_body": 0.91,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0391,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (12.034 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 79212,
+          "bbox_xyxy": [
+            1280,
+            1406,
+            1592,
+            1692
+          ],
+          "centroid_xy": [
+            1435.63,
+            1553.55
+          ],
+          "frac_of_part": 0.102313,
+          "frac_of_largest": 0.850206,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.7903,
+            "see_through_hole": 0.0128,
+            "rail_bevel_slope": 0.0619,
+            "frosted_recess": 0.1349
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (10.231 % of the part, 85.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 3,
+          "area_px": 4508,
+          "bbox_xyxy": [
+            1648,
+            1582,
+            1744,
+            1646
+          ],
+          "centroid_xy": [
+            1694.98,
+            1616.15
+          ],
+          "frac_of_part": 0.005823,
+          "frac_of_largest": 0.048386,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.992,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.008
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.582 % of the part / 4.8 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        },
+        {
+          "rank": 4,
+          "area_px": 3392,
+          "bbox_xyxy": [
+            1644,
+            1458,
+            1766,
+            1500
+          ],
+          "centroid_xy": [
+            1701.33,
+            1482.01
+          ],
+          "frac_of_part": 0.004381,
+          "frac_of_largest": 0.036407,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.9906,
+            "see_through_hole": 0.0094,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.438 % of the part / 3.6 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        },
+        {
+          "rank": 5,
+          "area_px": 152,
+          "bbox_xyxy": [
+            1686,
+            1514,
+            1700,
+            1528
+          ],
+          "centroid_xy": [
+            1692.71,
+            1519.92
+          ],
+          "frac_of_part": 0.000196,
+          "frac_of_largest": 0.001631,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.020 % of the part / 0.2 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        },
+        {
+          "rank": 6,
+          "area_px": 64,
+          "bbox_xyxy": [
+            1674,
+            1510,
+            1682,
+            1520
+          ],
+          "centroid_xy": [
+            1677.25,
+            1514.0
+          ],
+          "frac_of_part": 8.3e-05,
+          "frac_of_largest": 0.000687,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.008 % of the part / 0.1 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        }
+      ],
+      "priors": [
+        "cad_hole_area_ratio_min",
+        "expected_hole_count",
+        "relief_zone"
+      ]
+    },
+    "u50_oblique_roi_refined": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "u50_oblique_roi",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 12582912,
+          "fg_px": 745432,
+          "n_components": 4,
+          "main_px": 745417,
+          "filled_px": 756857,
+          "part_image_frac": 0.06015,
+          "main_share": 1.0,
+          "long_side_px": 1742.48,
+          "short_side_px": 509.63,
+          "aspect": 3.419,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": 2,
+      "hole_count_raw": 4,
+      "hole_count_kept": 2,
+      "hole_count_status": "matches_cad_after_filter",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 91620,
+          "bbox_xyxy": [
+            2228,
+            1480,
+            2696,
+            1704
+          ],
+          "centroid_xy": [
+            2464.97,
+            1590.69
+          ],
+          "frac_of_part": 0.121053,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0159,
+            "metal_body": 0.9833,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0007,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (12.105 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 67426,
+          "bbox_xyxy": [
+            1283,
+            1410,
+            1591,
+            1688
+          ],
+          "centroid_xy": [
+            1425.72,
+            1555.51
+          ],
+          "frac_of_part": 0.089087,
+          "frac_of_largest": 0.735931,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0954,
+            "metal_body": 0.8707,
+            "see_through_hole": 0.0003,
+            "rail_bevel_slope": 0.0302,
+            "frosted_recess": 0.0034
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (8.909 % of the part, 73.6 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 3,
+          "area_px": 1392,
+          "bbox_xyxy": [
+            1660,
+            1626,
+            1744,
+            1646
+          ],
+          "centroid_xy": [
+            1700.87,
+            1636.18
+          ],
+          "frac_of_part": 0.001839,
+          "frac_of_largest": 0.015193,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.184 % of the part / 1.5 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        },
+        {
+          "rank": 4,
+          "area_px": 24,
+          "bbox_xyxy": [
+            1663,
+            1448,
+            1675,
+            1451
+          ],
+          "centroid_xy": [
+            1667.67,
+            1448.71
+          ],
+          "frac_of_part": 3.2e-05,
+          "frac_of_largest": 0.000262,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 1.0,
+          "small": true,
+          "in_relief": true,
+          "decision": "dropped_relief_pseudo_hole",
+          "relabel_to": "frosted_recess",
+          "reason": "relief pseudo-hole: 0.003 % of the part / 0.0 % of the largest hole (small: < 0.5 % or < 10 %), 100 % inside the given relief zone",
+          "kept": false
+        }
+      ],
+      "priors": [
+        "cad_hole_area_ratio_min",
+        "expected_hole_count",
+        "relief_zone"
+      ]
+    },
+    "v24_p9": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "v24_p9",
+      "view": {
+        "status": "VIEW_UNUSABLE_EDGE_ON",
+        "usable": false,
+        "reasons": [
+          "part covers 0.1484 % of the frame (< 0.20 %)",
+          "detection fragmented: main component holds 49.3 % of part pixels (< 50 %)"
+        ],
+        "metrics": {
+          "image_px": 3000000,
+          "fg_px": 8109,
+          "n_components": 22,
+          "main_px": 3999,
+          "filled_px": 4453,
+          "part_image_frac": 0.001484,
+          "main_share": 0.4932,
+          "long_side_px": 136.89,
+          "short_side_px": 57.27,
+          "aspect": 2.39,
+          "aspect_limit": 6.0
+        },
+        "suggestion": "re-shoot this view with the camera within 60 deg of the part's face normal (face-on or oblique, not edge-on), the whole part in frame and filling a fair share of it; edge-on views do not enter 2D measurement"
+      },
+      "expected_hole_count": null,
+      "hole_count_raw": 0,
+      "hole_count_kept": 0,
+      "hole_count_status": "view_refused",
+      "holes": [],
+      "priors": [
+        "expected_hole_count"
+      ]
+    },
+    "v24_p10": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "v24_p10",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 3000000,
+          "fg_px": 258348,
+          "n_components": 3,
+          "main_px": 258275,
+          "filled_px": 258276,
+          "part_image_frac": 0.086092,
+          "main_share": 0.9997,
+          "long_side_px": 921.87,
+          "short_side_px": 352.9,
+          "aspect": 2.612,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": null,
+      "hole_count_raw": 3,
+      "hole_count_kept": 3,
+      "hole_count_status": "no_cad_prior",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 46019,
+          "bbox_xyxy": [
+            416,
+            1139,
+            605,
+            1465
+          ],
+          "centroid_xy": [
+            515.0,
+            1303.56
+          ],
+          "frac_of_part": 0.178178,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.023,
+            "metal_body": 0.7997,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0806,
+            "frosted_recess": 0.0967
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (17.818 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 11039,
+          "bbox_xyxy": [
+            526,
+            809,
+            656,
+            910
+          ],
+          "centroid_xy": [
+            594.93,
+            860.24
+          ],
+          "frac_of_part": 0.042741,
+          "frac_of_largest": 0.239879,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.8893,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.1107
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (4.274 % of the part, 24.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 3,
+          "area_px": 485,
+          "bbox_xyxy": [
+            609,
+            756,
+            645,
+            777
+          ],
+          "centroid_xy": [
+            626.17,
+            765.67
+          ],
+          "frac_of_part": 0.001878,
+          "frac_of_largest": 0.010539,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 1.0,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0,
+            "frosted_recess": 0.0
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": true,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: small but not inside a relief zone (0.188 % of the part, 1.1 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        }
+      ],
+      "priors": [
+        "expected_hole_count"
+      ]
+    },
+    "v24_p12": {
+      "schema": "synth-seg-guard/1",
+      "view_id": "v24_p12",
+      "view": {
+        "status": "VIEW_USABLE",
+        "usable": true,
+        "reasons": [],
+        "metrics": {
+          "image_px": 3000000,
+          "fg_px": 232771,
+          "n_components": 8,
+          "main_px": 232457,
+          "filled_px": 232871,
+          "part_image_frac": 0.077624,
+          "main_share": 0.9987,
+          "long_side_px": 859.56,
+          "short_side_px": 349.38,
+          "aspect": 2.46,
+          "aspect_limit": 6.0
+        },
+        "suggestion": null
+      },
+      "expected_hole_count": 2,
+      "hole_count_raw": 2,
+      "hole_count_kept": 2,
+      "hole_count_status": "matches_cad",
+      "holes": [
+        {
+          "rank": 1,
+          "area_px": 44549,
+          "bbox_xyxy": [
+            709,
+            458,
+            1014,
+            672
+          ],
+          "centroid_xy": [
+            859.03,
+            570.18
+          ],
+          "frac_of_part": 0.191303,
+          "frac_of_largest": 1.0,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.1232,
+            "metal_body": 0.8099,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0062,
+            "frosted_recess": 0.0608
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (19.130 % of the part, 100.0 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        },
+        {
+          "rank": 2,
+          "area_px": 10046,
+          "bbox_xyxy": [
+            1236,
+            620,
+            1334,
+            752
+          ],
+          "centroid_xy": [
+            1283.59,
+            689.19
+          ],
+          "frac_of_part": 0.04314,
+          "frac_of_largest": 0.225505,
+          "inside_part_frac": 1.0,
+          "ring_composition": {
+            "background": 0.0,
+            "metal_body": 0.7756,
+            "see_through_hole": 0.0,
+            "rail_bevel_slope": 0.0548,
+            "frosted_recess": 0.1696
+          },
+          "relief_enclosed_frac": 0.0,
+          "small": false,
+          "in_relief": false,
+          "decision": "kept",
+          "relabel_to": null,
+          "reason": "kept: not small (4.314 % of the part, 22.6 % of the largest hole, 0 % in frosted zone)",
+          "kept": true
+        }
+      ],
+      "priors": [
+        "expected_hole_count"
+      ]
+    }
+  },
+  "cad_priors_u50": {
+    "hole_areas_mm2": {
+      "H01": 24.6017,
+      "H02": 21.276
+    },
+    "expected_hole_count": 2,
+    "cad_hole_area_ratio_min": 0.864818,
+    "char_zone_box_xy_mm": [
+      6.0263,
+      -1.8849,
+      8.1355,
+      1.907
+    ],
+    "char_zone_margin_mm": 0.25,
+    "views": {
+      "u50_front": {
+        "registration": {
+          "scale": 0.99729,
+          "rot_deg": 0.177,
+          "shift_px": [
+            -1.3,
+            1.0
+          ],
+          "pairs": [
+            {
+              "cad": "H01",
+              "proj_xy": [
+                957.0,
+                2288.3
+              ],
+              "det_xy": [
+                955.7,
+                2289.3
+              ],
+              "comp": 2
+            },
+            {
+              "cad": "H02",
+              "proj_xy": [
+                978.2,
+                1335.9
+              ],
+              "det_xy": [
+                979.7,
+                1339.6
+              ],
+              "comp": 1
+            }
+          ]
+        },
+        "char_zone_px": 50160
+      },
+      "u50_oblique": {
+        "registration": {
+          "scale": 0.98768,
+          "rot_deg": 2.647,
+          "shift_px": [
+            -123.6,
+            -27.5
+          ],
+          "pairs": [
+            {
+              "cad": "H01",
+              "proj_xy": [
+                2586.9,
+                1617.5
+              ],
+              "det_xy": [
+                2463.3,
+                1589.9
+              ],
+              "comp": 3
+            },
+            {
+              "cad": "H02",
+              "proj_xy": [
+                1545.8,
+                1628.7
+              ],
+              "det_xy": [
+                1435.6,
+                1553.5
+              ],
+              "comp": 1
+            }
+          ]
+        },
+        "char_zone_px": 51769
+      }
+    }
+  },
+  "guard_variants": {
+    "u50_front": {
+      "none": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      },
+      "count": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "matches_cad",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      },
+      "area": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      },
+      "zone": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      },
+      "count+area": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "matches_cad",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      },
+      "all": {
+        "view": "VIEW_USABLE",
+        "raw": 2,
+        "kept": 2,
+        "status": "matches_cad",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 100662,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 80320,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7979,
+            "in_relief": false
+          }
+        ]
+      }
+    },
+    "u50_front_roi_refined": {
+      "none": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 3,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0026,
+            "in_relief": false
+          }
+        ]
+      },
+      "count": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0026,
+            "in_relief": false
+          }
+        ]
+      },
+      "area": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0026,
+            "in_relief": false
+          }
+        ]
+      },
+      "zone": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0026,
+            "in_relief": true
+          }
+        ]
+      },
+      "count+area": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0026,
+            "in_relief": false
+          }
+        ]
+      },
+      "all": {
+        "view": "VIEW_USABLE",
+        "raw": 3,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 99405,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79498,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7997,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 262,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0026,
+            "in_relief": true
+          }
+        ]
+      }
+    },
+    "u50_oblique": {
+      "none": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 6,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0484,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0364,
+            "in_relief": false
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0016,
+            "in_relief": false
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0007,
+            "in_relief": false
+          }
+        ]
+      },
+      "count": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0484,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0364,
+            "in_relief": false
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0016,
+            "in_relief": false
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0007,
+            "in_relief": false
+          }
+        ]
+      },
+      "area": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0484,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0364,
+            "in_relief": false
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0016,
+            "in_relief": false
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0007,
+            "in_relief": false
+          }
+        ]
+      },
+      "zone": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0484,
+            "in_relief": true
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0364,
+            "in_relief": true
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0016,
+            "in_relief": true
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0007,
+            "in_relief": true
+          }
+        ]
+      },
+      "count+area": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0484,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0364,
+            "in_relief": false
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0016,
+            "in_relief": false
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0007,
+            "in_relief": false
+          }
+        ]
+      },
+      "all": {
+        "view": "VIEW_USABLE",
+        "raw": 6,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 93168,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 79212,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.8502,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 4508,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0484,
+            "in_relief": true
+          },
+          {
+            "rank": 4,
+            "area_px": 3392,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0364,
+            "in_relief": true
+          },
+          {
+            "rank": 5,
+            "area_px": 152,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0016,
+            "in_relief": true
+          },
+          {
+            "rank": 6,
+            "area_px": 64,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0007,
+            "in_relief": true
+          }
+        ]
+      }
+    },
+    "u50_oblique_roi_refined": {
+      "none": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 4,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0152,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.0003,
+            "in_relief": false
+          }
+        ]
+      },
+      "count": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0152,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "dropped_beyond_cad_count",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0003,
+            "in_relief": false
+          }
+        ]
+      },
+      "area": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0152,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0003,
+            "in_relief": false
+          }
+        ]
+      },
+      "zone": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 2,
+        "status": "no_cad_prior",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0152,
+            "in_relief": true
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0003,
+            "in_relief": true
+          }
+        ]
+      },
+      "count+area": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0152,
+            "in_relief": false
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "dropped_below_cad_hole_size",
+            "relabel_to": "metal_body",
+            "frac_of_largest": 0.0003,
+            "in_relief": false
+          }
+        ]
+      },
+      "all": {
+        "view": "VIEW_USABLE",
+        "raw": 4,
+        "kept": 2,
+        "status": "matches_cad_after_filter",
+        "decisions": [
+          {
+            "rank": 1,
+            "area_px": 91620,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 1.0,
+            "in_relief": false
+          },
+          {
+            "rank": 2,
+            "area_px": 67426,
+            "decision": "kept",
+            "relabel_to": null,
+            "frac_of_largest": 0.7359,
+            "in_relief": false
+          },
+          {
+            "rank": 3,
+            "area_px": 1392,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0152,
+            "in_relief": true
+          },
+          {
+            "rank": 4,
+            "area_px": 24,
+            "decision": "dropped_relief_pseudo_hole",
+            "relabel_to": "frosted_recess",
+            "frac_of_largest": 0.0003,
+            "in_relief": true
+          }
+        ]
+      }
+    },
+    "v24_p9": {
+      "default": {
+        "status": "VIEW_UNUSABLE_EDGE_ON",
+        "reasons": [
+          "part covers 0.1484 % of the frame (< 0.20 %)",
+          "detection fragmented: main component holds 49.3 % of part pixels (< 50 %)"
+        ]
+      },
+      "sibling_view_prior": {
+        "expected_part_px": 245573.5,
+        "sibling_filled_px": [
+          258276.0,
+          232871.0
+        ],
+        "status": "VIEW_UNUSABLE_EDGE_ON",
+        "reasons": [
+          "part covers 0.1484 % of the frame (< 0.20 %)",
+          "detection fragmented: main component holds 49.3 % of part pixels (< 50 %)",
+          "detection covers 1.8 % of the expected part area (CAD / sibling views) (< 50 %)"
+        ],
+        "expected_coverage": 0.0181
+      },
+      "margins_vs_default_thresholds": {
+        "part_image_frac": [
+          0.001484,
+          0.002
+        ],
+        "main_share": [
+          0.4932,
+          0.5
+        ],
+        "short_side_px": [
+          57.27,
+          24.0
+        ],
+        "aspect": [
+          2.39,
+          6.0
+        ]
+      }
+    }
+  },
+  "guard_ledger": {
+    "path": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge\\guard_audit_ledger.json",
+    "entries": 21,
+    "contract": "evidence_gate.audit_ledger.v1"
+  },
+  "onnx_cpu_vs_torch_gpu_u50_front": {
+    "pixel_agreement_pct": 99.9888,
+    "fg_iou": 0.99962,
+    "hole_iou": 0.9994,
+    "onnx_inference_ms": 8945.71,
+    "torch_inference_ms": 595.96
+  },
+  "u50_tail_window_leg_end_radius": {
+    "rect_rebuild_mean_abs_diff_vs_coldstart_rect": 0.842,
+    "rect_z_mm": -1.8466,
+    "corner_window_mm": 0.85,
+    "r_upper_bound_mm": 0.9,
+    "corners": {
+      "-y": {
+        "see_through_rebuilt_rect": {
+          "ok": true,
+          "reason": "",
+          "corner_xy": [
+            1.4853,
+            -2.5231
+          ],
+          "smooth_mm": 0.06,
+          "texture_frac": 0.1583,
+          "n_rays": 812,
+          "n_rim": 812,
+          "r_mm": 0.2318,
+          "r_sigma_mm": 0.0038,
+          "r_sigma_fit_mm": 0.0038,
+          "r_level_spread_mm": 0.0,
+          "r_by_level": {
+            "0.50": 0.2318,
+            "0.35": 0.2283
+          },
+          "offset_a_mm": -0.3912,
+          "offset_b_mm": -0.3079,
+          "rms_mm": 0.0075,
+          "blur_mm": 0.0618,
+          "n_inliers": 663,
+          "inlier_frac": 0.817,
+          "n_arc": 295
+        },
+        "sam3_mask": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.3804,
+            "offset_a_mm": -0.1407,
+            "offset_b_mm": -0.0206,
+            "rms_mm": 0.0245,
+            "n_rim": 812,
+            "n_inliers": 767,
+            "n_arc": 228,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.3826,
+            "offset_a_mm": -0.1355,
+            "offset_b_mm": -0.016,
+            "rms_mm": 0.0247,
+            "n_rim": 812,
+            "n_inliers": 765,
+            "n_arc": 227,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.3855,
+            "offset_a_mm": -0.1303,
+            "offset_b_mm": -0.0112,
+            "rms_mm": 0.0248,
+            "n_rim": 812,
+            "n_inliers": 762,
+            "n_arc": 227,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "synthlab_v2": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.3229,
+            "offset_a_mm": -0.4428,
+            "offset_b_mm": -0.0532,
+            "rms_mm": 0.015,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 150,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.3675,
+            "offset_a_mm": -0.4186,
+            "offset_b_mm": -0.0035,
+            "rms_mm": 0.018,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 165,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.3858,
+            "offset_a_mm": -0.3864,
+            "offset_b_mm": 0.0296,
+            "rms_mm": 0.0255,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 169,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "synthlab_v2_roi_refined": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.4025,
+            "offset_a_mm": -0.4769,
+            "offset_b_mm": -0.1208,
+            "rms_mm": 0.0087,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 275,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.4093,
+            "offset_a_mm": -0.4665,
+            "offset_b_mm": -0.1101,
+            "rms_mm": 0.0091,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 279,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.4201,
+            "offset_a_mm": -0.456,
+            "offset_b_mm": -0.0981,
+            "rms_mm": 0.0093,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 286,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "vertex_xy": [
+          1.4853,
+          -2.5231
+        ]
+      },
+      "+y": {
+        "see_through_rebuilt_rect": {
+          "ok": false,
+          "reason": "soft see-through rim: radius 0.366 mm at level 0.35, 0.444 mm at 0.5, a hard rim moves 0 .. 0.024 mm (sigma 0.1615 mm > 0.05)",
+          "corner_xy": [
+            1.4853,
+            2.5231
+          ],
+          "smooth_mm": 0.06,
+          "texture_frac": 0.1737,
+          "n_rays": 812,
+          "n_rim": 812,
+          "r_mm": 0.4441,
+          "r_sigma_mm": 0.1615,
+          "r_sigma_fit_mm": 0.0047,
+          "r_level_spread_mm": 0.1614,
+          "r_by_level": {
+            "0.50": 0.4441,
+            "0.35": 0.3664
+          },
+          "offset_a_mm": -0.1453,
+          "offset_b_mm": -0.3806,
+          "rms_mm": 0.0113,
+          "blur_mm": 0.0618,
+          "n_inliers": 812,
+          "inlier_frac": 1.0,
+          "n_arc": 412
+        },
+        "sam3_mask": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.4895,
+            "offset_a_mm": -0.0413,
+            "offset_b_mm": -0.0824,
+            "rms_mm": 0.0268,
+            "n_rim": 812,
+            "n_inliers": 772,
+            "n_arc": 300,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.494,
+            "offset_a_mm": -0.0366,
+            "offset_b_mm": -0.0771,
+            "rms_mm": 0.0271,
+            "n_rim": 812,
+            "n_inliers": 773,
+            "n_arc": 299,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.4995,
+            "offset_a_mm": -0.0318,
+            "offset_b_mm": -0.0715,
+            "rms_mm": 0.0277,
+            "n_rim": 812,
+            "n_inliers": 776,
+            "n_arc": 300,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "synthlab_v2": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.341,
+            "offset_a_mm": -0.1879,
+            "offset_b_mm": -0.4589,
+            "rms_mm": 0.0033,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 303,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.2974,
+            "offset_a_mm": -0.1642,
+            "offset_b_mm": -0.438,
+            "rms_mm": 0.002,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 234,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.2723,
+            "offset_a_mm": -0.1428,
+            "offset_b_mm": -0.4185,
+            "rms_mm": 0.0028,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 201,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "synthlab_v2_roi_refined": {
+          "0.35": {
+            "ok": true,
+            "r_mm": 0.3991,
+            "offset_a_mm": -0.1887,
+            "offset_b_mm": -0.4607,
+            "rms_mm": 0.0048,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 401,
+            "on_upper_bound": false,
+            "level": 0.35
+          },
+          "0.5": {
+            "ok": true,
+            "r_mm": 0.4009,
+            "offset_a_mm": -0.1762,
+            "offset_b_mm": -0.448,
+            "rms_mm": 0.0047,
+            "n_rim": 812,
+            "n_inliers": 801,
+            "n_arc": 374,
+            "on_upper_bound": false,
+            "level": 0.5
+          },
+          "0.65": {
+            "ok": true,
+            "r_mm": 0.4034,
+            "offset_a_mm": -0.1646,
+            "offset_b_mm": -0.4358,
+            "rms_mm": 0.0053,
+            "n_rim": 812,
+            "n_inliers": 812,
+            "n_arc": 374,
+            "on_upper_bound": false,
+            "level": 0.65
+          }
+        },
+        "vertex_xy": [
+          1.4853,
+          2.5231
+        ]
+      }
+    },
+    "work_px_mm": {
+      "synthlab_v2": 0.0258,
+      "synthlab_v2_roi_refined": 0.0151
+    },
+    "chevron_template_fit_on_contour": {
+      "sam3_mask": {
+        "r_tail_mm": 0.8683,
+        "r_head_mm": 0.2641,
+        "r_apex_mm": 0.5026,
+        "rms_mm": 0.0505,
+        "end_rms_mm": 0.0589,
+        "tail_v_slope": 0.1798,
+        "r_leg_end_upper_bound_mm": 0.9,
+        "radii_on_bound": [],
+        "n_contour_pts": 741
+      },
+      "synthlab_v2": {
+        "r_tail_mm": 0.5272,
+        "r_head_mm": 0.14,
+        "r_apex_mm": 0.4317,
+        "rms_mm": 0.0739,
+        "end_rms_mm": 0.0529,
+        "tail_v_slope": 0.1797,
+        "r_leg_end_upper_bound_mm": 0.9,
+        "radii_on_bound": [
+          "r_opposite"
+        ],
+        "n_contour_pts": 607
+      },
+      "synthlab_v2_roi_refined": {
+        "r_tail_mm": 0.5,
+        "r_head_mm": 0.4756,
+        "r_apex_mm": 0.55,
+        "rms_mm": 0.0382,
+        "end_rms_mm": 0.0232,
+        "tail_v_slope": 0.1797,
+        "r_leg_end_upper_bound_mm": 0.9,
+        "radii_on_bound": [
+          "r_apex"
+        ],
+        "n_contour_pts": 593
+      }
+    }
+  },
+  "u50_frosted_recess_extent": {
+    "synthlab_v2_levels": {
+      "p4_median_on_char_panel": 0.622,
+      "p4_median_inside_recess": 0.996,
+      "0.50": {
+        "tail_x_mm": 5.79,
+        "tail_x_row_spread_mm": 0.24,
+        "head_chord_x_mm": 12.57,
+        "head_apex_x_mm": 12.75,
+        "tail_x_err_mm": -2.6016,
+        "head_chord_x_err_mm": 0.1113,
+        "head_apex_x_err_mm": 0.0337
+      },
+      "0.65": {
+        "tail_x_mm": 8.34,
+        "tail_x_row_spread_mm": 2.34,
+        "head_chord_x_mm": 12.495,
+        "head_apex_x_mm": 12.72,
+        "tail_x_err_mm": -0.0516,
+        "head_chord_x_err_mm": 0.0363,
+        "head_apex_x_err_mm": 0.0037
+      },
+      "0.80": {
+        "tail_x_mm": 8.43,
+        "tail_x_row_spread_mm": 0.06,
+        "head_chord_x_mm": 12.3,
+        "head_apex_x_mm": 12.66,
+        "tail_x_err_mm": 0.0384,
+        "head_chord_x_err_mm": -0.1587,
+        "head_apex_x_err_mm": -0.0563
+      }
+    },
+    "synthlab_v2": {
+      "found": true,
+      "zone_area_mm2": 35.097,
+      "y_extent_mm": [
+        -2.6495,
+        2.6905
+      ],
+      "tail_x_mm": 5.79,
+      "head_apex_x_mm": 12.75,
+      "head_chord_x_mm": 12.57,
+      "tail_x_row_spread_mm": 0.24,
+      "tail_x_err_mm": -2.6016,
+      "head_chord_x_err_mm": 0.1113,
+      "head_apex_x_err_mm": 0.0337
+    },
+    "synthlab_v2_roi_refined_levels": {
+      "p4_median_on_char_panel": 0.391,
+      "p4_median_inside_recess": 0.951,
+      "0.50": {
+        "tail_x_mm": 8.16,
+        "tail_x_row_spread_mm": 2.19,
+        "head_chord_x_mm": 12.465,
+        "head_apex_x_mm": 12.78,
+        "tail_x_err_mm": -0.2316,
+        "head_chord_x_err_mm": 0.0063,
+        "head_apex_x_err_mm": 0.0637
+      },
+      "0.65": {
+        "tail_x_mm": 8.22,
+        "tail_x_row_spread_mm": 0.12,
+        "head_chord_x_mm": 12.435,
+        "head_apex_x_mm": 12.75,
+        "tail_x_err_mm": -0.1716,
+        "head_chord_x_err_mm": -0.0237,
+        "head_apex_x_err_mm": 0.0337
+      },
+      "0.80": {
+        "tail_x_mm": 8.31,
+        "tail_x_row_spread_mm": 0.09,
+        "head_chord_x_mm": 12.405,
+        "head_apex_x_mm": 12.72,
+        "tail_x_err_mm": -0.0816,
+        "head_chord_x_err_mm": -0.0537,
+        "head_apex_x_err_mm": 0.0037
+      }
+    },
+    "synthlab_v2_roi_refined": {
+      "found": true,
+      "zone_area_mm2": 25.661,
+      "y_extent_mm": [
+        -2.4995,
+        2.7805
+      ],
+      "tail_x_mm": 8.16,
+      "head_apex_x_mm": 12.78,
+      "head_chord_x_mm": 12.465,
+      "tail_x_row_spread_mm": 2.19,
+      "tail_x_err_mm": -0.2316,
+      "head_chord_x_err_mm": 0.0063,
+      "head_apex_x_err_mm": 0.0637
+    }
+  }
+}

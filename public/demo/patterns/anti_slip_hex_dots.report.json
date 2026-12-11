@@ -1,0 +1,127 @@
+{
+ "key": "hex_dots",
+ "step": "E:\\DWG-2D-3D-cache\\photocad_phase2_patterns\\anti_slip_hex_dots.stp",
+ "step_bytes": 807245,
+ "instances": 242,
+ "build_s": 1.231375,
+ "render_s": 29.92997,
+ "timings": {
+  "blank_s": 0.020159,
+  "layout_s": 0.015671,
+  "tools_s": 0.00141,
+  "boolean_s": 0.135696,
+  "unify_s": 0.072949,
+  "checks_s": 0.976652,
+  "total_s": 1.222548
+ },
+ "build_report": {
+  "solids": 1,
+  "shells": 1,
+  "closed_shells": 1,
+  "valid": true,
+  "faces": 263,
+  "free_edges": 0,
+  "non_manifold_edges": 0,
+  "micro_edges": 0,
+  "shortest_edge_mm": 1.00382,
+  "degenerate_faces": 0,
+  "sliver_faces": 0,
+  "min_face_half_width_mm": 0.345275,
+  "volume_mm3": 1546.636089,
+  "parting_faces": 1,
+  "min_draft_deg": 3.0,
+  "min_draft_at": [
+   -15.421388,
+   -0.0,
+   1.5
+  ],
+  "texture_faces": 242,
+  "min_texture_draft_deg": 35.263579,
+  "mesh": {
+   "triangulated": true,
+   "nodes": 16076,
+   "triangles": 32148,
+   "unpaired_edges": 0,
+   "watertight": true,
+   "euler": 2
+  },
+  "watertight": true,
+  "releases": true,
+  "clean": true,
+  "blank_side_wall_mm": 2.255288,
+  "layout": {
+   "instances": 242,
+   "candidates": 400,
+   "phases_tried": 1,
+   "floor_area_mm2": 364.515926,
+   "texture_base_area_mm2": 137.322942,
+   "coverage": 0.376727,
+   "certificate": {
+    "instances": 242,
+    "min_clearance_over_margin_mm": 0.004357,
+    "min_neighbour_gap_mm": 0.3,
+    "touching_pairs": 0,
+    "shared_edge_tiling": false,
+    "ok": true
+   },
+   "outside_safe_zone": 0
+  },
+  "clearance": {
+   "walls_mm": 0.404357,
+   "islands_mm": 0.486976,
+   "margin_mm": 0.4,
+   "island_margin_mm": 0.45,
+   "ok": true
+  },
+  "min_residual_mm": 2.0,
+  "min_residual_required_mm": 0.5,
+  "faces_added": 242,
+  "faces_per_instance": 1.0,
+  "ok": true
+ },
+ "step_report": {
+  "solids": 1,
+  "shells": 1,
+  "closed_shells": 1,
+  "valid": true,
+  "faces": 263,
+  "free_edges": 0,
+  "non_manifold_edges": 0,
+  "micro_edges": 0,
+  "shortest_edge_mm": 1.00382,
+  "degenerate_faces": 0,
+  "sliver_faces": 0,
+  "min_face_half_width_mm": 0.345275,
+  "volume_mm3": 1546.636089,
+  "parting_faces": 1,
+  "min_draft_deg": 3.0,
+  "min_draft_at": [
+   -15.421388,
+   -0.0,
+   1.5
+  ],
+  "texture_faces": 242,
+  "min_texture_draft_deg": 35.263579,
+  "mesh": {
+   "triangulated": true,
+   "nodes": 16076,
+   "triangles": 32148,
+   "unpaired_edges": 0,
+   "watertight": true,
+   "euler": 2
+  },
+  "watertight": true,
+  "releases": true,
+  "clean": true
+ },
+ "trimesh": {
+  "watertight": true,
+  "triangles": 457722,
+  "euler": 2,
+  "volume_mm3": 1546.555923
+ },
+ "drawing_note_zh": "防滑点阵（六方密排凸点，球冠）：节距 1.15，点径 Ø0.85，高 0.22，最小拔模 35.3°（≥3°），距凹区侧壁 ≥0.4",
+ "drawing_note_en": "ANTI-SLIP DOTS (hexagonal raised spherical cap): pitch 1.15, dia 0.85, height 0.22, min draft 35.3 deg (>= 3), >= 0.4 from recess walls",
+ "cad_features": 5,
+ "cad_strategy": "seed_pattern"
+}

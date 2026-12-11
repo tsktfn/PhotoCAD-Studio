@@ -1,0 +1,13 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# local caches (capture browser profiles, SHA-256 cache, live-solve DXF scratch)
+.cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# runtime confirmation state written by the DWG-mode API
+backend/.state/

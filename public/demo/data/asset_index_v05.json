@@ -1,0 +1,748 @@
+{
+  "schema": "photocad_studio.asset_index/1",
+  "version": "0.5.0",
+  "generated": "2026-12-12T01:01:28",
+  "copies": [
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab.stp",
+      "target": "/demo/v24/v24_straight_tab.stp",
+      "bytes": 442498,
+      "source_sha256": "a1e661df9afa3aff23e2a9881c84d7400c9e08b837b59a000f38907080a53fdd",
+      "sha256": "a1e661df9afa3aff23e2a9881c84d7400c9e08b837b59a000f38907080a53fdd",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:52"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab_report.json",
+      "target": "/demo/v24/v24_straight_tab_report.json",
+      "bytes": 19087,
+      "source_sha256": "47795e82b7f66ec57ab6b05a6eb9764b9e08daf37a0dc3fdcfc90525387a1bd3",
+      "sha256": "47795e82b7f66ec57ab6b05a6eb9764b9e08daf37a0dc3fdcfc90525387a1bd3",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:53"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab.spec.json",
+      "target": "/demo/v24/v24_straight_tab.spec.json",
+      "bytes": 19450,
+      "source_sha256": "b25ed8e932b0b33eb0b8dcccffb3c2047d8704b46de94c739deb9f352661410b",
+      "sha256": "b25ed8e932b0b33eb0b8dcccffb3c2047d8704b46de94c739deb9f352661410b",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:53"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab.audit_ledger.json",
+      "target": "/demo/v24/v24_straight_tab.audit_ledger.json",
+      "bytes": 5861,
+      "source_sha256": "d6f7a7248779751ff243a7b42628869bd1c525a131b4de45760010e6acb537a2",
+      "sha256": "d6f7a7248779751ff243a7b42628869bd1c525a131b4de45760010e6acb537a2",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:53"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab.creo_build_plan.json",
+      "target": "/demo/v24/v24_straight_tab.creo_build_plan.json",
+      "bytes": 30313,
+      "source_sha256": "452c4675d6169df3abc81cc5193272232f43519c6d3bd332e4b6a256afa773a6",
+      "sha256": "452c4675d6169df3abc81cc5193272232f43519c6d3bd332e4b6a256afa773a6",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:53"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab_3d_preview.png",
+      "target": "/demo/v24/v24_straight_tab_3d_preview.png",
+      "bytes": 1296582,
+      "source_sha256": "0b057e2fb0fdf5396abc1f6710ba820e00fd3c3d91493a6e2068bddb046efcd7",
+      "sha256": "0b057e2fb0fdf5396abc1f6710ba820e00fd3c3d91493a6e2068bddb046efcd7",
+      "match": true,
+      "source_mtime": "2026-12-11T23:43:53"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\u50_regression\\after_family\\u50_ops_vs_v03.json",
+      "target": "/demo/v24/u50_regression_ops_vs_v03.json",
+      "bytes": 169,
+      "source_sha256": "6c31469fc17fa7ef7c1c9da8c9aa9838f360074b372fb79555fcffa0e5ad1f4c",
+      "sha256": "6c31469fc17fa7ef7c1c9da8c9aa9838f360074b372fb79555fcffa0e5ad1f4c",
+      "match": true,
+      "source_mtime": "2026-12-11T23:44:12"
+    },
+    {
+      "group": "v24_family",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\u50_regression\\baseline_c26e3d9\\u50_ops_vs_v03.json",
+      "target": "/demo/v24/u50_regression_baseline_ops_vs_v03.json",
+      "bytes": 169,
+      "source_sha256": "6c31469fc17fa7ef7c1c9da8c9aa9838f360074b372fb79555fcffa0e5ad1f4c",
+      "sha256": "6c31469fc17fa7ef7c1c9da8c9aa9838f360074b372fb79555fcffa0e5ad1f4c",
+      "match": true,
+      "source_mtime": "2026-12-11T22:54:15"
+    },
+    {
+      "group": "synth_bridge",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge\\ab_metrics.json",
+      "target": "/demo/synth_bridge/ab_metrics.json",
+      "bytes": 79268,
+      "source_sha256": "1b2e673ab610eaf4aaa913860887de9271eaf912f43df6ebc47b3485efaa1ab9",
+      "sha256": "1b2e673ab610eaf4aaa913860887de9271eaf912f43df6ebc47b3485efaa1ab9",
+      "match": true,
+      "source_mtime": "2026-12-11T23:19:14"
+    },
+    {
+      "group": "synth_bridge",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge\\u50_sam3_vs_synthlab_v2_ab.jpg",
+      "target": "/demo/synth_bridge/u50_sam3_vs_synthlab_v2_ab.jpg",
+      "bytes": 2769834,
+      "source_sha256": "623eaa040ced46a9935b895e54adb1416cef3e93ec5a7ced70f85c35aa394629",
+      "sha256": "623eaa040ced46a9935b895e54adb1416cef3e93ec5a7ced70f85c35aa394629",
+      "match": true,
+      "source_mtime": "2026-12-11T23:19:14"
+    },
+    {
+      "group": "synth_bridge",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge\\guard_audit_ledger.json",
+      "target": "/demo/synth_bridge/guard_audit_ledger.json",
+      "bytes": 23297,
+      "source_sha256": "bba4232c0c4704da9d6bc044c6600a5347b2a7f29f5374a34157d96fa374429e",
+      "sha256": "bba4232c0c4704da9d6bc044c6600a5347b2a7f29f5374a34157d96fa374429e",
+      "match": true,
+      "source_mtime": "2026-12-11T23:19:05"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\gb_t_a4\\u50_gb_t_a4.svg",
+      "target": "/demo/drawing_std/u50/gb_t_a4/u50_gb_t_a4.svg",
+      "bytes": 494980,
+      "source_sha256": "fda7eda4bb1a8ef6521ab1db395eb66817d29794c025e2d796dc66b9f26602c1",
+      "sha256": "fda7eda4bb1a8ef6521ab1db395eb66817d29794c025e2d796dc66b9f26602c1",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:37"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\gb_t_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/u50/gb_t_a4/compliance_report.json",
+      "bytes": 6020,
+      "source_sha256": "1f496c258da87e00a7ea89baf730b4efe3846108c71d4870c7ae71fa36717443",
+      "sha256": "1f496c258da87e00a7ea89baf730b4efe3846108c71d4870c7ae71fa36717443",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:37"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\gb_t_a4\\layout_report.json",
+      "target": "/demo/drawing_std/u50/gb_t_a4/layout_report.json",
+      "bytes": 6262,
+      "source_sha256": "9a096a65426e28183d2d1fca99f922e6743e6509cb42575cfec01254b00dc7ab",
+      "sha256": "9a096a65426e28183d2d1fca99f922e6743e6509cb42575cfec01254b00dc7ab",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:37"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\gb_t_a4\\handoff.json",
+      "target": "/demo/drawing_std/u50/gb_t_a4/handoff.json",
+      "bytes": 22103,
+      "source_sha256": "94577dfb7ce1b209928e181825990a4514b43d864297b7778b5498595958aa29",
+      "sha256": "94577dfb7ce1b209928e181825990a4514b43d864297b7778b5498595958aa29",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:37"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\jis_b0001_a4\\u50_jis_b0001_a4.svg",
+      "target": "/demo/drawing_std/u50/jis_b0001_a4/u50_jis_b0001_a4.svg",
+      "bytes": 500712,
+      "source_sha256": "f9ca1ef39af15e5600b38b679d2a9cc2e9086de1a05bab7e47d969566f36547d",
+      "sha256": "f9ca1ef39af15e5600b38b679d2a9cc2e9086de1a05bab7e47d969566f36547d",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:44"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\jis_b0001_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/u50/jis_b0001_a4/compliance_report.json",
+      "bytes": 6058,
+      "source_sha256": "cd23860e202d692180c92d95fd51dbc208ae9384b15bf587140f521f9f387e35",
+      "sha256": "cd23860e202d692180c92d95fd51dbc208ae9384b15bf587140f521f9f387e35",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:44"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\jis_b0001_a4\\layout_report.json",
+      "target": "/demo/drawing_std/u50/jis_b0001_a4/layout_report.json",
+      "bytes": 6302,
+      "source_sha256": "c4a3939be542fb14b2e6c06143fc3d691f37eb8d01c8d76a3162c496f4bf0f61",
+      "sha256": "c4a3939be542fb14b2e6c06143fc3d691f37eb8d01c8d76a3162c496f4bf0f61",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:44"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\jis_b0001_a4\\handoff.json",
+      "target": "/demo/drawing_std/u50/jis_b0001_a4/handoff.json",
+      "bytes": 24630,
+      "source_sha256": "8b2ab876615fff43d79cd892bfc454d14642e828d04c85c4af09adc9dc911bfb",
+      "sha256": "8b2ab876615fff43d79cd892bfc454d14642e828d04c85c4af09adc9dc911bfb",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:44"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\asme_y14_5_a4\\u50_asme_y14_5_a4.svg",
+      "target": "/demo/drawing_std/u50/asme_y14_5_a4/u50_asme_y14_5_a4.svg",
+      "bytes": 497698,
+      "source_sha256": "6ac1e4b0a825eb5dd6f9f110cfc56c702f3f6f5156b0492f392143d964fbade2",
+      "sha256": "6ac1e4b0a825eb5dd6f9f110cfc56c702f3f6f5156b0492f392143d964fbade2",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:51"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\asme_y14_5_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/u50/asme_y14_5_a4/compliance_report.json",
+      "bytes": 5994,
+      "source_sha256": "8835517cf1c8ec8b378a4ead42db84ac1f2543966af043b57082dffb240b1580",
+      "sha256": "8835517cf1c8ec8b378a4ead42db84ac1f2543966af043b57082dffb240b1580",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:51"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\asme_y14_5_a4\\layout_report.json",
+      "target": "/demo/drawing_std/u50/asme_y14_5_a4/layout_report.json",
+      "bytes": 6297,
+      "source_sha256": "3c6f804899a070470f37762eb95b3817881f1dd9b3b7219d0c77f223e7350b0e",
+      "sha256": "3c6f804899a070470f37762eb95b3817881f1dd9b3b7219d0c77f223e7350b0e",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:51"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50\\asme_y14_5_a4\\handoff.json",
+      "target": "/demo/drawing_std/u50/asme_y14_5_a4/handoff.json",
+      "bytes": 24003,
+      "source_sha256": "31bdb849a994cd5765f7d37e9461c4669aa9860b4ecc18c000085ec87ffae832",
+      "sha256": "31bdb849a994cd5765f7d37e9461c4669aa9860b4ecc18c000085ec87ffae832",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:51"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\gb_t_a4\\mech_part_gb_t_a4.svg",
+      "target": "/demo/drawing_std/mech_part/gb_t_a4/mech_part_gb_t_a4.svg",
+      "bytes": 72179,
+      "source_sha256": "7d644c46a0c4b1c081653457fc30881174b3a0ccb4e720dd67cc3f7bc483b518",
+      "sha256": "7d644c46a0c4b1c081653457fc30881174b3a0ccb4e720dd67cc3f7bc483b518",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:54"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\gb_t_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/mech_part/gb_t_a4/compliance_report.json",
+      "bytes": 6361,
+      "source_sha256": "ad448d8f26ecbda789d188558f7c674e485e94cac3b12045e29e854439b43073",
+      "sha256": "ad448d8f26ecbda789d188558f7c674e485e94cac3b12045e29e854439b43073",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:54"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\gb_t_a4\\layout_report.json",
+      "target": "/demo/drawing_std/mech_part/gb_t_a4/layout_report.json",
+      "bytes": 4136,
+      "source_sha256": "649fdeb54b88a9d24cdf968578d4242f3d39bdafaa5b6a76faa11af41ceea2c7",
+      "sha256": "649fdeb54b88a9d24cdf968578d4242f3d39bdafaa5b6a76faa11af41ceea2c7",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:54"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\gb_t_a4\\handoff.json",
+      "target": "/demo/drawing_std/mech_part/gb_t_a4/handoff.json",
+      "bytes": 15968,
+      "source_sha256": "f1f4e045bfff007bbeea617cb304fe214a100cf0c0ceeea5e1c3a85dbcfdbee6",
+      "sha256": "f1f4e045bfff007bbeea617cb304fe214a100cf0c0ceeea5e1c3a85dbcfdbee6",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:54"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\jis_b0001_a4\\mech_part_jis_b0001_a4.svg",
+      "target": "/demo/drawing_std/mech_part/jis_b0001_a4/mech_part_jis_b0001_a4.svg",
+      "bytes": 69487,
+      "source_sha256": "5b1c522a867ddc5f554cdf00aeb018cc968a06850b6e034e22c9c6d2c467ed72",
+      "sha256": "5b1c522a867ddc5f554cdf00aeb018cc968a06850b6e034e22c9c6d2c467ed72",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\jis_b0001_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/mech_part/jis_b0001_a4/compliance_report.json",
+      "bytes": 6394,
+      "source_sha256": "2e0c1415ce756aa63a73f3c09a53a680186e316c794a1ca2b25ec0f5c61f0a72",
+      "sha256": "2e0c1415ce756aa63a73f3c09a53a680186e316c794a1ca2b25ec0f5c61f0a72",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\jis_b0001_a4\\layout_report.json",
+      "target": "/demo/drawing_std/mech_part/jis_b0001_a4/layout_report.json",
+      "bytes": 4146,
+      "source_sha256": "1e2d20ef6cae8c3391eaa109a8ed2a06f39fc33599a0253bbd45f9fd60b4160c",
+      "sha256": "1e2d20ef6cae8c3391eaa109a8ed2a06f39fc33599a0253bbd45f9fd60b4160c",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\jis_b0001_a4\\handoff.json",
+      "target": "/demo/drawing_std/mech_part/jis_b0001_a4/handoff.json",
+      "bytes": 16168,
+      "source_sha256": "fd0ab15b8b750bff6add23f634fc5b14afdf711a6e6cb96b894814fdf2cc2a1a",
+      "sha256": "fd0ab15b8b750bff6add23f634fc5b14afdf711a6e6cb96b894814fdf2cc2a1a",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\asme_y14_5_a4\\mech_part_asme_y14_5_a4.svg",
+      "target": "/demo/drawing_std/mech_part/asme_y14_5_a4/mech_part_asme_y14_5_a4.svg",
+      "bytes": 69508,
+      "source_sha256": "4cd39ff63d03218ff5b6dc61dd5ad2f8ace98358ef1d318f401c9847c098bdcf",
+      "sha256": "4cd39ff63d03218ff5b6dc61dd5ad2f8ace98358ef1d318f401c9847c098bdcf",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\asme_y14_5_a4\\compliance_report.json",
+      "target": "/demo/drawing_std/mech_part/asme_y14_5_a4/compliance_report.json",
+      "bytes": 6334,
+      "source_sha256": "31065fe2c0c2259cee1ed89cec402bbb83a4bb801c79fe26ff4a1e69fdf9021e",
+      "sha256": "31065fe2c0c2259cee1ed89cec402bbb83a4bb801c79fe26ff4a1e69fdf9021e",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\asme_y14_5_a4\\layout_report.json",
+      "target": "/demo/drawing_std/mech_part/asme_y14_5_a4/layout_report.json",
+      "bytes": 4159,
+      "source_sha256": "ca2fa63de7bc2bb6486dd4613f308ba97452235729673aa39397510b0999dd94",
+      "sha256": "ca2fa63de7bc2bb6486dd4613f308ba97452235729673aa39397510b0999dd94",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part\\asme_y14_5_a4\\handoff.json",
+      "target": "/demo/drawing_std/mech_part/asme_y14_5_a4/handoff.json",
+      "bytes": 15200,
+      "source_sha256": "350662b98ce324670de17c347407fdab3367d16e87e28c39c34ff6cf58c5d734",
+      "sha256": "350662b98ce324670de17c347407fdab3367d16e87e28c39c34ff6cf58c5d734",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50_gb_vs_jis_vs_asme.png",
+      "target": "/demo/drawing_std/u50_gb_vs_jis_vs_asme.png",
+      "bytes": 892972,
+      "source_sha256": "ee2fc11a83805cac5beeb03be8d88a367a858d81e3f133c864760e4fb5704841",
+      "sha256": "ee2fc11a83805cac5beeb03be8d88a367a858d81e3f133c864760e4fb5704841",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:52"
+    },
+    {
+      "group": "drawing_std",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part_gb_vs_jis_vs_asme.png",
+      "target": "/demo/drawing_std/mech_part_gb_vs_jis_vs_asme.png",
+      "bytes": 664617,
+      "source_sha256": "586fb1e2db470a7823108972d76ecf4f27e5a6c558e009a92b5e8fec699cef0f",
+      "sha256": "586fb1e2db470a7823108972d76ecf4f27e5a6c558e009a92b5e8fec699cef0f",
+      "match": true,
+      "source_mtime": "2026-12-12T00:25:55"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\model_registry\\registry_index.json",
+      "target": "/demo/aoi/registry_index.json",
+      "bytes": 1899,
+      "source_sha256": "fce15411979fc928b5e00ac522625dadb24c466c905c96ef6e74f98345032603",
+      "sha256": "fce15411979fc928b5e00ac522625dadb24c466c905c96ef6e74f98345032603",
+      "match": true,
+      "source_mtime": "2026-12-11T23:59:27"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\model_registry\\metal_aoi_defect\\v1.0\\model_card.json",
+      "target": "/demo/aoi/cards/metal_aoi_defect_v1.0.json",
+      "bytes": 9770,
+      "source_sha256": "0bbd7633c22875615272e857d6bae3a952547b8efdf435b268dc92ce56fa2143",
+      "sha256": "0bbd7633c22875615272e857d6bae3a952547b8efdf435b268dc92ce56fa2143",
+      "match": true,
+      "source_mtime": "2026-12-11T23:59:26"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_defect_showcase.jpg",
+      "target": "/demo/aoi/archive/aoi_defect_showcase.jpg",
+      "bytes": 1411241,
+      "source_sha256": "8ec3d5f804ebf53759a5ec256d4b23ad63f80cccba544a7d9a1883438fca4377",
+      "sha256": "8ec3d5f804ebf53759a5ec256d4b23ad63f80cccba544a7d9a1883438fca4377",
+      "match": true,
+      "source_mtime": "2026-12-11T23:58:46"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_defect_showcase.json",
+      "target": "/demo/aoi/archive/aoi_defect_showcase.json",
+      "bytes": 3359,
+      "source_sha256": "a43922b9eb04bde2ac3a3aa2ed0c28813d55c829d022d538d4c2f796deba2624",
+      "sha256": "a43922b9eb04bde2ac3a3aa2ed0c28813d55c829d022d538d4c2f796deba2624",
+      "match": true,
+      "source_mtime": "2026-12-11T23:58:46"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_gate3_real_blind.jpg",
+      "target": "/demo/aoi/archive/aoi_gate3_real_blind.jpg",
+      "bytes": 574527,
+      "source_sha256": "02defe2f8f76236f58c0d444b6661aef5c8e338ba680e0f6f6be073f33880d20",
+      "sha256": "02defe2f8f76236f58c0d444b6661aef5c8e338ba680e0f6f6be073f33880d20",
+      "match": true,
+      "source_mtime": "2026-12-11T23:58:53"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_gate3_real_blind.json",
+      "target": "/demo/aoi/archive/aoi_gate3_real_blind.json",
+      "bytes": 3132,
+      "source_sha256": "8b816df2f671474d520824fa42b8596f0588e8974e75b92d895cf7b5b1d17156",
+      "sha256": "8b816df2f671474d520824fa42b8596f0588e8974e75b92d895cf7b5b1d17156",
+      "match": true,
+      "source_mtime": "2026-12-11T23:58:53"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_training_curves.png",
+      "target": "/demo/aoi/archive/aoi_training_curves.png",
+      "bytes": 315700,
+      "source_sha256": "8df7cb70e8443769080d334436971c3023149d71391ef8648687fa34263b7f11",
+      "sha256": "8df7cb70e8443769080d334436971c3023149d71391ef8648687fa34263b7f11",
+      "match": true,
+      "source_mtime": "2026-12-11T23:58:25"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00007.jpg",
+      "target": "/demo/aoi/samples/syn_good_07.jpg",
+      "bytes": 210409,
+      "source_sha256": "0fd8bff636d21aebc71862ae98f186c2b5f4fd7a56d3cada5a36e55a336f781a",
+      "sha256": "0fd8bff636d21aebc71862ae98f186c2b5f4fd7a56d3cada5a36e55a336f781a",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:41"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00007.png",
+      "target": "/demo/aoi/samples/syn_good_07_gt.png",
+      "bytes": 3995,
+      "source_sha256": "88d8efcc3cb02e99d829904938d70be6e75d435dbc77b14321f4830f5c6f7dc5",
+      "sha256": "88d8efcc3cb02e99d829904938d70be6e75d435dbc77b14321f4830f5c6f7dc5",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:41"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00040.jpg",
+      "target": "/demo/aoi/samples/syn_scratch_40.jpg",
+      "bytes": 387293,
+      "source_sha256": "1417bf8bad1eec3ea452386dd365c9e72a9d0dabe74bed58ea6ef80b09020db2",
+      "sha256": "1417bf8bad1eec3ea452386dd365c9e72a9d0dabe74bed58ea6ef80b09020db2",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:17"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00040.png",
+      "target": "/demo/aoi/samples/syn_scratch_40_gt.png",
+      "bytes": 6997,
+      "source_sha256": "1cc658972e6422b6fa5c000b6ef5c7496d56f0fd245d6af914a09156586c094d",
+      "sha256": "1cc658972e6422b6fa5c000b6ef5c7496d56f0fd245d6af914a09156586c094d",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:17"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00051.jpg",
+      "target": "/demo/aoi/samples/syn_dent_51.jpg",
+      "bytes": 318538,
+      "source_sha256": "e4fe64cc2960311c641e13aa790146a61db6a498ffcb5bafd5a34e473efc2153",
+      "sha256": "e4fe64cc2960311c641e13aa790146a61db6a498ffcb5bafd5a34e473efc2153",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:27"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00051.png",
+      "target": "/demo/aoi/samples/syn_dent_51_gt.png",
+      "bytes": 6176,
+      "source_sha256": "883c8a642e840f6a608708a0590bb51216bf7571fcc53c245d9b08818519faaf",
+      "sha256": "883c8a642e840f6a608708a0590bb51216bf7571fcc53c245d9b08818519faaf",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:27"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00130.jpg",
+      "target": "/demo/aoi/samples/syn_burr_130.jpg",
+      "bytes": 234633,
+      "source_sha256": "8c9b1fffb7d245f3b8d0589ae9078b370a1d9a0a0062a2f6b8d70a54b68e0d24",
+      "sha256": "8c9b1fffb7d245f3b8d0589ae9078b370a1d9a0a0062a2f6b8d70a54b68e0d24",
+      "match": true,
+      "source_mtime": "2026-12-11T23:36:34"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00130.png",
+      "target": "/demo/aoi/samples/syn_burr_130_gt.png",
+      "bytes": 4602,
+      "source_sha256": "699b2a9e1622186c5ed74021acd38d799e1fda3e5b5934b692ed4ab630e19dce",
+      "sha256": "699b2a9e1622186c5ed74021acd38d799e1fda3e5b5934b692ed4ab630e19dce",
+      "match": true,
+      "source_mtime": "2026-12-11T23:36:34"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00082.jpg",
+      "target": "/demo/aoi/samples/syn_stain_82.jpg",
+      "bytes": 204716,
+      "source_sha256": "c484a1884089aa53a4238ac98c5c99e73295e6cc31f4054e9c12815691b0185d",
+      "sha256": "c484a1884089aa53a4238ac98c5c99e73295e6cc31f4054e9c12815691b0185d",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:53"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00082.png",
+      "target": "/demo/aoi/samples/syn_stain_82_gt.png",
+      "bytes": 5367,
+      "source_sha256": "9e892b2c931e5a7583d81a4b11b97144d004ed89e9b0b674fdc4eae1f921dfb3",
+      "sha256": "9e892b2c931e5a7583d81a4b11b97144d004ed89e9b0b674fdc4eae1f921dfb3",
+      "match": true,
+      "source_mtime": "2026-12-11T23:35:53"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00010.jpg",
+      "target": "/demo/aoi/samples/syn_multi_10.jpg",
+      "bytes": 355065,
+      "source_sha256": "edfd6293e5d87c1e56551fcd602280f96792cc909fec8618c3f322684bfccf72",
+      "sha256": "edfd6293e5d87c1e56551fcd602280f96792cc909fec8618c3f322684bfccf72",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:44"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00010.png",
+      "target": "/demo/aoi/samples/syn_multi_10_gt.png",
+      "bytes": 8023,
+      "source_sha256": "977bcfda17a54fe8c4355b0e5274f70f31cda2b9b6c3fab90f5ce0a834b4b523",
+      "sha256": "977bcfda17a54fe8c4355b0e5274f70f31cda2b9b6c3fab90f5ce0a834b4b523",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:44"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\images\\val_00019.jpg",
+      "target": "/demo/aoi/samples/syn_hard_19.jpg",
+      "bytes": 321815,
+      "source_sha256": "d1c587ecf4da78692cc6833b3216b4ebbea5fbfc1567e56e484e9551b2f7fc72",
+      "sha256": "d1c587ecf4da78692cc6833b3216b4ebbea5fbfc1567e56e484e9551b2f7fc72",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:53"
+    },
+    {
+      "group": "aoi_samples",
+      "source": "E:\\PhotoCAD-SynthLab\\datasets\\aoi_v1\\val\\masks\\val_00019.png",
+      "target": "/demo/aoi/samples/syn_hard_19_gt.png",
+      "bytes": 3831,
+      "source_sha256": "b007a514b7fc4c4a970b2965d9c9ec6320a61eae611d82d92d331dcc22617371",
+      "sha256": "b007a514b7fc4c4a970b2965d9c9ec6320a61eae611d82d92d331dcc22617371",
+      "match": true,
+      "source_mtime": "2026-12-11T23:34:53"
+    }
+  ],
+  "derived": [
+    {
+      "group": "v24_family",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab_3d_preview.png",
+      "derived_from_sha256": "0b057e2fb0fdf5396abc1f6710ba820e00fd3c3d91493a6e2068bddb046efcd7",
+      "target": "/demo/v24/web/v24_preview.jpg",
+      "bytes": 87808,
+      "sha256": "11b48e84bd2403fe9023a013aa99d337cbd90de2743893c80425567f18f48d03",
+      "size_px": [
+        1800,
+        432
+      ],
+      "op": "exif-upright, long side <= 1800, JPEG q86"
+    },
+    {
+      "group": "synth_bridge",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge\\u50_sam3_vs_synthlab_v2_ab.jpg",
+      "derived_from_sha256": "623eaa040ced46a9935b895e54adb1416cef3e93ec5a7ced70f85c35aa394629",
+      "target": "/demo/synth_bridge/web/ab_thumb.jpg",
+      "bytes": 132748,
+      "sha256": "dd12d97bc229253a5c47208dd98d969deb04286e9d4bb7ef081df0838bb8605c",
+      "size_px": [
+        659,
+        900
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q82"
+    },
+    {
+      "group": "drawing_std",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\u50_gb_vs_jis_vs_asme.png",
+      "derived_from_sha256": "ee2fc11a83805cac5beeb03be8d88a367a858d81e3f133c864760e4fb5704841",
+      "target": "/demo/drawing_std/web/u50_gb_vs_jis_vs_asme.jpg",
+      "bytes": 223684,
+      "sha256": "8d318a5e7dded59be7dee70f89a0511c475d44f5f55ea5dc1c897da5dd813968",
+      "size_px": [
+        2400,
+        612
+      ],
+      "op": "exif-upright, long side <= 2400, JPEG q84"
+    },
+    {
+      "group": "drawing_std",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std\\mech_part_gb_vs_jis_vs_asme.png",
+      "derived_from_sha256": "586fb1e2db470a7823108972d76ecf4f27e5a6c558e009a92b5e8fec699cef0f",
+      "target": "/demo/drawing_std/web/mech_part_gb_vs_jis_vs_asme.jpg",
+      "bytes": 186774,
+      "sha256": "7fff72c9708666dcc7934d9af79e84b639f592fb4481380c4efaee91524f605a",
+      "size_px": [
+        2400,
+        612
+      ],
+      "op": "exif-upright, long side <= 2400, JPEG q84"
+    },
+    {
+      "group": "aoi",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_defect_showcase.jpg",
+      "derived_from_sha256": "8ec3d5f804ebf53759a5ec256d4b23ad63f80cccba544a7d9a1883438fca4377",
+      "target": "/demo/aoi/archive/web/showcase_thumb.jpg",
+      "bytes": 49889,
+      "sha256": "fe1bd30e6c02f66f0a84200f99c101194c1908a4810d52213794df53d01cd08b",
+      "size_px": [
+        317,
+        700
+      ],
+      "op": "exif-upright, long side <= 700, JPEG q82"
+    },
+    {
+      "group": "aoi",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_gate3_real_blind.jpg",
+      "derived_from_sha256": "02defe2f8f76236f58c0d444b6661aef5c8e338ba680e0f6f6be073f33880d20",
+      "target": "/demo/aoi/archive/web/gate3_thumb.jpg",
+      "bytes": 59353,
+      "sha256": "5748072f5a6540d72b6c9786786ab75bad703e267dcec4af3f914f0913095d50",
+      "size_px": [
+        384,
+        700
+      ],
+      "op": "exif-upright, long side <= 700, JPEG q82"
+    },
+    {
+      "group": "aoi",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1\\aoi_training_curves.png",
+      "derived_from_sha256": "8df7cb70e8443769080d334436971c3023149d71391ef8648687fa34263b7f11",
+      "target": "/demo/aoi/archive/web/curves_thumb.jpg",
+      "bytes": 40788,
+      "sha256": "0db2106de08b7b5afa7855751049745b994274a4eaad09393923e8a5a81f964d",
+      "size_px": [
+        900,
+        265
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "aoi_samples",
+      "derived_from": "E:\\PhotoCAD-Studio\\public\\demo\\photos_web\\v2_front_bare.jpg",
+      "derived_from_sha256": "cf395e97f10ac22f92a7d61064aa9842c2689ebb0768c3118092fe73f45a77e9",
+      "target": "/demo/aoi/samples/real_u50_front.jpg",
+      "bytes": 318904,
+      "sha256": "af551a7819ff9701f75409969f552d68876dc38b0d1e96baa00a3d37a9275369",
+      "size_px": [
+        1067,
+        1600
+      ],
+      "op": "exif-upright, long side <= 1600, JPEG q86"
+    },
+    {
+      "group": "aoi_samples",
+      "derived_from": "E:\\DWG-2D-3D-photo-lab\\实验\\2026-11-30-V24换件YKK裤链拉片\\photos\\p10.jpg",
+      "derived_from_sha256": "a8e72bdc82cfd313ee0ba1a647fe7afe9ad17b5e69312c32eebae2cf6392555e",
+      "target": "/demo/aoi/samples/real_v24_p10.jpg",
+      "bytes": 236027,
+      "sha256": "645301f1ca6b77e9d095770374034b1f612c7b022925567e539a680228d9855f",
+      "size_px": [
+        1200,
+        1600
+      ],
+      "op": "exif-upright, long side <= 1600, JPEG q86"
+    },
+    {
+      "group": "aoi_samples",
+      "derived_from": "E:\\DWG-2D-3D-photo-lab\\实验\\2026-11-30-V24换件YKK裤链拉片\\photos\\p12.jpg",
+      "derived_from_sha256": "9b48a39323114e49d9cfb4724ba3ec91c17d2f59205d16f2f2c21163e42ab721",
+      "target": "/demo/aoi/samples/real_v24_p12.jpg",
+      "bytes": 269333,
+      "sha256": "6696ad4bd18c9be73b77f68f1dacf43ed56f1f26e8c2462f75cab342769b67e8",
+      "size_px": [
+        1600,
+        1200
+      ],
+      "op": "exif-upright, long side <= 1600, JPEG q86"
+    }
+  ],
+  "missing": [],
+  "summary": {
+    "copies": 58,
+    "copies_bytes": 12526304,
+    "derived": 10,
+    "sha256_recheck_ok": 58,
+    "sha256_recheck_bad": []
+  },
+  "status": {
+    "synth_bridge": {
+      "available": true,
+      "source_dir": "E:\\DWG-2D-3D-cache\\photocad_phase1_synth_bridge",
+      "fallback": null
+    },
+    "drawing_std": {
+      "available": true,
+      "source_dir": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std",
+      "sheets": 6
+    },
+    "aoi": {
+      "cards": [
+        {
+          "version": "v1.0",
+          "card": "/demo/aoi/cards/metal_aoi_defect_v1.0.json"
+        }
+      ],
+      "samples": 10
+    }
+  }
+}

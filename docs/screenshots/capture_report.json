@@ -1,0 +1,138 @@
+{
+  "shots": 32,
+  "exceptions": 0,
+  "console_errors": 0,
+  "log_errors": 0,
+  "console_warnings": 0,
+  "files": [
+    {
+      "file": "00-home.png",
+      "note": "empty workspace, API online, workflow switcher"
+    },
+    {
+      "file": "01-intake-u50.png",
+      "note": "four real photos; the defocused oblique is kicked out"
+    },
+    {
+      "file": "02-pipeline-running.png",
+      "note": "stage 2 running"
+    },
+    {
+      "file": "03-tactile-card.png",
+      "note": "M2 three-gate yellow → 3 s tactile card, ConfirmationStatus pending_user"
+    },
+    {
+      "file": "04-tactile-locked.png",
+      "note": "locked DEBOSSED = STEP read-back, ConfirmationStatus confirmed"
+    },
+    {
+      "file": "05-pipeline-done.png",
+      "note": "all five stages, DELIVERED_VERIFIED"
+    },
+    {
+      "file": "06-model-metal.png",
+      "note": "v0.3 STEP mesh, zinc-alloy PBR, texture library panel"
+    },
+    {
+      "file": "07-model-draft-section.png",
+      "note": "draft heat map + section at hole 2 centre"
+    },
+    {
+      "file": "08-model-audit-ledger.png",
+      "note": "AuditLedger 24 records"
+    },
+    {
+      "file": "12-pattern-diamond-knurl.png",
+      "note": "60° diamond knurl, 178 cells, process card"
+    },
+    {
+      "file": "13-pattern-hex-dots-draft.png",
+      "note": "hex spherical-cap dots + logo keep-out island, draft heat map"
+    },
+    {
+      "file": "14-pattern-arc-ribs-ops.png",
+      "note": "arc ribs, CAD feature sequence + Creo / SolidWorks mapping"
+    },
+    {
+      "file": "09-compare-slider.png",
+      "note": "real photo ↔ CAD reprojection, four tracks"
+    },
+    {
+      "file": "15-synthlab-u50.png",
+      "note": "AI segmentation engine: 0 real images, 2,000 synthetic, mIoU 0.9792, U50 blind test"
+    },
+    {
+      "file": "16-synthlab-u50-logo-zoom.png",
+      "note": "zoom: U50 letters cut out one by one"
+    },
+    {
+      "file": "17-synthlab-v24-ykk-zoom.png",
+      "note": "cross-part V24 zero-shot: YKK letters"
+    },
+    {
+      "file": "10-delivery-pdf-api.png",
+      "note": "Creo A4 PDF, SHA-256 8/8, API contract 15 × 200"
+    },
+    {
+      "file": "18-milp-vector-a4.png",
+      "note": "MILP 4-CBL vector A4: 0 text collisions / 0 view overlaps / 0 line overlaps, 4.03 / 5.03 highlighted"
+    },
+    {
+      "file": "19-milp-locate-4.03.png",
+      "note": "lossless zoom to the 4.03 arc-edge hole width"
+    },
+    {
+      "file": "20-stress-grid-11.png",
+      "note": "11 complex parts stress overview"
+    },
+    {
+      "file": "21-sketch2d-solve.png",
+      "note": "4 distorted sketches solved 1:1 to 1e-13 mm"
+    },
+    {
+      "file": "22-sketch2d-conflict-pending.png",
+      "note": "conflict 60 vs 15+30+20 → review card, export blocked"
+    },
+    {
+      "file": "23-sketch2d-conflict-confirmed.png",
+      "note": "confirmed X01.1 via API → archived re-solve, provisional"
+    },
+    {
+      "file": "24-mechanical-preview.png",
+      "note": "reserved mechanical line: AssumptionLedger card, HLR slider, SolidWorks slots"
+    },
+    {
+      "file": "25-light-mechanical-preview.png",
+      "note": "light theme · mechanical preview"
+    },
+    {
+      "file": "26-light-sketch2d-solve.png",
+      "note": "light theme · sketch2d"
+    },
+    {
+      "file": "27-light-sketch2d-conflict.png",
+      "note": "light theme · conflict review card"
+    },
+    {
+      "file": "11-light-theme-model.png",
+      "note": "light theme · U50"
+    },
+    {
+      "file": "28-light-pattern-diamond-knurl.png",
+      "note": "light theme · texture library"
+    },
+    {
+      "file": "29-light-synthlab.png",
+      "note": "light theme · AI segmentation engine"
+    },
+    {
+      "file": "30-light-milp-vector-a4.png",
+      "note": "light theme · MILP vector A4"
+    },
+    {
+      "file": "31-light-stress-zoom.png",
+      "note": "light theme · stress grid zoomed to irregular_plate"
+    }
+  ],
+  "at": "2026-12-11T12:53:06.193Z"
+}

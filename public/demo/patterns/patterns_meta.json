@@ -1,0 +1,126 @@
+{
+  "schema": "photocad_studio.pattern_meshes/1",
+  "tessellator": "OCP BRepMesh_IncrementalMesh (CPU)",
+  "default_linear_deflection_mm": 0.006,
+  "default_angular_deflection_rad": 0.2,
+  "gl_axes": "glTF (x, y, z) = STEP (x, z, -y) - centre; units mm; pull direction +Z",
+  "samples": [
+    {
+      "key": "diamond_knurl",
+      "source_step": "/demo/patterns/anti_slip_diamond_knurl.stp",
+      "source_step_sha256": "94af994847560a0c9f29fa8725e7cd1fa981562587ca7293f9e91b8c7eb718f7",
+      "solids": 1,
+      "brep_faces": 907,
+      "triangles": 2816,
+      "vertices": 4391,
+      "edge_segments_sharp": 2070,
+      "edge_segments_tangent": 8,
+      "bbox_step_mm": [
+        -15.5,
+        -10.5,
+        0.0,
+        15.5,
+        11.5,
+        3.0
+      ],
+      "size_mm": {
+        "x": 31.0,
+        "y": 22.0,
+        "z": 3.0
+      },
+      "centre_step_mm": [
+        0.0,
+        0.5,
+        1.5
+      ],
+      "volume_mm3": 1671.3579,
+      "surface_area_mm2": 1796.9279,
+      "glb": {
+        "path": "/demo/patterns/diamond_knurl.glb",
+        "bytes": 190896,
+        "sha256": "5a2cfe526a721a19adb7c8d99f35ec7c5130ac32df8b3c334cba08b2dc816a01"
+      },
+      "elapsed_s": 1.45,
+      "linear_deflection_mm": 0.006,
+      "angular_deflection_rad": 0.2
+    },
+    {
+      "key": "hex_dots",
+      "source_step": "/demo/patterns/anti_slip_hex_dots.stp",
+      "source_step_sha256": "9c322d6e0fd6018ca79840810ffef45a8f641c6dbd8bca943fd994124c280d1b",
+      "solids": 1,
+      "brep_faces": 263,
+      "triangles": 81978,
+      "vertices": 53336,
+      "edge_segments_sharp": 10496,
+      "edge_segments_tangent": 1711,
+      "bbox_step_mm": [
+        -15.5,
+        -10.5,
+        0.0,
+        15.5,
+        10.5,
+        3.0
+      ],
+      "size_mm": {
+        "x": 31.0,
+        "y": 21.0,
+        "z": 3.0
+      },
+      "centre_step_mm": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "volume_mm3": 1546.6361,
+      "surface_area_mm2": 1693.3871,
+      "glb": {
+        "path": "/demo/patterns/hex_dots.glb",
+        "bytes": 2558596,
+        "sha256": "afb5693d350872fa45bc1714711268c0400ffccf0a863d9d60dbe3cd91aea327"
+      },
+      "elapsed_s": 1.98,
+      "linear_deflection_mm": 0.012,
+      "angular_deflection_rad": 0.3
+    },
+    {
+      "key": "arc_ribs",
+      "source_step": "/demo/patterns/anti_slip_arc_ribs.stp",
+      "source_step_sha256": "3285c2cdca7e38e8abb2727105adaa5c2d1e36eb071af0f56331aedbb1d6f705",
+      "solids": 1,
+      "brep_faces": 141,
+      "triangles": 47020,
+      "vertices": 29048,
+      "edge_segments_sharp": 1876,
+      "edge_segments_tangent": 3536,
+      "bbox_step_mm": [
+        -19.5,
+        -10.5,
+        0.0,
+        19.5,
+        10.5,
+        3.0
+      ],
+      "size_mm": {
+        "x": 39.0,
+        "y": 21.0,
+        "z": 3.0
+      },
+      "centre_step_mm": [
+        0.0,
+        0.0,
+        1.5
+      ],
+      "volume_mm3": 2000.9989,
+      "surface_area_mm2": 2180.253,
+      "glb": {
+        "path": "/demo/patterns/arc_ribs.glb",
+        "bytes": 1393104,
+        "sha256": "afdeace5dbbbcb28fa7a34148e5b2238ccf80bf4cc3acaed82c169a73cd394af"
+      },
+      "elapsed_s": 1.24,
+      "linear_deflection_mm": 0.006,
+      "angular_deflection_rad": 0.2
+    }
+  ]
+}

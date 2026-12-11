@@ -1,0 +1,288 @@
+{
+  "source": "E:/DWG-2D-3D-cache/photocad_phase0_fable/RELEASE_v0.3_u50_client_ready/deliver/ykk_u50_v2-creo12_4.stp",
+  "profile": "jis_b0001_a4",
+  "standard": "jis_b0001_a4",
+  "family": "JIS",
+  "legacy": false,
+  "base_standard": null,
+  "declared_overrides": {},
+  "projection": "third_angle",
+  "text_orientation": "aligned",
+  "general_tolerance": "JIS B 0405-m",
+  "orientation": "vertical",
+  "scale": "5:1",
+  "iso_scale": "5:1",
+  "quality": {
+    "text_collisions": 0,
+    "text_line_hits": 0,
+    "view_overlaps": 0,
+    "out_of_frame": 0,
+    "line_crossings": 3,
+    "line_overlaps": 0,
+    "ext_crossings": 10,
+    "line_spacing": 0,
+    "must_show_total": 11,
+    "must_show_placed": 11,
+    "dims_total": 17,
+    "dims_placed": 15,
+    "dropped_optional": 2,
+    "balance": 0.5777777777777778,
+    "readability": 83.21212121212122,
+    "score": 77.389898989899,
+    "hard_violations": 0,
+    "must_show_coverage": 1.0,
+    "hard_ok": true
+  },
+  "solver": {
+    "status": "optimal",
+    "solve_time_s": 0.403,
+    "candidates": 252,
+    "rows": 1445
+  },
+  "dimensions": [
+    {
+      "key": "overall.W",
+      "view": "front",
+      "role": "overall",
+      "text": "8",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "bottom",
+      "tier": 1
+    },
+    {
+      "key": "overall.L",
+      "view": "front",
+      "role": "overall",
+      "text": "21.6",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "right",
+      "tier": 2
+    },
+    {
+      "key": "front.hole0.W",
+      "view": "front",
+      "role": "hole_w",
+      "text": "4.03",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 1
+    },
+    {
+      "key": "front.hole0.L",
+      "view": "front",
+      "role": "hole_l",
+      "text": "6.61",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "right",
+      "tier": 1
+    },
+    {
+      "key": "front.hole1.W",
+      "view": "front",
+      "role": "hole_w",
+      "text": "5.03",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 2
+    },
+    {
+      "key": "front.hole1.L",
+      "view": "front",
+      "role": "hole_l",
+      "text": "4.57",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "right",
+      "tier": 0
+    },
+    {
+      "key": "front.pos.L.0",
+      "view": "front",
+      "role": "end_distance",
+      "text": "1.04",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "left",
+      "tier": 0
+    },
+    {
+      "key": "front.pos.L.1",
+      "view": "front",
+      "role": "end_distance",
+      "text": "0.64",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "right",
+      "tier": 0
+    },
+    {
+      "key": "front.R0",
+      "view": "front",
+      "role": "radius",
+      "text": "R19.6",
+      "must_show": false,
+      "placed": true,
+      "form": "radius",
+      "side": "radial",
+      "tier": 0
+    },
+    {
+      "key": "front.R1",
+      "view": "front",
+      "role": "radius",
+      "text": "2×R1.61",
+      "must_show": false,
+      "placed": false,
+      "form": null,
+      "side": null,
+      "tier": null
+    },
+    {
+      "key": "front.R2",
+      "view": "front",
+      "role": "radius",
+      "text": "2×R0.85",
+      "must_show": false,
+      "placed": true,
+      "form": "radius",
+      "side": "radial",
+      "tier": 0
+    },
+    {
+      "key": "front.R3",
+      "view": "front",
+      "role": "radius",
+      "text": "2×R2.28",
+      "must_show": false,
+      "placed": true,
+      "form": "radius",
+      "side": "radial",
+      "tier": 0
+    },
+    {
+      "key": "front.R4",
+      "view": "front",
+      "role": "radius",
+      "text": "3×R0.55",
+      "must_show": false,
+      "placed": false,
+      "form": null,
+      "side": null,
+      "tier": null
+    },
+    {
+      "key": "front.R5",
+      "view": "front",
+      "role": "radius",
+      "text": "R1.4",
+      "must_show": false,
+      "placed": true,
+      "form": "radius",
+      "side": "radial",
+      "tier": 0
+    },
+    {
+      "key": "overall.T",
+      "view": "A-A",
+      "role": "overall",
+      "text": "2.25",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "bottom",
+      "tier": 1
+    },
+    {
+      "key": "A-A.step0",
+      "view": "A-A",
+      "role": "step_thickness",
+      "text": "1.27",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "bottom",
+      "tier": 0
+    },
+    {
+      "key": "A-A.step1",
+      "view": "A-A",
+      "role": "step_thickness",
+      "text": "1.43",
+      "must_show": true,
+      "placed": true,
+      "form": "linear",
+      "side": "top",
+      "tier": 0
+    }
+  ],
+  "must_show_missing": [],
+  "hole_dims_placed": 4,
+  "hole_dims_total": 4,
+  "holes": [
+    {
+      "id": 0,
+      "W": 4.0289,
+      "L": 6.6111,
+      "circular": false,
+      "D": null,
+      "exact_extremes": 4
+    },
+    {
+      "id": 1,
+      "W": 5.0306,
+      "L": 4.5672,
+      "circular": false,
+      "D": null,
+      "exact_extremes": 4
+    }
+  ],
+  "general_notes": [
+    "指示なき角の丸み R0.02~0.25",
+    "指示なき抜けこう配 1°~10.5°"
+  ],
+  "draft_angles_deg": [
+    1.0,
+    3.0,
+    10.5
+  ],
+  "exact_extremes": {
+    "refined": 12,
+    "total": 12,
+    "ratio": 1.0
+  },
+  "timings": {
+    "view:front": 1.1470751999877393,
+    "view:A-A": 1.2690868999343365,
+    "view:back": 0.18809710000641644,
+    "view:end": 1.3622295999666676,
+    "view:iso": 0.4503663000650704,
+    "features": 0.060698899906128645,
+    "total": 4.507209799950942,
+    "compose": 0.505286299972795,
+    "pipeline": 6.415226299897768
+  },
+  "attempts": [
+    {
+      "scale": "5:1",
+      "status": "optimal",
+      "hard_ok": true,
+      "violations": 0,
+      "must_show": "11/11",
+      "solve_time_s": 0.403
+    }
+  ],
+  "warnings": []
+}

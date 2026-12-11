@@ -1,0 +1,171 @@
+{
+  "schema": "photocad_studio.aoi_samples/1",
+  "classes": [
+    "background",
+    "good_metal",
+    "scratch",
+    "dent_pit",
+    "burr_chip",
+    "stain_blister"
+  ],
+  "samples": [
+    {
+      "id": "syn_good_07",
+      "kind": "synthetic_val",
+      "label": "良品 · 压铸支架（近景）",
+      "image": "/demo/aoi/samples/syn_good_07.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_good_07_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00007.jpg",
+      "base_part": "diecast_bracket_04",
+      "camera_mode": "closeup",
+      "visible_classes": [],
+      "is_good": true,
+      "selection_rule": "good part (first defect-free val image)"
+    },
+    {
+      "id": "syn_scratch_40",
+      "kind": "synthetic_val",
+      "label": "划痕 · 压铸支架（全景）",
+      "image": "/demo/aoi/samples/syn_scratch_40.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_scratch_40_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00040.jpg",
+      "base_part": "diecast_bracket_01",
+      "camera_mode": "full",
+      "visible_classes": [
+        2
+      ],
+      "is_good": false,
+      "selection_rule": "scratch, instance area closest to the class median"
+    },
+    {
+      "id": "syn_dent_51",
+      "kind": "synthetic_val",
+      "label": "凹坑 + 崩边 · 六方点阵件（斜拍）",
+      "image": "/demo/aoi/samples/syn_dent_51.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_dent_51_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00051.jpg",
+      "base_part": "step_hex_dots",
+      "camera_mode": "oblique",
+      "visible_classes": [
+        3,
+        4
+      ],
+      "is_good": false,
+      "selection_rule": "dent_pit, instance area closest to the class median"
+    },
+    {
+      "id": "syn_burr_130",
+      "kind": "synthetic_val",
+      "label": "毛刺 / 崩边 + 划痕 · CNC 阶梯块",
+      "image": "/demo/aoi/samples/syn_burr_130.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_burr_130_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00130.jpg",
+      "base_part": "cnc_stepped_block_00",
+      "camera_mode": "full",
+      "visible_classes": [
+        2,
+        4
+      ],
+      "is_good": false,
+      "selection_rule": "burr_chip, instance area closest to the class median"
+    },
+    {
+      "id": "syn_stain_82",
+      "kind": "synthetic_val",
+      "label": "污渍 / 起泡 · 车削轮毂（近景）",
+      "image": "/demo/aoi/samples/syn_stain_82.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_stain_82_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00082.jpg",
+      "base_part": "turned_hub_01",
+      "camera_mode": "closeup",
+      "visible_classes": [
+        5
+      ],
+      "is_good": false,
+      "selection_rule": "stain_blister, instance area closest to the class median"
+    },
+    {
+      "id": "syn_multi_10",
+      "kind": "synthetic_val",
+      "label": "4 类缺陷同框 · 压铸支架（全景）",
+      "image": "/demo/aoi/samples/syn_multi_10.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_multi_10_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00010.jpg",
+      "base_part": "diecast_bracket_03",
+      "camera_mode": "full",
+      "visible_classes": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "is_good": false,
+      "selection_rule": "multi-defect: most distinct classes (4)"
+    },
+    {
+      "id": "syn_hard_19",
+      "kind": "synthetic_val",
+      "label": "失败样例 · 大崩边漏检",
+      "image": "/demo/aoi/samples/syn_hard_19.jpg",
+      "gt_mask": "/demo/aoi/samples/syn_hard_19_gt.png",
+      "has_gt": true,
+      "source": "datasets/aoi_v1/val/images/val_00019.jpg",
+      "base_part": "diecast_bracket_02",
+      "camera_mode": "closeup",
+      "visible_classes": [
+        4
+      ],
+      "is_good": false,
+      "selection_rule": "hardest val image (lowest mean instance coverage) - a known failure mode"
+    },
+    {
+      "id": "real_u50_front",
+      "kind": "real_photo",
+      "label": "实拍 · U50 拉片正面（电镀锌合金）",
+      "image": "/demo/aoi/samples/real_u50_front.jpg",
+      "gt_mask": null,
+      "has_gt": false,
+      "source": "Studio demo pack 金属_正面_底板V2.jpg (web copy)",
+      "base_part": "ykk_u50_v2",
+      "camera_mode": "full",
+      "visible_classes": null,
+      "is_good": null,
+      "selection_rule": "real photo used in SynthLab AOI Gate 3 (qualitative, no GT)"
+    },
+    {
+      "id": "real_v24_p10",
+      "kind": "real_photo",
+      "label": "实拍 · V24 裤链拉片 p10（手持 + 布带 + 拉链牙）",
+      "image": "/demo/aoi/samples/real_v24_p10.jpg",
+      "gt_mask": null,
+      "has_gt": false,
+      "source": "V24 photo p10.jpg (web copy)",
+      "base_part": "v24_straight_tab",
+      "camera_mode": "full",
+      "visible_classes": null,
+      "is_good": null,
+      "selection_rule": "real photo used in SynthLab AOI Gate 3 (qualitative, no GT)"
+    },
+    {
+      "id": "real_v24_p12",
+      "kind": "real_photo",
+      "label": "实拍 · V24 裤链拉片 p12（手持 + 布带 + 拉链牙）",
+      "image": "/demo/aoi/samples/real_v24_p12.jpg",
+      "gt_mask": null,
+      "has_gt": false,
+      "source": "V24 photo p12.jpg (web copy)",
+      "base_part": "v24_straight_tab",
+      "camera_mode": "full",
+      "visible_classes": null,
+      "is_good": null,
+      "selection_rule": "real photo used in SynthLab AOI Gate 3 (qualitative, no GT)"
+    }
+  ],
+  "note": "synthetic_val: SynthLab-rendered validation images with exact primary-ray ground truth (never trained on); real_photo: real pictures without ground truth (qualitative only)"
+}

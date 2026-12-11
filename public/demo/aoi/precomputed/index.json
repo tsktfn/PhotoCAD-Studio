@@ -1,0 +1,115 @@
+{
+ "schema": "photocad_studio.aoi_precomputed/1",
+ "created": "2026-12-11T17:11:28Z",
+ "model": {
+  "model_id": "metal_aoi_defect",
+  "version": "v1.0",
+  "status": "candidate",
+  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "sha256_verified": true,
+  "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
+ },
+ "engine": {
+  "runtime": "onnxruntime 1.24.1",
+  "providers": [
+   "CPUExecutionProvider"
+  ],
+  "device": "cpu",
+  "threads": 8,
+  "cuda_visible_devices": ""
+ },
+ "note": "outputs of the real ONNX model on the CPU, stored for offline viewing; not edited",
+ "samples": [
+  {
+   "id": "syn_good_07",
+   "verdict": "pass",
+   "defect_pct_of_part": 0.0,
+   "components": 0,
+   "inference_ms": 7186.7,
+   "gt_verdict": "pass",
+   "defect_iou": null
+  },
+  {
+   "id": "syn_scratch_40",
+   "verdict": "review",
+   "defect_pct_of_part": 0.1135,
+   "components": 2,
+   "inference_ms": 7673.4,
+   "gt_verdict": "review",
+   "defect_iou": 0.243
+  },
+  {
+   "id": "syn_dent_51",
+   "verdict": "review",
+   "defect_pct_of_part": 0.3847,
+   "components": 4,
+   "inference_ms": 7094.3,
+   "gt_verdict": "review",
+   "defect_iou": 0.7166
+  },
+  {
+   "id": "syn_burr_130",
+   "verdict": "review",
+   "defect_pct_of_part": 0.3256,
+   "components": 3,
+   "inference_ms": 7157.7,
+   "gt_verdict": "review",
+   "defect_iou": 0.7441
+  },
+  {
+   "id": "syn_stain_82",
+   "verdict": "review",
+   "defect_pct_of_part": 0.3082,
+   "components": 1,
+   "inference_ms": 7372.1,
+   "gt_verdict": "review",
+   "defect_iou": 0.9547
+  },
+  {
+   "id": "syn_multi_10",
+   "verdict": "review",
+   "defect_pct_of_part": 0.3882,
+   "components": 4,
+   "inference_ms": 7310.5,
+   "gt_verdict": "review",
+   "defect_iou": 0.677
+  },
+  {
+   "id": "syn_hard_19",
+   "verdict": "review",
+   "defect_pct_of_part": 0.1561,
+   "components": 1,
+   "inference_ms": 6517.2,
+   "gt_verdict": "review",
+   "defect_iou": 0.8271
+  },
+  {
+   "id": "real_u50_front",
+   "verdict": "review",
+   "defect_pct_of_part": 3.6028,
+   "components": 15,
+   "inference_ms": 7398.0,
+   "gt_verdict": null,
+   "defect_iou": null
+  },
+  {
+   "id": "real_v24_p10",
+   "verdict": "review",
+   "defect_pct_of_part": 33.538,
+   "components": 62,
+   "inference_ms": 7583.4,
+   "gt_verdict": null,
+   "defect_iou": null
+  },
+  {
+   "id": "real_v24_p12",
+   "verdict": "review",
+   "defect_pct_of_part": 30.8863,
+   "components": 28,
+   "inference_ms": 6912.9,
+   "gt_verdict": null,
+   "defect_iou": null
+  }
+ ],
+ "seconds": 75.7
+}

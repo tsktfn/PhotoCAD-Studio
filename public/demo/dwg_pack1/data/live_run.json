@@ -1,0 +1,895 @@
+{
+ "schema": "photocad.live_first_pack",
+ "schema_version": 1,
+ "pack_id": "tlj300-01-01",
+ "fresh_compile": true,
+ "target_year": 2024,
+ "started_at": "2026-12-11T20:37:43",
+ "finished_at": "2026-12-11T20:45:02",
+ "duration_s": 439.0,
+ "input_brick": "bricks.input_dwg",
+ "cad_revision": "34.3.2",
+ "summary": {
+  "fresh_compile": true,
+  "parts_ok": 9,
+  "parts_total": 9,
+  "parts_delivery_ok": 9,
+  "assembly_ok": true,
+  "exploded_view_steps": 8,
+  "interference_count": 0,
+  "drawings_ok": 10,
+  "drawings_total": 10,
+  "reopen_ok": 20,
+  "reopen_total": 20,
+  "track_a_scored": 9,
+  "track_a_passed": 9,
+  "track_b_scored": 9,
+  "track_b_passed": 9,
+  "closed_loop_passed": 9
+ },
+ "parts": [
+  {
+   "part_id": "GD300-T-12.5",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 14.3,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -55.0,
+     -33.0,
+     -1.2e-05
+    ],
+    [
+     55.0,
+     33.0,
+     13.99999999999983
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchLocCarve_0": 2,
+    "SketchLocCarve_1": 2,
+    "SketchHole_h_hole_g0": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_hole_g0_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_2' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_2' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_3' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_3' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "GD300-T-12.5.SLDPRT",
+    "step": "GD300-T-12.5.step",
+    "dxf": "GD300-T-12.5.dxf"
+   },
+   "delivery": {
+    "file": "GD300-T-12.5.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-01",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 7.7,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -50.0,
+     -20.000012,
+     0.0
+    ],
+    [
+     50.0,
+     20.0,
+     40.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchCbore_cb_hole_g0": 2,
+    "SketchHole_h_perp_hole_g0": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_perp_hole_g0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_perp_hole_g0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-01.SLDPRT",
+    "step": "TLJ300-01-01-01.step",
+    "dxf": "TLJ300-01-01-01.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-01.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-02",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 9.2,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -44.0,
+     -15.0,
+     -1.2e-05
+    ],
+    [
+     44.0,
+     15.0,
+     15.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchTopCarve_1": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchCbore_cb_hole_g0": 2,
+    "SketchHole_h_hole_g1": 2
+   },
+   "warnings": [],
+   "files": {
+    "sldprt": "TLJ300-01-01-02.SLDPRT",
+    "step": "TLJ300-01-01-02.step",
+    "dxf": "TLJ300-01-01-02.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-02.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-03",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 11.7,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -75.0,
+     -44.0,
+     0.0
+    ],
+    [
+     75.0,
+     44.0,
+     30.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchTopCarve_1": 2,
+    "SketchLocCarve_0": 2,
+    "SketchLocCarve_1": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchCbore_cb_hole_g0": 2,
+    "SketchHole_h_perp_hole_g0": 2,
+    "SketchHole_h_perp_hole_g1": 2,
+    "SketchCbore_cb_perp_hole_g1": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_perp_hole_g0_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_perp_hole_g0_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_perp_hole_g0_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_perp_hole_g0_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-03.SLDPRT",
+    "step": "TLJ300-01-01-03.step",
+    "dxf": "TLJ300-01-01-03.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-03.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-04",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 10.0,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -70.0,
+     -75.0,
+     -1.2e-05
+    ],
+    [
+     70.00000000000001,
+     75.0,
+     36.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchSideCarve_0": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchHole_h_hole_g1": 2,
+    "SketchCbore_cb_hole_g1": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_hole_g0_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-04.SLDPRT",
+    "step": "TLJ300-01-01-04.step",
+    "dxf": "TLJ300-01-01-04.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-04.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-05",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 8.5,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -25.0,
+     -32.0,
+     -1.2e-05
+    ],
+    [
+     25.0,
+     32.0,
+     12.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchTopCarve_1": 2,
+    "SketchTopCarve_2": 2,
+    "SketchTopCarve_3": 2,
+    "SketchHole_h_hole_g0": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_hole_g0_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-05.SLDPRT",
+    "step": "TLJ300-01-01-05.step",
+    "dxf": "TLJ300-01-01-05.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-05.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-07M1",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 7.0,
+   "base_sketch_plane": "Top Plane",
+   "bbox_mm": [
+    [
+     0.0,
+     -12.499984,
+     -12.499984
+    ],
+    [
+     180.0,
+     12.499984,
+     12.499984
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchRevolveHalfSection": 2,
+    "SketchEndPolygonCut": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThreadStep_step_2' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThreadStep_step_2' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'ChamferDefault' skipped: InsertFeatureChamfer returned None for 'ChamferDefault' on 4 edge(s)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-07M1.SLDPRT",
+    "step": "TLJ300-01-01-07M1.step",
+    "dxf": "TLJ300-01-01-07M1.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-07M1.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-08-01",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 16.5,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -115.0,
+     -120.0,
+     -1.2e-05
+    ],
+    [
+     115.0,
+     120.0,
+     60.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchTopCarve_0": 2,
+    "SketchSideCarve_0": 2,
+    "SketchSideCarve_1": 2,
+    "SketchSideCarve_2": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchHole_h_hole_g1": 2,
+    "SketchHole_h_hole_g2": 2
+   },
+   "warnings": [
+    "Optional feature 'CosmeticThread_hole_g0_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_2' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_2' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_3' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_3' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_4' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_4' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g0_5' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g0_5' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g2_0' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g2_0' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)",
+    "Optional feature 'CosmeticThread_hole_g2_1' skipped: CreateDefinition(29) returned None for cosmetic thread 'CosmeticThread_hole_g2_1' (live SolidWorks does not expose a creatable ICosmeticThreadFeatureData)"
+   ],
+   "files": {
+    "sldprt": "TLJ300-01-01-08-01.SLDPRT",
+    "step": "TLJ300-01-01-08-01.step",
+    "dxf": "TLJ300-01-01-08-01.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-08-01.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-08-02",
+   "ok": true,
+   "build_ok": true,
+   "seconds": 6.8,
+   "base_sketch_plane": "Front Plane",
+   "bbox_mm": [
+    [
+     -21.0,
+     -70.0,
+     -1.2e-05
+    ],
+    [
+     21.0,
+     70.0,
+     14.0
+    ]
+   ],
+   "sketch_statuses": {
+    "SketchBase": 2,
+    "SketchHole_h_hole_g0": 2,
+    "SketchHole_h_hole_g1": 2
+   },
+   "warnings": [],
+   "files": {
+    "sldprt": "TLJ300-01-01-08-02.SLDPRT",
+    "step": "TLJ300-01-01-08-02.step",
+    "dxf": "TLJ300-01-01-08-02.dxf"
+   },
+   "delivery": {
+    "file": "TLJ300-01-01-08-02.SLDPRT",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "errors": 0,
+    "warnings": 0
+   }
+  }
+ ],
+ "assembly": {
+  "assembly_id": "TLJ300-01-01-00",
+  "ok": true,
+  "pose_mode": "layout_stack_plane_mated",
+  "pose_note_zh": "确定性无干涉布局堆叠 + 真实基准面配合（非图纸装配位姿求解）",
+  "pose_note_en": "Deterministic collision-free layout stack held by real reference-plane mates (not drawing-derived pose solving)",
+  "layout": [
+   {
+    "instance_id": "TLJ300-01-01-08-01-1",
+    "part_id": "TLJ300-01-01-08-01",
+    "level": 0,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     1.2e-05
+    ],
+    "extent_mm": [
+     230.0,
+     240.0,
+     60.000012
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-04-1",
+    "part_id": "TLJ300-01-01-04",
+    "level": 1,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     85.000024
+    ],
+    "extent_mm": [
+     140.0,
+     150.0,
+     36.000012
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-03-1",
+    "part_id": "TLJ300-01-01-03",
+    "level": 2,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     146.000024
+    ],
+    "extent_mm": [
+     150.0,
+     88.0,
+     30.0
+    ]
+   },
+   {
+    "instance_id": "GD300-T-12.5-1",
+    "part_id": "GD300-T-12.5",
+    "level": 3,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     201.000036
+    ],
+    "extent_mm": [
+     110.0,
+     66.0,
+     14.00001199999983
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-08-02-1",
+    "part_id": "TLJ300-01-01-08-02",
+    "level": 4,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     240.000048
+    ],
+    "extent_mm": [
+     42.0,
+     140.0,
+     14.000012
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-07M1-1",
+    "part_id": "TLJ300-01-01-07M1",
+    "level": 5,
+    "translation_mm": [
+     -90.0,
+     -0.0,
+     291.500032
+    ],
+    "extent_mm": [
+     180.0,
+     24.999968,
+     24.999968
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-01-1",
+    "part_id": "TLJ300-01-01-01",
+    "level": 6,
+    "translation_mm": [
+     -0.0,
+     6e-06,
+     329.000016
+    ],
+    "extent_mm": [
+     100.0,
+     40.000012,
+     40.0
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-05-1",
+    "part_id": "TLJ300-01-01-05",
+    "level": 7,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     394.000028
+    ],
+    "extent_mm": [
+     50.0,
+     64.0,
+     12.000012
+    ]
+   },
+   {
+    "instance_id": "TLJ300-01-01-02-1",
+    "part_id": "TLJ300-01-01-02",
+    "level": 8,
+    "translation_mm": [
+     -0.0,
+     -0.0,
+     431.00004
+    ],
+    "extent_mm": [
+     88.0,
+     30.0,
+     15.000012
+    ]
+   }
+  ],
+  "mate_count": 24,
+  "component_count": 9,
+  "build_ok": true,
+  "max_drift_m": 6.2262381015233925e-19,
+  "explode_step_count": 8,
+  "warnings": [],
+  "interference_count": 0,
+  "interferences": [],
+  "exploded_views": [
+   "爆炸视图1"
+  ],
+  "file": "TLJ300-01-01-00.SLDASM",
+  "delivery": {
+   "file": "TLJ300-01-01-00.SLDASM",
+   "version_code": 17000,
+   "file_format_head": 17000,
+   "redirected_reference_count": 9,
+   "modified_reference_count": 10,
+   "errors": 0,
+   "warnings": 0
+  }
+ },
+ "drawings": [
+  {
+   "drawing_id": "GD300-T-12.5",
+   "ok": true,
+   "views": 4,
+   "dimensions": 16,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 5.3,
+   "file": "GD300-T-12.5.SLDDRW",
+   "delivery": {
+    "file": "GD300-T-12.5.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-01",
+   "ok": true,
+   "views": 4,
+   "dimensions": 11,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 3.5,
+   "file": "TLJ300-01-01-01.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-01.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-02",
+   "ok": true,
+   "views": 4,
+   "dimensions": 8,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 3.7,
+   "file": "TLJ300-01-01-02.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-02.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-03",
+   "ok": true,
+   "views": 4,
+   "dimensions": 22,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 5.6,
+   "file": "TLJ300-01-01-03.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-03.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-04",
+   "ok": true,
+   "views": 4,
+   "dimensions": 23,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 5.8,
+   "file": "TLJ300-01-01-04.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-04.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-05",
+   "ok": true,
+   "views": 4,
+   "dimensions": 6,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 3.3,
+   "file": "TLJ300-01-01-05.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-05.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-07M1",
+   "ok": true,
+   "views": 4,
+   "dimensions": 10,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 17.9,
+   "file": "TLJ300-01-01-07M1.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-07M1.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-08-01",
+   "ok": true,
+   "views": 4,
+   "dimensions": 34,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 11.4,
+   "file": "TLJ300-01-01-08-01.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-08-01.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-08-02",
+   "ok": true,
+   "views": 4,
+   "dimensions": 14,
+   "bom_rows": 0,
+   "balloons": 0,
+   "compliance_passed": true,
+   "seconds": 4.3,
+   "file": "TLJ300-01-01-08-02.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-08-02.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  },
+  {
+   "drawing_id": "TLJ300-01-01-00",
+   "ok": true,
+   "views": 4,
+   "dimensions": 0,
+   "bom_rows": 16,
+   "balloons": 16,
+   "compliance_passed": true,
+   "seconds": 3.5,
+   "file": "TLJ300-01-01-00.SLDDRW",
+   "delivery": {
+    "file": "TLJ300-01-01-00.SLDDRW",
+    "version_code": 17000,
+    "file_format_head": 17000,
+    "redirected_reference_count": 1,
+    "errors": 0,
+    "warnings": 0
+   }
+  }
+ ],
+ "reopen": [
+  {
+   "file": "GD300-T-12.5.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-01.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-02.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-03.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-04.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-05.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-07M1.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-08-01.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-08-02.SLDPRT",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-00.SLDASM",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "GD300-T-12.5.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-00.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-01.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-02.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-03.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-04.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-05.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-07M1.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-08-01.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "file": "TLJ300-01-01-08-02.SLDDRW",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  }
+ ]
+}

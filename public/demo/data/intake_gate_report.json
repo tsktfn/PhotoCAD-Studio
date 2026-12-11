@@ -1,0 +1,370 @@
+{
+  "status": "REJECT",
+  "elapsed_s": 0.6554,
+  "metrics": {
+    "photos_dir": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos",
+    "photo_count": 4,
+    "counts": {
+      "accept": 2,
+      "accept_with_warn": 1,
+      "reject": 1
+    },
+    "has_back_view": false,
+    "decisions": {
+      "金属_侧面_底板V2.jpg": "ACCEPT",
+      "金属_斜视_底板V2_手机对焦准.jpg": "ACCEPT_WITH_WARN",
+      "金属_斜视_底板V2_相机对焦不准.jpg": "REJECT",
+      "金属_正面_底板V2.jpg": "ACCEPT"
+    },
+    "accepted_files": [
+      "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+      "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+      "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg"
+    ],
+    "rejected_files": [
+      "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+    ],
+    "photos": [
+      {
+        "file": "金属_侧面_底板V2.jpg",
+        "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+        "readable": true,
+        "view_hint": "side",
+        "width_px": 3504,
+        "height_px": 2336,
+        "long_edge_px": 3504,
+        "short_edge_px": 2336,
+        "file_size_bytes": 1238231,
+        "bpp": 1.2102,
+        "exif": {
+          "make": "Canon",
+          "model": "Canon EOS 30D",
+          "focal_length_mm": 60.0,
+          "f_number": 4.0,
+          "exposure_time_s": 0.01667,
+          "iso": 400,
+          "flash_code": 25,
+          "flash_fired": true,
+          "orientation": 1
+        },
+        "laplacian_full_scaled": 30.85,
+        "laplacian_full_orig": 10.88,
+        "full_overexposed_all_pct": 0.0,
+        "full_overexposed_any_pct": 0.0,
+        "full_underexposed_pct": 0.0,
+        "board": {
+          "detected": true,
+          "kind": "aruco_charuco",
+          "aruco_count": 19,
+          "aruco_dict": "DICT_4X4_1000",
+          "tilt_deg": 1.3,
+          "tilt_persp_deg": 1.3,
+          "tilt_uv_deg": 9.75,
+          "px_per_mm": 64.94,
+          "board_lap_var": 37.36,
+          "inner_roi_xyxy": [
+            785,
+            695,
+            2666,
+            1904
+          ]
+        },
+        "part": {
+          "found": true,
+          "reliable": true,
+          "minor_over_major": 0.1582,
+          "area_frac": 0.1101,
+          "rectangularity": 0.7272,
+          "touches_roi_edge": false,
+          "lap_part_scaled": 68.53,
+          "lap_part_orig": 14.4,
+          "part_overexposed_all_pct": 0.0,
+          "part_overexposed_any_pct": 0.02,
+          "part_underexposed_pct": 0.0
+        },
+        "decision": "ACCEPT",
+        "reject_reasons": [],
+        "warn_reasons": [],
+        "info_notes": [
+          "side shallow-DOF soft focus (lap_full=30.9, lap_part=68.5, lap_board=37.4; acceptable for side silhouette, recommend f/8-f/11 for sharper edge)"
+        ]
+      },
+      {
+        "file": "金属_斜视_底板V2_手机对焦准.jpg",
+        "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+        "readable": true,
+        "view_hint": "oblique",
+        "width_px": 4096,
+        "height_px": 3072,
+        "long_edge_px": 4096,
+        "short_edge_px": 3072,
+        "file_size_bytes": 5748086,
+        "bpp": 3.6545,
+        "exif": {
+          "make": null,
+          "model": null,
+          "focal_length_mm": null,
+          "f_number": null,
+          "exposure_time_s": null,
+          "iso": null,
+          "flash_code": null,
+          "flash_fired": null,
+          "orientation": 0
+        },
+        "laplacian_full_scaled": 512.94,
+        "laplacian_full_orig": 173.39,
+        "full_overexposed_all_pct": 0.29,
+        "full_overexposed_any_pct": 0.51,
+        "full_underexposed_pct": 0.0,
+        "board": {
+          "detected": true,
+          "kind": "aruco_charuco",
+          "aruco_count": 33,
+          "aruco_dict": "DICT_4X4_1000",
+          "tilt_deg": 29.66,
+          "tilt_persp_deg": 19.25,
+          "tilt_uv_deg": 34.12,
+          "px_per_mm": 74.43,
+          "board_lap_var": 235.03,
+          "inner_roi_xyxy": [
+            983,
+            1027,
+            3079,
+            2256
+          ]
+        },
+        "part": {
+          "found": true,
+          "reliable": true,
+          "minor_over_major": 0.5608,
+          "area_frac": 0.1189,
+          "rectangularity": 0.5349,
+          "touches_roi_edge": false,
+          "lap_part_scaled": 2087.01,
+          "lap_part_orig": 388.81,
+          "part_overexposed_all_pct": 11.4,
+          "part_overexposed_any_pct": 21.47,
+          "part_underexposed_pct": 0.0
+        },
+        "decision": "ACCEPT_WITH_WARN",
+        "reject_reasons": [],
+        "warn_reasons": [
+          "highlight_overexposure (part_rgb>=250: any=21.5%, all=11.4% > 10%)"
+        ],
+        "info_notes": []
+      },
+      {
+        "file": "金属_斜视_底板V2_相机对焦不准.jpg",
+        "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg",
+        "readable": true,
+        "view_hint": "oblique",
+        "width_px": 3504,
+        "height_px": 2336,
+        "long_edge_px": 3504,
+        "short_edge_px": 2336,
+        "file_size_bytes": 2026276,
+        "bpp": 1.9804,
+        "exif": {
+          "make": "Canon",
+          "model": "Canon EOS 30D",
+          "focal_length_mm": 60.0,
+          "f_number": 2.8,
+          "exposure_time_s": 0.01667,
+          "iso": 100,
+          "flash_code": 16,
+          "flash_fired": false,
+          "orientation": 1
+        },
+        "laplacian_full_scaled": 33.32,
+        "laplacian_full_orig": 7.87,
+        "full_overexposed_all_pct": 0.15,
+        "full_overexposed_any_pct": 0.26,
+        "full_underexposed_pct": 4.08,
+        "board": {
+          "detected": true,
+          "kind": "aruco_charuco",
+          "aruco_count": 19,
+          "aruco_dict": "DICT_4X4_1000",
+          "tilt_deg": 2.16,
+          "tilt_persp_deg": 2.16,
+          "tilt_uv_deg": 12.15,
+          "px_per_mm": 63.8,
+          "board_lap_var": 16.39,
+          "inner_roi_xyxy": [
+            1075,
+            429,
+            3025,
+            1723
+          ]
+        },
+        "part": {
+          "found": true,
+          "reliable": true,
+          "minor_over_major": 0.2767,
+          "area_frac": 0.1287,
+          "rectangularity": 0.5449,
+          "touches_roi_edge": false,
+          "lap_part_scaled": 475.06,
+          "lap_part_orig": 41.85,
+          "part_overexposed_all_pct": 3.68,
+          "part_overexposed_any_pct": 5.84,
+          "part_underexposed_pct": 0.0
+        },
+        "decision": "REJECT",
+        "reject_reasons": [
+          "fake_oblique (board_tilt=2.16deg < 5.0deg; part propped on flat board instead of tilting camera)",
+          "severe_defocus (lap_full=33.3, lap_orig=7.9, lap_board=16.4)"
+        ],
+        "warn_reasons": [],
+        "info_notes": []
+      },
+      {
+        "file": "金属_正面_底板V2.jpg",
+        "path": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+        "readable": true,
+        "view_hint": "front",
+        "width_px": 2336,
+        "height_px": 3504,
+        "long_edge_px": 3504,
+        "short_edge_px": 2336,
+        "file_size_bytes": 1680817,
+        "bpp": 1.6428,
+        "exif": {
+          "make": "Canon",
+          "model": "Canon EOS 30D",
+          "focal_length_mm": 60.0,
+          "f_number": 4.0,
+          "exposure_time_s": 0.01667,
+          "iso": 400,
+          "flash_code": 25,
+          "flash_fired": true,
+          "orientation": 6
+        },
+        "laplacian_full_scaled": 656.67,
+        "laplacian_full_orig": 73.31,
+        "full_overexposed_all_pct": 0.0,
+        "full_overexposed_any_pct": 0.01,
+        "full_underexposed_pct": 0.0,
+        "board": {
+          "detected": true,
+          "kind": "aruco_charuco",
+          "aruco_count": 20,
+          "aruco_dict": "DICT_4X4_1000",
+          "tilt_deg": 1.73,
+          "tilt_persp_deg": 1.73,
+          "tilt_uv_deg": 5.98,
+          "px_per_mm": 67.63,
+          "board_lap_var": 368.99,
+          "inner_roi_xyxy": [
+            415,
+            841,
+            1670,
+            2368
+          ]
+        },
+        "part": {
+          "found": true,
+          "reliable": false,
+          "minor_over_major": 0.775,
+          "area_frac": 0.249,
+          "rectangularity": 0.4516,
+          "touches_roi_edge": false,
+          "lap_part_scaled": 2522.33,
+          "lap_part_orig": 221.4,
+          "part_overexposed_all_pct": 0.04,
+          "part_overexposed_any_pct": 0.32,
+          "part_underexposed_pct": 0.0
+        },
+        "decision": "ACCEPT",
+        "reject_reasons": [],
+        "warn_reasons": [],
+        "info_notes": []
+      }
+    ]
+  },
+  "defects": [
+    {
+      "defect_id": "INTAKE-SOFT-FOCUS-01",
+      "signature": "intake::side_soft_focus::金属_侧面_底板V2.jpg",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_侧面_底板V2.jpg",
+      "measured_vs_expected": "金属_侧面_底板V2.jpg: side shallow-DOF soft focus (lap_full=30.9, lap_part=68.5, lap_board=37.4; acceptable for side silhouette, recommend f/8-f/11 for sharper edge)",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Optional: stop down aperture to f/8-f/11 for deeper macro DOF",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-OVEREXPOSED-02",
+      "signature": "intake::highlight_overexposure::金属_斜视_底板V2_手机对焦准.jpg",
+      "severity": "P1",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_手机对焦准.jpg",
+      "measured_vs_expected": "金属_斜视_底板V2_手机对焦准.jpg specular highlight overexposure > 10% (part RGB>=250 any=21.5%, all=11.4%; full all=0.3%)",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Use diffused lighting / lower EV so part RGB>=250 ratio <= 10%",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-FAKE-OBLIQUE",
+      "signature": "intake::fake_oblique::金属_斜视_底板V2_相机对焦不准.jpg",
+      "severity": "P0",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+      "measured_vs_expected": "金属_斜视_底板V2_相机对焦不准.jpg declared/observed as oblique but ChArUco board tilt=2.16 deg (< 5.0 deg); propped-up fake oblique breaks camera pose & scale calibration",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Re-shoot true oblique view with camera tilted 20-45 deg relative to flat board (part lying flat)",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-DEFOCUS-03",
+      "signature": "intake::severe_defocus::金属_斜视_底板V2_相机对焦不准.jpg",
+      "severity": "P0",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "金属_斜视_底板V2_相机对焦不准.jpg",
+      "measured_vs_expected": "金属_斜视_底板V2_相机对焦不准.jpg severely out of focus (lap_full_scaled=33.3, lap_full_orig=7.9, lap_board=16.4); unusable for relief/geometry audit",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Re-shoot in sharp focus (lap_board >= 80 and lap_full_scaled >= 50)",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "INTAKE-MISSING-BACK",
+      "signature": "intake::missing_back_view",
+      "severity": "INFO",
+      "source_tracks": [
+        "INTAKE"
+      ],
+      "zone_or_feature": "photo_package",
+      "measured_vs_expected": "No back-face photo detected in package; back-side relief/chirality remains a blind zone for downstream verification (non-blocking INFO).",
+      "evidence_images": [],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Optional: add a back-face photo (*_背面_* / *_back_*) to close back-side blind zone",
+      "step_verified": null,
+      "status": "OPEN"
+    }
+  ]
+}

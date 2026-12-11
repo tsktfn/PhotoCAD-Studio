@@ -1,0 +1,185 @@
+{
+  "distortion": {
+    "sx": 1.3,
+    "sy": 1.0,
+    "shear": 0.05,
+    "rot_deg": 3.0,
+    "jitter": 0.006,
+    "seed": 7,
+    "text_height": 2.5
+  },
+  "cases": [
+    {
+      "part": "plate_fillets_holes",
+      "format": "dxf",
+      "status": "solved",
+      "view_status": "solved",
+      "max_error_mm": 1.4299396722704293e-13,
+      "max_residual": 4.973799150320701e-14,
+      "dof_final": 0,
+      "bundle": "ready",
+      "pending": []
+    },
+    {
+      "part": "l_bracket",
+      "format": "pdf",
+      "status": "solved",
+      "view_status": "solved",
+      "max_error_mm": 1.1718571004216928e-13,
+      "max_residual": 2.842170943040401e-14,
+      "dof_final": 0,
+      "bundle": "ready",
+      "pending": []
+    },
+    {
+      "part": "slot_link",
+      "format": "dxf",
+      "status": "solved",
+      "view_status": "solved",
+      "max_error_mm": 4.646932600832566e-13,
+      "max_residual": 1.687538997430238e-13,
+      "dof_final": 0,
+      "bundle": "ready",
+      "pending": []
+    },
+    {
+      "part": "trapezoid_60deg",
+      "format": "pdf",
+      "status": "solved",
+      "view_status": "solved",
+      "max_error_mm": 8.987733679556355e-14,
+      "max_residual": 5.684341886080802e-14,
+      "dof_final": 0,
+      "bundle": "ready",
+      "pending": []
+    }
+  ],
+  "preview": "E:\\DWG-2D-3D-cache\\photocad_phase2_sketch2d\\preview_before_after.png",
+  "conflict_case": {
+    "status": "conflict",
+    "reports": [
+      {
+        "conflict_id": "X01",
+        "kind": "numeric_overconstraint",
+        "constraint_ids": [
+          "k_distance_x_1",
+          "k_distance_x_4",
+          "k_distance_x_5",
+          "k_distance_x_6"
+        ],
+        "residuals": {
+          "k_distance_x_1": 1.249999999999977,
+          "k_distance_x_4": 1.25,
+          "k_distance_x_5": 1.249999999999993,
+          "k_distance_x_6": 1.2500000000000284
+        },
+        "max_residual": 1.2500000000000284,
+        "explanation": "4 constraints cannot hold together (15(k_distance_x_1), 60(k_distance_x_4), 30(k_distance_x_5), 20(k_distance_x_6)); least-squares residual up to 1.25. Recommended: treat label 20 (k_distance_x_6, distance_x) as wrong: the other labels imply 15.0000 mm instead of 20 mm. 3 other single-label resolution(s) listed; customer confirmation required.",
+        "alternatives": [
+          {
+            "alt_id": "X01.1",
+            "drop_constraint": "k_distance_x_6",
+            "origin": "annotation",
+            "label": "20",
+            "target_value": 20.0,
+            "implied_value": 14.999999999999993,
+            "unit": "mm",
+            "relative_change": 0.25000000000000033,
+            "sketch_disagreement": 0.34516370220942794,
+            "residual_after": 8.881784197001252e-15,
+            "resolves": [
+              "k_distance_x_1",
+              "k_distance_x_4",
+              "k_distance_x_5",
+              "k_distance_x_6"
+            ],
+            "score": 3000.0002511228226,
+            "statement": "treat label 20 (k_distance_x_6, distance_x) as wrong: the other labels imply 15.0000 mm instead of 20 mm"
+          },
+          {
+            "alt_id": "X01.2",
+            "drop_constraint": "k_distance_x_4",
+            "origin": "annotation",
+            "label": "60",
+            "target_value": 60.0,
+            "implied_value": 64.99999999999974,
+            "unit": "mm",
+            "relative_change": 0.08333333333332907,
+            "sketch_disagreement": 0.0047775247787451075,
+            "residual_after": 9.237055564881302e-14,
+            "resolves": [
+              "k_distance_x_1",
+              "k_distance_x_4",
+              "k_distance_x_5",
+              "k_distance_x_6"
+            ],
+            "score": 3000.0757393722047,
+            "statement": "treat label 60 (k_distance_x_4, distance_x) as wrong: the other labels imply 65.0000 mm instead of 60 mm"
+          },
+          {
+            "alt_id": "X01.3",
+            "drop_constraint": "k_distance_x_5",
+            "origin": "annotation",
+            "label": "30",
+            "target_value": 30.0,
+            "implied_value": 25.000000000000117,
+            "unit": "mm",
+            "relative_change": 0.16666666666666277,
+            "sketch_disagreement": 0.004800459135043835,
+            "residual_after": 6.394884621840902e-14,
+            "resolves": [
+              "k_distance_x_1",
+              "k_distance_x_4",
+              "k_distance_x_5",
+              "k_distance_x_6"
+            ],
+            "score": 3000.151409278992,
+            "statement": "treat label 30 (k_distance_x_5, distance_x) as wrong: the other labels imply 25.0000 mm instead of 30 mm"
+          },
+          {
+            "alt_id": "X01.4",
+            "drop_constraint": "k_distance_x_1",
+            "origin": "annotation",
+            "label": "15",
+            "target_value": 15.0,
+            "implied_value": 10.000000000000279,
+            "unit": "mm",
+            "relative_change": 0.3333333333333147,
+            "sketch_disagreement": 0.02680963243395386,
+            "residual_after": 1.1368683772161603e-13,
+            "resolves": [
+              "k_distance_x_1",
+              "k_distance_x_4",
+              "k_distance_x_5",
+              "k_distance_x_6"
+            ],
+            "score": 3000.194990402935,
+            "statement": "treat label 15 (k_distance_x_1, distance_x) as wrong: the other labels imply 10.0000 mm instead of 15 mm"
+          }
+        ],
+        "recommended": "X01.1",
+        "requires_confirmation": true,
+        "view_id": "V1"
+      }
+    ],
+    "export": "blocked: sketch export blocked: unresolved conflicts: X01 numeric_overconstraint",
+    "audit_actions": [
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "override",
+      "conflict_review",
+      "preserve",
+      "conflict_review",
+      "veto_blocked"
+    ],
+    "after_confirmed_resolution": "provisional"
+  }
+}

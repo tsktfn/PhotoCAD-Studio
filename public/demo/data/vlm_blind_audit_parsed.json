@@ -1,0 +1,164 @@
+{
+  "slot_verdicts": {
+    "slot1_silhouette_contour": "PASS with minor note. Same-pose green contour overlay (img 7) tracks the real outer silhouette closely: End-A V-taper tail bar and End-B flared head ears both present, bilateral symmetry preserved. BBox 21.60 x 8.00 mm consistent across views. Only sub-0.2 mm ear-tip deviation visible in dZ inset (see V02).",
+    "slot2_through_holes": "PASS. Upper rounded-rectangle hole and lower V-bottom trapezoid hole match real photo cyan overlay (img 7); corner radii and inner walls clean in >=3x raking macros (imgs 3-4), no residual spikes or burrs. Lower-hole V apex reproduced. Minor blue dZ at tail hole flank corners noted as V05.",
+    "slot3_thickness_taper": "FAIL (P1). Longitudinal section (img 6) shows a premature flat shelf at 1.85 mm from Y~1.5-14 mm before a late linear taper to 0.80 mm at End B; same-pose side envelope (img 8) shows the real part as a continuous wedge ramp (0.6->2.5 mm) while CAD stays flat, giving signed residual T_cad - T_real ~ -0.5 to -0.7 mm over the mid/taper span. End-A 2.25 mm boss thickness correct.",
+    "slot4_end_boss_ears": "PASS with regression note. End-A boss height 2.25 mm and end-on drafted wall confirmed in macro 1; End-B ear flare present in macro 2 and A/B strips. However dZ End-B ears inset shows blue (lowered) ear-tip cuts and neck corridor grew 0.200->0.210 mm (V02/V03).",
+    "slot5_recessed_pocket": "PASS. Frosted grip pad outline (flat trapezoid with arched upper boundary) matches real photo and PBR relit (img 7); Z-map shows pad half-height ~0.6-0.7 mm vs rail ~1.0-1.2 mm, i.e. a genuine sunken pad, no pinched corners or domed-arch error. Transverse arc crease present in both real and CAD.",
+    "slot6_logo_polarity_chirality": "PASS chirality, polarity flagged. 'U50' reads upright and non-mirrored on BOTH front (+Z) and back (-Z) per die-cast prior (imgs 1, 5). Z-map + centerline section notches + 3x raking macro 3 cross-check show the CAD logo uniformly RECESSED (~0.3-0.4 mm below pad) on both faces; real front photo strokes read as raised, so per-character polarity needs human confirmation (V04). Logo tops stay below side-rail height (no protrusion violation).",
+    "slot7_surface_continuity": "PASS with minor dZ notes. No broken fillets or overcuts in raking macros; rail fade and neck step are real geometry, not lighting. dZ map shows localized red added bands (+0.10..+0.136 mm) at the neck rail-head transition and a thin blue transverse line at the mid crease (V03/V06); 96.9% of pixels unchanged (|dZ|<0.03).",
+    "slot8_drawing_2d": "N/A"
+  },
+  "defects": [
+    {
+      "defect_id": "V01",
+      "signature": "mid_taper::premature_flat_shelf_envelope_mismatch",
+      "severity": "P1",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Longitudinal thickness profile, End-B wedge / mid band",
+      "measured_vs_expected": "CAD side envelope flat at 1.85 mm over ~Y1.5-14 mm then late taper (img 6); real side envelope is a continuous wedge 0.6->2.5 mm (img 8). Signed residual T_cad - T_real ~ -0.5 to -0.7 mm across the mid/taper span instead of ~0.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Re-plot same-pose side envelope: |T_cad - T_real| <= 0.15 mm at Y = 3, 6, 9, 12 mm and no flat shelf longer than 2 mm before the taper begins.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V02",
+      "signature": "endB_ears::ear_tip_lowering_regression",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "End-B head ear tips (Z1 corridor)",
+      "measured_vs_expected": "dZ End-B ears inset shows blue (cut) patches at outer ear tips, local dZ ~ -0.1..-0.2 mm vs Prev Best; ear corridor nominal 0.120->0.120 mm but tip flare material removed in Current CAD.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "cad_rule",
+      "falsifiable_recheck": "dZ at ear-tip pixels within +/-0.03 mm (gray) and ear-tip flare width in Current CAD equals Prev Best and real photo overlay.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V03",
+      "signature": "neck_rail_fade::added_raised_step",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Neck rail-head transition (Z2 corridor)",
+      "measured_vs_expected": "dZ map red bands +0.10..+0.136 mm (max +dZ 0.1363) at side-rail fade; neck corridor 0.200->0.210 mm. Real photo and Prev Best show a smoother fade without the added shelf.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "dZ in Z2 corridor gray (|dZ|<0.03 mm) and neck step height returns to 0.200 mm matching Prev Best / real raking macro.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V04",
+      "signature": "logo_zone::uniform_deboss_vs_real_raised_polarity",
+      "severity": "P2",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "U50 logo, front and back faces",
+      "measured_vs_expected": "CAD Z-map logo half-height ~0.55 mm vs pad ~0.75 mm and centerline section notches confirm uniformly recessed characters on both faces; real front photo strokes read as raised emboss. Per-character mixed polarity not evidenced in CAD (all characters same polarity).",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "human_ruling",
+      "falsifiable_recheck": "Compare per-character (U, 5, 0) polarity against >=3x real raking macro and real Z-scan: each character's emboss/deboss sign must match real; confirm whether any character is mixed-polarity.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V05",
+      "signature": "endA_tail::hole_flank_corner_cut",
+      "severity": "INFO",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "End-A tail bar / lower hole bottom corners (Z3)",
+      "measured_vs_expected": "dZ End-A tail & hole inset shows small blue cuts (~-0.05..-0.1 mm) at lower-hole V-flank corners vs Prev Best; tail bar outline otherwise unchanged.",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "cad_rule",
+      "falsifiable_recheck": "dZ at lower-hole corner fillets within +/-0.03 mm and corner radius equals Prev Best value.",
+      "step_verified": null,
+      "status": "OPEN"
+    },
+    {
+      "defect_id": "V06",
+      "signature": "mid_crease::transverse_line_lowered",
+      "severity": "INFO",
+      "source_tracks": [
+        "T1"
+      ],
+      "zone_or_feature": "Transverse arc crease at pad upper boundary",
+      "measured_vs_expected": "Full-length dZ map shows a thin blue transverse line (~-0.1 mm) at the mid crease position, indicating the crease was slightly lowered/shifted in Current CAD; crease still present (no erasure).",
+      "evidence_images": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+        "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg"
+      ],
+      "route_target": "modeling_plan",
+      "falsifiable_recheck": "Crease line dZ gray (|dZ|<0.03 mm) and crease Y-position matches Prev Best and real photo arc boundary.",
+      "step_verified": null,
+      "status": "OPEN"
+    }
+  ]
+}

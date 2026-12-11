@@ -1,0 +1,1190 @@
+{
+ "schema": "photocad_studio.drawing_standards/1",
+ "standards": [
+  "gb_t_a4",
+  "jis_b0001_a4",
+  "asme_y14_5_a4"
+ ],
+ "parts": [
+  {
+   "part": "u50",
+   "label": "U50 拉片（v0.3 交付 STEP）",
+   "sheets": [
+    {
+     "part": "u50",
+     "standard": "gb_t_a4",
+     "family": "GB",
+     "short": "GB/T",
+     "name": "国标 GB/T 4458 · GB/T 14689",
+     "basis": "GB/T 4458.1 视图 · GB/T 14689 图幅 · GB/T 10609.1 标题栏",
+     "projection": "first_angle",
+     "projection_cn": "第一角法",
+     "projection_symbol": {
+      "circles_side": "right",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "zh",
+     "language_name": "简体中文",
+     "general_tolerance": "GB/T 1804-m",
+     "border_mm": [
+      25.0,
+      5.0,
+      292.0,
+      205.0
+     ],
+     "margins_lbrt": [
+      25.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "binding_margin": true,
+     "title_block": {
+      "layout": "gb_10609",
+      "box_mm": [
+       112.0,
+       5.0,
+       292.0,
+       61.0
+      ]
+     },
+     "scale": "4:1",
+     "orientation": "vertical",
+     "text_orientation": "aligned",
+     "dim_text_placement": "above",
+     "diameter_symbol": "Ø",
+     "count_format": "2×",
+     "section_label_placement": "above",
+     "cutting_plane": "strokes",
+     "line_thick_mm": 0.5,
+     "line_thin_mm": 0.25,
+     "text_height_mm": 3.5,
+     "view_labels": {
+      "front": null,
+      "A-A": "A-A",
+      "back": "后视图",
+      "end": null,
+      "iso": "轴测图 4:1"
+     },
+     "general_notes": [
+      "未注圆角 R0.02~0.25。",
+      "未注拔模斜度 1°~10.5°。"
+     ],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 15,
+       "NOT_APPLICABLE": 1
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "gb_t_a4 (GB)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows first_angle (GB red line)",
+        "detail": "drawn symbol reads first_angle, profile says first_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (25.0, 5.0, 5.0, 5.0), required (25.0, 5.0, 5.0, 5.0)"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 180 mm",
+        "detail": "width 180, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name above the section view, format ^([A-Z])\\s*-\\s*\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text aligned; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "NOT_APPLICABLE",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "no round holes"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.5, thin 0.25, centre [], border [0.5]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 4, iso 4"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 2,
+      "ext_crossings": 9
+     },
+     "dims": {
+      "placed": 12,
+      "total": 17,
+      "must_show": "11/11"
+     },
+     "score": 78.7,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.23,
+      "candidates": 157,
+      "rows": 830
+     },
+     "svg": "/demo/drawing_std/u50/gb_t_a4/u50_gb_t_a4.svg"
+    },
+    {
+     "part": "u50",
+     "standard": "jis_b0001_a4",
+     "family": "JIS",
+     "short": "JIS",
+     "name": "日标 JIS B 0001",
+     "basis": "JIS B 0001 機械製図 · JIS Z 8311 図面サイズ",
+     "projection": "third_angle",
+     "projection_cn": "第三角法",
+     "projection_symbol": {
+      "circles_side": "left",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "ja",
+     "language_name": "日本語",
+     "general_tolerance": "JIS B 0405-m",
+     "border_mm": [
+      10.0,
+      10.0,
+      287.0,
+      200.0
+     ],
+     "margins_lbrt": [
+      10.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "binding_margin": false,
+     "title_block": {
+      "layout": "jis",
+      "box_mm": [
+       117.0,
+       10.0,
+       287.0,
+       50.0
+      ]
+     },
+     "scale": "5:1",
+     "orientation": "vertical",
+     "text_orientation": "aligned",
+     "dim_text_placement": "above",
+     "diameter_symbol": "φ",
+     "count_format": "2×",
+     "section_label_placement": "below",
+     "cutting_plane": "chain_thick_ends",
+     "line_thick_mm": 0.35,
+     "line_thin_mm": 0.18,
+     "text_height_mm": 3.5,
+     "view_labels": {
+      "front": null,
+      "A-A": "A-A",
+      "back": "背面図",
+      "end": null,
+      "iso": "立体図 (5:1)"
+     },
+     "general_notes": [
+      "指示なき角の丸み R0.02~0.25",
+      "指示なき抜けこう配 1°~10.5°"
+     ],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 15,
+       "NOT_APPLICABLE": 1
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "jis_b0001_a4 (JIS)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows third_angle (JIS red line)",
+        "detail": "drawn symbol reads third_angle, profile says third_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (10.0, 10.0, 10.0, 10.0), required (10.0, 10.0, 10.0, 10.0)"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 170 mm",
+        "detail": "width 170, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name adjacent the section view, format ^([A-Z])\\s*-\\s*\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text aligned; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "NOT_APPLICABLE",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "no round holes"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.35, thin 0.18, centre [], border [0.5]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 5, iso 5"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 3,
+      "ext_crossings": 10
+     },
+     "dims": {
+      "placed": 15,
+      "total": 17,
+      "must_show": "11/11"
+     },
+     "score": 77.4,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.403,
+      "candidates": 252,
+      "rows": 1445
+     },
+     "svg": "/demo/drawing_std/u50/jis_b0001_a4/u50_jis_b0001_a4.svg"
+    },
+    {
+     "part": "u50",
+     "standard": "asme_y14_5_a4",
+     "family": "ASME",
+     "short": "ASME",
+     "name": "美标 ASME Y14.5",
+     "basis": "ASME Y14.5-2018 · Y14.1 sheet · Y14.3 views",
+     "projection": "third_angle",
+     "projection_cn": "第三角法",
+     "projection_symbol": {
+      "circles_side": "left",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "en",
+     "language_name": "English",
+     "general_tolerance": "ASME Y14.5-2018",
+     "border_mm": [
+      10.0,
+      10.0,
+      287.0,
+      200.0
+     ],
+     "margins_lbrt": [
+      10.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "binding_margin": false,
+     "title_block": {
+      "layout": "asme",
+      "box_mm": [
+       117.0,
+       10.0,
+       287.0,
+       50.0
+      ]
+     },
+     "scale": "5:1",
+     "orientation": "vertical",
+     "text_orientation": "unidirectional",
+     "dim_text_placement": "break",
+     "diameter_symbol": "Ø",
+     "count_format": "2X",
+     "section_label_placement": "below",
+     "cutting_plane": "phantom",
+     "line_thick_mm": 0.6,
+     "line_thin_mm": 0.3,
+     "text_height_mm": 3.0,
+     "view_labels": {
+      "front": null,
+      "A-A": "SECTION A-A",
+      "back": "REAR VIEW",
+      "end": null,
+      "iso": "ISOMETRIC VIEW SCALE 5:1"
+     },
+     "general_notes": [
+      "FILLETS AND ROUNDS R0.02 TO R0.25.",
+      "DRAFT 1° TO 10.5°."
+     ],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 15,
+       "NOT_APPLICABLE": 1
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "asme_y14_5_a4 (ASME)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows third_angle (ASME red line)",
+        "detail": "drawn symbol reads third_angle, profile says third_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (10.0, 10.0, 10.0, 10.0), required even, >= 5"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 178 mm",
+        "detail": "width 170, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name below the section view, format ^SECTION\\s+([A-Z])-\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text unidirectional; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "NOT_APPLICABLE",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "no round holes"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.6, thin 0.3, centre [], border [0.6]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 5, iso 5"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 3,
+      "ext_crossings": 10
+     },
+     "dims": {
+      "placed": 15,
+      "total": 17,
+      "must_show": "11/11"
+     },
+     "score": 77.6,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.38,
+      "candidates": 220,
+      "rows": 1134
+     },
+     "svg": "/demo/drawing_std/u50/asme_y14_5_a4/u50_asme_y14_5_a4.svg"
+    }
+   ],
+   "comparison_png": "/demo/drawing_std/u50_gb_vs_jis_vs_asme.png",
+   "comparison_web": "/demo/drawing_std/web/u50_gb_vs_jis_vs_asme.jpg"
+  },
+  {
+   "part": "mech_part",
+   "label": "通用机加件（孔 + 槽 + 台阶）",
+   "sheets": [
+    {
+     "part": "mech_part",
+     "standard": "gb_t_a4",
+     "family": "GB",
+     "short": "GB/T",
+     "name": "国标 GB/T 4458 · GB/T 14689",
+     "basis": "GB/T 4458.1 视图 · GB/T 14689 图幅 · GB/T 10609.1 标题栏",
+     "projection": "first_angle",
+     "projection_cn": "第一角法",
+     "projection_symbol": {
+      "circles_side": "right",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "zh",
+     "language_name": "简体中文",
+     "general_tolerance": "GB/T 1804-m",
+     "border_mm": [
+      25.0,
+      5.0,
+      292.0,
+      205.0
+     ],
+     "margins_lbrt": [
+      25.0,
+      5.0,
+      5.0,
+      5.0
+     ],
+     "binding_margin": true,
+     "title_block": {
+      "layout": "gb_10609",
+      "box_mm": [
+       112.0,
+       5.0,
+       292.0,
+       61.0
+      ]
+     },
+     "scale": "1:1",
+     "orientation": "vertical",
+     "text_orientation": "aligned",
+     "dim_text_placement": "above",
+     "diameter_symbol": "Ø",
+     "count_format": "2×",
+     "section_label_placement": "above",
+     "cutting_plane": "strokes",
+     "line_thick_mm": 0.5,
+     "line_thin_mm": 0.25,
+     "text_height_mm": 3.5,
+     "view_labels": {
+      "front": null,
+      "A-A": "A-A",
+      "back": "后视图",
+      "end": null,
+      "iso": "轴测图 1:1"
+     },
+     "general_notes": [],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 16
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "gb_t_a4 (GB)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows first_angle (GB red line)",
+        "detail": "drawn symbol reads first_angle, profile says first_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (25.0, 5.0, 5.0, 5.0), required (25.0, 5.0, 5.0, 5.0)"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 180 mm",
+        "detail": "width 180, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name above the section view, format ^([A-Z])\\s*-\\s*\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text aligned; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "PASS",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "2 leaders, 0 linear fallbacks (space-limited)"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.5, thin 0.25, centre [0.25], border [0.5]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 1, iso 1"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 1,
+      "ext_crossings": 0
+     },
+     "dims": {
+      "placed": 6,
+      "total": 6,
+      "must_show": "6/6"
+     },
+     "score": 83.1,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.063,
+      "candidates": 115,
+      "rows": 325
+     },
+     "svg": "/demo/drawing_std/mech_part/gb_t_a4/mech_part_gb_t_a4.svg"
+    },
+    {
+     "part": "mech_part",
+     "standard": "jis_b0001_a4",
+     "family": "JIS",
+     "short": "JIS",
+     "name": "日标 JIS B 0001",
+     "basis": "JIS B 0001 機械製図 · JIS Z 8311 図面サイズ",
+     "projection": "third_angle",
+     "projection_cn": "第三角法",
+     "projection_symbol": {
+      "circles_side": "left",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "ja",
+     "language_name": "日本語",
+     "general_tolerance": "JIS B 0405-m",
+     "border_mm": [
+      10.0,
+      10.0,
+      287.0,
+      200.0
+     ],
+     "margins_lbrt": [
+      10.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "binding_margin": false,
+     "title_block": {
+      "layout": "jis",
+      "box_mm": [
+       117.0,
+       10.0,
+       287.0,
+       50.0
+      ]
+     },
+     "scale": "1:1",
+     "orientation": "vertical",
+     "text_orientation": "aligned",
+     "dim_text_placement": "above",
+     "diameter_symbol": "φ",
+     "count_format": "2×",
+     "section_label_placement": "below",
+     "cutting_plane": "chain_thick_ends",
+     "line_thick_mm": 0.35,
+     "line_thin_mm": 0.18,
+     "text_height_mm": 3.5,
+     "view_labels": {
+      "front": null,
+      "A-A": "A-A",
+      "back": "背面図",
+      "end": null,
+      "iso": "立体図 (1:1)"
+     },
+     "general_notes": [],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 16
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "jis_b0001_a4 (JIS)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows third_angle (JIS red line)",
+        "detail": "drawn symbol reads third_angle, profile says third_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (10.0, 10.0, 10.0, 10.0), required (10.0, 10.0, 10.0, 10.0)"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 170 mm",
+        "detail": "width 170, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name adjacent the section view, format ^([A-Z])\\s*-\\s*\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text aligned; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "PASS",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "2 leaders, 0 linear fallbacks (space-limited)"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.35, thin 0.18, centre [0.18], border [0.5]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 1, iso 1"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 0,
+      "ext_crossings": 0
+     },
+     "dims": {
+      "placed": 6,
+      "total": 6,
+      "must_show": "6/6"
+     },
+     "score": 84.6,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.051,
+      "candidates": 167,
+      "rows": 374
+     },
+     "svg": "/demo/drawing_std/mech_part/jis_b0001_a4/mech_part_jis_b0001_a4.svg"
+    },
+    {
+     "part": "mech_part",
+     "standard": "asme_y14_5_a4",
+     "family": "ASME",
+     "short": "ASME",
+     "name": "美标 ASME Y14.5",
+     "basis": "ASME Y14.5-2018 · Y14.1 sheet · Y14.3 views",
+     "projection": "third_angle",
+     "projection_cn": "第三角法",
+     "projection_symbol": {
+      "circles_side": "left",
+      "cone_left_end_h": 3.5,
+      "cone_right_end_h": 7.0
+     },
+     "language": "en",
+     "language_name": "English",
+     "general_tolerance": "ASME Y14.5-2018",
+     "border_mm": [
+      10.0,
+      10.0,
+      287.0,
+      200.0
+     ],
+     "margins_lbrt": [
+      10.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "binding_margin": false,
+     "title_block": {
+      "layout": "asme",
+      "box_mm": [
+       117.0,
+       10.0,
+       287.0,
+       50.0
+      ]
+     },
+     "scale": "1:1",
+     "orientation": "vertical",
+     "text_orientation": "unidirectional",
+     "dim_text_placement": "break",
+     "diameter_symbol": "Ø",
+     "count_format": "2X",
+     "section_label_placement": "below",
+     "cutting_plane": "phantom",
+     "line_thick_mm": 0.6,
+     "line_thin_mm": 0.3,
+     "text_height_mm": 3.0,
+     "view_labels": {
+      "front": null,
+      "A-A": "SECTION A-A",
+      "back": "REAR VIEW",
+      "end": null,
+      "iso": "ISOMETRIC VIEW SCALE 1:2"
+     },
+     "general_notes": [],
+     "compliance": {
+      "compliant": true,
+      "summary": {
+       "PASS": 16
+      },
+      "failed": [],
+      "checks": [
+       {
+        "id": "standard_declared",
+        "status": "PASS",
+        "rule": "the sheet follows exactly one drafting standard",
+        "detail": "asme_y14_5_a4 (ASME)"
+       },
+       {
+        "id": "projection_symbol",
+        "status": "PASS",
+        "rule": "projection symbol shows third_angle (ASME red line)",
+        "detail": "drawn symbol reads third_angle, profile says third_angle"
+       },
+       {
+        "id": "view_arrangement",
+        "status": "PASS",
+        "rule": "each projected view sits where the projection method (symbol) puts it",
+        "detail": "0 of 2 views misplaced"
+       },
+       {
+        "id": "border_margins",
+        "status": "PASS",
+        "rule": "border margins (left, bottom, right, top) per sheet standard",
+        "detail": "drawn (10.0, 10.0, 10.0, 10.0), required even, >= 5"
+       },
+       {
+        "id": "title_block",
+        "status": "PASS",
+        "rule": "title block in the lower right corner, width <= 178 mm",
+        "detail": "width 170, lower right True"
+       },
+       {
+        "id": "tolerance_standard",
+        "status": "PASS",
+        "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+        "detail": ""
+       },
+       {
+        "id": "section_label",
+        "status": "PASS",
+        "rule": "section name below the section view, format ^SECTION\\s+([A-Z])-\\1$",
+        "detail": "A-A: ok"
+       },
+       {
+        "id": "view_names",
+        "status": "PASS",
+        "rule": "view names and vocabulary of the standard's language",
+        "detail": ""
+       },
+       {
+        "id": "text_orientation",
+        "status": "PASS",
+        "rule": "dimension text unidirectional; notes and names horizontal",
+        "detail": "0 dimension values and 0 notes off"
+       },
+       {
+        "id": "notation",
+        "status": "PASS",
+        "rule": "quantity prefix and diameter symbol of the standard",
+        "detail": ""
+       },
+       {
+        "id": "hole_callout",
+        "status": "PASS",
+        "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+        "detail": "2 leaders, 0 linear fallbacks (space-limited)"
+       },
+       {
+        "id": "line_widths",
+        "status": "PASS",
+        "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+        "detail": "thick 0.6, thin 0.3, centre [0.3], border [0.6]"
+       },
+       {
+        "id": "scale",
+        "status": "PASS",
+        "rule": "sheet and isometric scale from the standard's series",
+        "detail": "sheet 1, iso 0.5"
+       },
+       {
+        "id": "text_heights",
+        "status": "PASS",
+        "rule": "lettering heights from the standard's series",
+        "detail": ""
+       },
+       {
+        "id": "line_spacing",
+        "status": "PASS",
+        "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+        "detail": "0 crowded pairs"
+       },
+       {
+        "id": "hard_collisions",
+        "status": "PASS",
+        "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+        "detail": ""
+       }
+      ]
+     },
+     "hard": {
+      "text_collisions": 0,
+      "text_line_hits": 0,
+      "view_overlaps": 0,
+      "out_of_frame": 0,
+      "line_overlaps": 0,
+      "hard_violations": 0,
+      "static_text_clashes": 0,
+      "must_show_missing": 0
+     },
+     "soft": {
+      "line_crossings": 0,
+      "ext_crossings": 0
+     },
+     "dims": {
+      "placed": 6,
+      "total": 6,
+      "must_show": "6/6"
+     },
+     "score": 84.6,
+     "solver": {
+      "status": "optimal",
+      "solve_time_s": 0.055,
+      "candidates": 194,
+      "rows": 385
+     },
+     "svg": "/demo/drawing_std/mech_part/asme_y14_5_a4/mech_part_asme_y14_5_a4.svg"
+    }
+   ],
+   "comparison_png": "/demo/drawing_std/mech_part_gb_vs_jis_vs_asme.png",
+   "comparison_web": "/demo/drawing_std/web/mech_part_gb_vs_jis_vs_asme.jpg"
+  }
+ ],
+ "totals": {
+  "sheets": 6,
+  "compliant": 6,
+  "hard_violations": 0
+ },
+ "values_origin": "E:\\DWG-2D-3D-cache\\photocad_phase2_drawing_std (read-only copies in public/demo/drawing_std)"
+}

@@ -1,0 +1,600 @@
+{
+  "schema": "photocad_delivery_manifest/1.0",
+  "created_at": "2026-12-11T04:09:09+00:00",
+  "status": "DELIVERED_VERIFIED",
+  "vlm_profile": "dev_hydrogen",
+  "candidate_step": {
+    "filename": "ykk_u50_v2-creo12_4.stp",
+    "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.stp",
+    "sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9"
+  },
+  "prev_best_step": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_m1\\delivery\\deliver\\ykk_u50_v2-creo12_4.stp",
+  "photos_dir": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos",
+  "deliver_dir": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\delivery\\deliver",
+  "required_receipts": [
+    "intake",
+    "sam3",
+    "track0",
+    "blind_audit_sha256",
+    "track2"
+  ],
+  "receipts_verified": {
+    "intake": {
+      "ok": true,
+      "status": "REJECT",
+      "photo_count": 4,
+      "accepted_count": 3,
+      "rejected_count": 1,
+      "rejected_files": [
+        "金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "excluded_from_downstream": [
+        "金属_斜视_底板V2_相机对焦不准.jpg"
+      ],
+      "leaked_to_t0": [],
+      "leaked_to_stage1": []
+    },
+    "sam3": {
+      "ok": true,
+      "sam_version": "sam3",
+      "segmentation_backend_primary": "sam3",
+      "sam3_primary_views": 7,
+      "sam2_fallback_views": [],
+      "seg_backends": {
+        "v2_front_bare": "sam3_primary",
+        "v2_side_bare": "sam3_primary",
+        "v2_oblique_phone_sharp": "sam3_primary",
+        "v03_front_matte": "sam3_primary",
+        "v04_oblique_right": "sam3_primary",
+        "v05_oblique_left": "sam3_primary",
+        "v06_side_matte": "sam3_primary"
+      }
+    },
+    "track0": {
+      "ok": true,
+      "status": "PASS",
+      "measured_edges": 1380,
+      "open_p0": 0,
+      "watertight": true,
+      "solid_count": 1
+    },
+    "blind_audit_sha256": {
+      "ok": true,
+      "live_step_sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9",
+      "receipt_step_sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9",
+      "external_report_step_sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9",
+      "sha256_match": true,
+      "t1_status": "WARN",
+      "vlm_called": true,
+      "t1_open_p0": 0,
+      "report_open_p0": 0
+    },
+    "track2": {
+      "ok": true,
+      "status": "WARN",
+      "n_rois": 5,
+      "evaluable_count": 5,
+      "not_evaluable_count": 0,
+      "evaluable_ratio": 1.0,
+      "open_p0": 0
+    }
+  },
+  "self_check_suite": null,
+  "clamps_and_overrides": {
+    "schema": "clamps_and_overrides/1.0",
+    "source_receipt": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build_plan.json",
+    "count": 24,
+    "by_stage": {
+      "input_orientation": 8,
+      "coldstart_taper_coupling": 1,
+      "coldstart_waist_model_selection": 1,
+      "coldstart_crossbar_wall_mode": 1,
+      "coldstart_recess_boundary_evidence": 3,
+      "ear_step_evidence": 1,
+      "coldstart_tail_rod_boss": 1,
+      "coldstart_side_rails": 1,
+      "coldstart_recess_area": 1,
+      "coldstart_logo": 1,
+      "plan_compiler": 5
+    },
+    "events": [
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v2_front_bare",
+        "action": "preserve",
+        "before": {
+          "exif_orientation": 6,
+          "board_x_angle_deg": 92.7839
+        },
+        "after": {
+          "quarter_turns_ccw": 0,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 92.7924
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:28Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v2_side_bare",
+        "action": "preserve",
+        "before": {
+          "exif_orientation": 1,
+          "board_x_angle_deg": 4.3997
+        },
+        "after": {
+          "quarter_turns_ccw": 0,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 4.3902
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:28Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v2_oblique_phone_sharp",
+        "action": "preserve",
+        "before": {
+          "exif_orientation": 0,
+          "board_x_angle_deg": 0.8147
+        },
+        "after": {
+          "quarter_turns_ccw": 0,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 0.8172
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:30Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v2_oblique_cam_blur",
+        "action": "preserve",
+        "before": {
+          "exif_orientation": 1,
+          "board_x_angle_deg": 0.6444
+        },
+        "after": {
+          "quarter_turns_ccw": 0,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 0.7206
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:31Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v03_front_matte",
+        "action": "override",
+        "before": {
+          "exif_orientation": null,
+          "board_x_angle_deg": -90.2159
+        },
+        "after": {
+          "quarter_turns_ccw": 2,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 89.7841
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:31Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v04_oblique_right",
+        "action": "override",
+        "before": {
+          "exif_orientation": null,
+          "board_x_angle_deg": 89.8206
+        },
+        "after": {
+          "quarter_turns_ccw": 1,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": -0.1794
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:31Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v05_oblique_left",
+        "action": "override",
+        "before": {
+          "exif_orientation": null,
+          "board_x_angle_deg": 89.4898
+        },
+        "after": {
+          "quarter_turns_ccw": 1,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": -0.5079
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:32Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "input_orientation",
+        "feature_id": "photo_orientation:v06_side_matte",
+        "action": "preserve",
+        "before": {
+          "exif_orientation": null,
+          "board_x_angle_deg": 0.6295
+        },
+        "after": {
+          "quarter_turns_ccw": 0,
+          "staged_as": "jpeg_q95_reencode",
+          "post_check": {
+            "checked": true,
+            "consistent": true,
+            "quarter_turns_ccw": 0,
+            "board_x_angle_deg": 0.6295
+          }
+        },
+        "reason": "charuco_axis: board_axis",
+        "sensor_name": "charuco_axis",
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:39:32Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_taper_coupling",
+        "feature_id": "H02",
+        "action": "override",
+        "before": 0.8556,
+        "after": 0.2489,
+        "reason": "Leg-end corner radius measured on the rim of the backing seen through the window (line-arc-line fit, cleaner of the two corners, sigma 0.0027 mm, corner spread 0.206 mm) replaces the mask-contour fit.",
+        "sensor_name": "see_through_rim",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "r_leg_end_mm",
+        "timestamp": "2026-12-11T03:43:10Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_waist_model_selection",
+        "feature_id": "outer_planform",
+        "action": "override",
+        "before": {
+          "waist_model": "single_arc",
+          "flank_rms_mm": 0.04776
+        },
+        "after": {
+          "waist_model": "two_line_knee",
+          "candidate": "two_line_knee",
+          "params": {
+            "body_line_slope": 0.049619,
+            "body_knee_radius_mm": 5.1377,
+            "neck_slope_rad": 0.0
+          },
+          "flank_rms_mm": 0.03635
+        },
+        "reason": "Waist model chosen by evidence: BIC with n_eff = flank length / 0.5 mm; richer model also needs >= 5% lower flank RMS; candidates single_arc: rms 0.04776 mm, BIC -391.431, two_line_knee: rms 0.03635 mm, BIC -422.772, two_line_knee_sloped_neck: rms 0.03482 mm, BIC -424.191",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": "waist_model",
+        "timestamp": "2026-12-11T03:43:11Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_crossbar_wall_mode",
+        "feature_id": "side_rails",
+        "action": "override",
+        "before": {
+          "crossbar_wall_mode": "independent_basin_draft"
+        },
+        "after": {
+          "crossbar_wall_mode": "unified_with_hole_wall",
+          "delta_foot_mm": 0.0,
+          "sigma_mm": 0.0101,
+          "threshold_mm": 0.1253,
+          "z": 12.46,
+          "reason": "crossbar_foot_matches_the_hole_wall_feet"
+        },
+        "reason": "Crossbar inner wall read from the front normal field(s) v2_front_bare: the crossbar edge's foot is 0.300 mm against 0.300 mm on the hole sides that meet the floor directly (difference +0.000 +- 0.010 mm; a wall with the basin's 35 deg draft would add 0.251 mm, decision at half of it, 2 sigma) -> unified_with_hole_wall",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": false,
+        "param_name": "side_rails.crossbar_wall_mode",
+        "timestamp": "2026-12-11T03:43:12Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_recess_boundary_evidence",
+        "feature_id": "recess_area",
+        "action": "clamp",
+        "before": 8.7,
+        "after": 8.3916,
+        "reason": "Recess floor boundary read from the photo's texture edge: measured: tail 8.3916 +- 0.0083, head arc apex 12.7163 +- 0.0417 (arc: F_eff=11.7 >= 10.8 and sagitta 0.274 mm >= max(0.03, 3*0.080))",
+        "sensor_name": "TEXTURE_BOUNDARY",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "x_start_mm",
+        "timestamp": "2026-12-11T03:43:13Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_recess_boundary_evidence",
+        "feature_id": "recess_area",
+        "action": "clamp",
+        "before": 13.11,
+        "after": 12.4587,
+        "reason": "Recess floor boundary read from the photo's texture edge: measured: tail 8.3916 +- 0.0083, head arc apex 12.7163 +- 0.0417 (arc: F_eff=11.7 >= 10.8 and sagitta 0.274 mm >= max(0.03, 3*0.080))",
+        "sensor_name": "TEXTURE_BOUNDARY",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "x_end_mm",
+        "timestamp": "2026-12-11T03:43:13Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_recess_boundary_evidence",
+        "feature_id": "recess_area",
+        "action": "clamp",
+        "before": 0.312,
+        "after": 0.2576,
+        "reason": "Recess floor boundary read from the photo's texture edge: measured: tail 8.3916 +- 0.0083, head arc apex 12.7163 +- 0.0417 (arc: F_eff=11.7 >= 10.8 and sagitta 0.274 mm >= max(0.03, 3*0.080))",
+        "sensor_name": "TEXTURE_BOUNDARY",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "right_arc_sill_sagitta_mm",
+        "timestamp": "2026-12-11T03:43:13Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "ear_step_evidence",
+        "feature_id": "head_ear_steps",
+        "action": "veto_blocked",
+        "before": true,
+        "after": true,
+        "reason": "Blocked blind-zone veto by MOGE_NORMAL against strong primary BILATERAL_PHOTOMETRY (snr=2.47): depth 0.1200mm < MOGE_NORMAL.min_step_mm (0.2500mm); surface is specular and MOGE_NORMAL.specular_blind=True.",
+        "sensor_name": "MOGE_NORMAL",
+        "blind_zone_triggered": true,
+        "approved_non_blind": false,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:43:14Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_tail_rod_boss",
+        "feature_id": "tail_rod_boss",
+        "action": "preserve",
+        "before": true,
+        "after": true,
+        "reason": "Strong primary evidence (BILATERAL_PHOTOMETRY, snr=2.20) corroborated by MOGE_NORMAL (snr=4.36).",
+        "sensor_name": "MOGE_NORMAL",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:43:14Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_side_rails",
+        "feature_id": "side_rails",
+        "action": "preserve",
+        "before": true,
+        "after": true,
+        "reason": "Strong primary evidence (BILATERAL_PHOTOMETRY, snr=12.89) corroborated by MOGE_NORMAL (snr=12.89).",
+        "sensor_name": "MOGE_NORMAL",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:43:14Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_recess_area",
+        "feature_id": "recess_area",
+        "action": "preserve",
+        "before": true,
+        "after": true,
+        "reason": "Strong primary evidence (BILATERAL_PHOTOMETRY, snr=4.67) corroborated by MOGE_NORMAL (snr=1.59).",
+        "sensor_name": "MOGE_NORMAL",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:43:14Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "coldstart_logo",
+        "feature_id": "logo",
+        "action": "preserve",
+        "before": true,
+        "after": true,
+        "reason": "Strong primary evidence (SUBPIXEL_CONTOUR, snr=10.00) corroborated by MOGE_NORMAL (snr=1.85).",
+        "sensor_name": "MOGE_NORMAL",
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": null,
+        "timestamp": "2026-12-11T03:43:14Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "plan_compiler",
+        "feature_id": "side_rails",
+        "action": "clamp",
+        "before": 0.36,
+        "after": 0.2105,
+        "reason": "Basin depth decoupled from the rail end (C4B, composition bevel_onto_taper). Physical domain [0.0500, 0.2105] mm: web minimum 0.050 mm and the floor must meet the rail-end bevel's straight run h in [0.6945, 0.9082] mm (side views; rail top h=0.9250). The wall-integral reading 0.3584 +- 0.1119 mm (8 readings; per face: back: no field of its own, takes the front reading; front 8 readings 0.3584 mm -> 0.2105 mm) lies ABOVE the domain's upper bound (touches the bound); built at the most probable depth inside the domain (the reading, or the bound it touches; the law's mean inside the domain is 0.1629 +- 0.0378 mm). Both faces' basins are built at this depth.",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "side_rails.depth_mm",
+        "timestamp": "2026-12-11T03:43:17Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "plan_compiler",
+        "feature_id": "recess_area",
+        "action": "clamp",
+        "before": 30.0,
+        "after": 35.0,
+        "reason": "Recess side walls are the rail inner walls (one plane): the recess is cut at the basin's draft.",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "recess_area.wall_draft_deg",
+        "timestamp": "2026-12-11T03:43:17Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "plan_compiler",
+        "feature_id": "side_rails",
+        "action": "clamp",
+        "before": 1.4471,
+        "after": 0.9432,
+        "reason": "Coupled basin floor start cleanly to tail through-hole lower corner (C1_HOLE_RAIL_COUPLING).",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "side_rails.x_start_mm",
+        "timestamp": "2026-12-11T03:43:21Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "plan_compiler",
+        "feature_id": "side_wedge_profile",
+        "action": "clamp",
+        "before": 12.762,
+        "after": 13.7585,
+        "reason": "Rail-end bevel stands where it was read (oblique_facet_shade: 13.758 .. 15.298 mm).",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "side_wedge_profile.x_knee1_mm",
+        "timestamp": "2026-12-11T03:43:21Z"
+      },
+      {
+        "source": "plan_audit_ledger",
+        "stage": "plan_compiler",
+        "feature_id": "side_wedge_profile",
+        "action": "clamp",
+        "before": 15.429,
+        "after": 15.2981,
+        "reason": "Rail-end bevel stands where it was read (oblique_facet_shade: 13.758 .. 15.298 mm).",
+        "sensor_name": null,
+        "blind_zone_triggered": false,
+        "approved_non_blind": true,
+        "param_name": "side_wedge_profile.x_knee2_mm",
+        "timestamp": "2026-12-11T03:43:21Z"
+      }
+    ]
+  },
+  "files": [
+    {
+      "role": "candidate_step",
+      "filename": "ykk_u50_v2-creo12_4.stp",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.stp",
+      "bytes": 1643694,
+      "sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9"
+    },
+    {
+      "role": "creo_prt",
+      "filename": "ykk_u50_v2-creo12_4.prt",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.prt",
+      "bytes": 2526040,
+      "sha256": "7f2324fd7662de4dfb921e17145ad9566c944790c83bfac87ff7ecc0a2aadd53"
+    },
+    {
+      "role": "creo_drw",
+      "filename": "ykk_u50_v2-creo12_4.drw",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.drw",
+      "bytes": 2198281,
+      "sha256": "41fcaa54349707f61544a9167cf6c0d74429671960e3b7257c5c38fbb8ba567c"
+    },
+    {
+      "role": "approval_drawing_pdf",
+      "filename": "ykk_u50_v2-creo12_4.pdf",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.pdf",
+      "bytes": 183173,
+      "sha256": "a3c7ef3b5c3516f3366bf082394ab21a55237b3a20f9ff1b727fe6a67ad19eb9"
+    },
+    {
+      "role": "reading_spec",
+      "filename": "stage2_coldstart.spec.json",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart\\stage2_coldstart.spec.json",
+      "bytes": 80887,
+      "sha256": "a9aae7b44222edb88e38903ceb055df0eedac78701f520a6e32110e8f51a80e0"
+    },
+    {
+      "role": "creo_build_plan",
+      "filename": "creo_build_plan.json",
+      "source_path": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build_plan.json",
+      "bytes": 154698,
+      "sha256": "f325186a8d10f8f8010c93541d02039e51564e7b2be95d70c1d233156ce9a182"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+/* DWG → SolidWorks mode (workflow 03). Every class is prefixed dwg- so nothing here touches the photo mode;
+   colours come from the shared theme tokens in styles.css, so light / dark both work. */
+.dwg { height: 100%; min-height: 0; }
+.dwg .tiny { font-size: 11px; }
+.dwg .nowrap { white-space: nowrap; }
+.dwg-wrap { white-space: normal; word-break: break-word; text-align: left; }
+.dwg-p { margin: 8px 0 0; line-height: 1.6; }
+.dwg-full { width: 100%; margin-top: 10px; }
+.dwg-push { margin-left: auto; }
+.dwg-none { padding: 28px; text-align: center; color: var(--tx3); font-size: 13px; }
+.dwg-loading { display: flex; align-items: center; justify-content: center; gap: 10px; color: var(--tx2); font-size: 13px; }
+.dwg-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+.dwg .btn.on { border-color: var(--ac); color: var(--ac-tx); }
+
+/* dots, lights, risk */
+.dwg-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
+.dwg-dot.s-pending_user, .dwg-dot.l-asm { color: var(--warn); }
+.dwg-dot.s-confirmed, .dwg-dot.l-pass { color: var(--ok); }
+.dwg-dot.s-overridden { color: var(--ac); }
+.dwg-dot.s-rejected, .dwg-dot.l-fail { color: var(--bad); }
+.dwg-rail-prog { display: block; height: 5px; border-radius: 3px; background: var(--s4); overflow: hidden; margin: 6px 0 4px; }
+.dwg-rail-prog i { display: block; height: 100%; background: var(--ok); border-radius: 3px; transition: width 300ms var(--ease); }
+.dwg-risk { font-size: 10.5px; font-weight: 600; padding: 1px 6px; border-radius: 3px; }
+.dwg-risk.r-high, .dwg-risk.r-blocker { background: var(--bad-w); color: var(--bad-tx); }
+.dwg-risk.r-medium { background: var(--warn-w); color: var(--warn-tx); }
+.dwg-risk.r-low { background: var(--s4); color: var(--tx2); }
+
+/* ---------- Step 1 ---------- */
+.dwg-kpis { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
+.dwg-kpi { border: 1px solid var(--line); border-radius: var(--r2); background: var(--s1); padding: 12px 14px; min-width: 0; }
+.dwg-kpi-l { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--tx3); }
+.dwg-kpi-v { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; margin-top: 2px; }
+.dwg-kpi-s { font-size: 11px; color: var(--tx3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dwg-kpi.k-warn .dwg-kpi-v { color: var(--warn-tx); }
+.dwg-kpi.k-bad .dwg-kpi-v { color: var(--bad-tx); }
+.dwg-kpi.k-ok { border-color: color-mix(in srgb, var(--ok) 40%, var(--line)); }
+.dwg-kpi.k-ok .dwg-kpi-v, .dwg-kpi.k-ok .dwg-kpi-l { color: var(--ok-tx); }
+
+.dwg-packs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 22px; }
+.dwg-pack { text-align: left; border: 1px solid var(--line); border-radius: var(--r3); background: var(--s1); padding: 12px 14px; color: var(--tx); cursor: pointer; display: flex; flex-direction: column; gap: 10px; transition: border-color var(--t) var(--ease), box-shadow var(--t); min-width: 0; font: inherit; }
+.dwg-pack:hover { border-color: var(--tx3); }
+.dwg-pack.on { border-color: var(--ac); box-shadow: 0 0 0 3px var(--ac-w); }
+.dwg-pack-h { display: flex; align-items: center; gap: 10px; }
+.dwg-pack-no { flex: none; width: 30px; height: 30px; border-radius: var(--r2); display: grid; place-items: center; background: var(--s4); color: var(--tx2); font-size: 12px; font-weight: 600; }
+.dwg-pack-t { display: flex; flex-direction: column; min-width: 0; flex: 1; font-size: 13px; }
+.dwg-pack-stats { display: flex; gap: 14px; font-size: 12px; color: var(--tx2); flex-wrap: wrap; }
+.dwg-pack-stats b { font-size: 15px; color: var(--tx); font-weight: 600; margin-right: 2px; }
+.dwg-pack-stats .t-bad b { color: var(--bad-tx); }
+.dwg-riskbar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; background: var(--s4); }
+.dwg-riskbar i { display: block; height: 100%; }
+.dwg-riskbar .r-high { background: var(--bad); }
+.dwg-riskbar .r-medium { background: var(--warn); }
+.dwg-riskbar .r-low { background: var(--tx3); }
+.dwg-pack-f { display: flex; gap: 12px; flex-wrap: wrap; color: var(--tx2); }
+
+.dwg-sec { margin-bottom: 22px; }
+.dwg-sec-h { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.dwg-sec-h h3 { font-size: 15px; font-weight: 600; }
+.dwg-classbars { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+.dwg-classbar { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 34px; align-items: center; gap: 10px; text-align: left; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--r2); background: var(--s1); color: var(--tx); cursor: pointer; font: inherit; font-size: 13px; }
+.dwg-classbar:hover { border-color: var(--tx3); }
+.dwg-classbar.on { border-color: var(--ac); background: color-mix(in srgb, var(--ac) 6%, var(--s1)); }
+.dwg-classbar-l { display: flex; flex-direction: column; min-width: 0; }
+.dwg-classbar-l .mono { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10.5px; }
+.dwg-classbar-b { height: 6px; border-radius: 3px; background: var(--s4); overflow: hidden; }
+.dwg-classbar-b i { display: block; height: 100%; background: var(--ac); border-radius: 3px; }
+.dwg-classbar-n { text-align: right; font-weight: 600; }
+.dwg-filters { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.dwg-filters .chip .dwg-dot { width: 7px; height: 7px; }
+.dwg-gap { margin-left: 8px; }
+.dwg-search, .dwg-select, .dwg-input { height: 28px; border-radius: var(--r1); border: 1px solid var(--line2); background: var(--s1); color: var(--tx); padding: 0 10px; font: inherit; font-size: 12px; outline: none; }
+.dwg-search { width: 200px; }
+.dwg-search:focus, .dwg-select:focus, .dwg-input:focus { border-color: var(--ac); box-shadow: 0 0 0 3px var(--ac-w); }
+.dwg-table-wrap { max-height: 560px; overflow: auto; border-radius: var(--r2); }
+.dwg-table { font-size: 12.5px; }
+.dwg-table thead th { position: sticky; top: 0; z-index: 1; }
+.dwg-table td { vertical-align: top; }
+.dwg-table th, .dwg-table td.mono { white-space: nowrap; }
+.dwg-table th, .dwg-table td { padding-left: 9px; padding-right: 9px; }
+.dwg-msg { min-width: 200px; line-height: 1.5; }
+.dwg-sev { font-size: 11px; font-weight: 600; white-space: nowrap; }
+.dwg-asm-links, .dwg-cited { display: inline-flex; gap: 4px; flex-wrap: wrap; align-items: center; }
+.dwg-asm-link { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 7px; border-radius: 3px; border: 1px solid var(--line2); background: var(--s2); color: var(--tx); font-family: var(--mono); font-size: 11px; cursor: pointer; white-space: nowrap; }
+.dwg-asm-link span { font-family: var(--font); font-size: 10.5px; color: var(--tx3); }
+.dwg-asm-link:hover { border-color: var(--ac); color: var(--ac-tx); }
+.dwg-asm-link.r-high { border-color: color-mix(in srgb, var(--bad) 45%, var(--line2)); }
+.dwg-asm-link.r-medium { border-color: color-mix(in srgb, var(--warn) 45%, var(--line2)); }
+.dwg-asm-link.s-confirmed span { color: var(--ok-tx); }
+.dwg-asm-link.s-overridden span { color: var(--ac-tx); }
+.dwg-asm-link.s-rejected span { color: var(--bad-tx); }
+.dwg-asm-link.s-pending_user span { color: var(--warn-tx); }
+.dwg-std { display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 3px; background: var(--s4); color: var(--tx2); white-space: nowrap; }
+.dwg-crc { border: 1px solid color-mix(in srgb, var(--bad) 35%, var(--line)); background: var(--bad-w); border-radius: var(--r2); padding: 8px 10px; margin-top: 8px; }
+.dwg-crc-h { display: flex; align-items: center; gap: 6px; word-break: break-all; }
+.dwg-crc-w { margin: 6px 0 0; padding-left: 16px; color: var(--tx2); }
+.dwg-ledger { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.dwg-ledger:last-of-type { border-bottom: 0; }
+
+/* ---------- Step 2 ---------- */
+.dwg-counter { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.3fr); gap: 8px; margin-bottom: 14px; }
+.dwg-count { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r2); background: var(--s1); color: var(--tx); cursor: pointer; text-align: left; font: inherit; border-left-width: 3px; }
+.dwg-count:hover { border-color: var(--tx3); }
+.dwg-count.on { box-shadow: 0 0 0 3px var(--ac-w); border-color: var(--ac); }
+.dwg-count-n { font-size: 24px; font-weight: 600; line-height: 1.2; transition: color 200ms; }
+.dwg-count-l { font-size: 12px; color: var(--tx2); }
+.dwg-count-l .mono { font-size: 10.5px; color: var(--tx3); margin-left: 4px; }
+.dwg-count.c-pending_user { border-left-color: var(--warn); }
+.dwg-count.c-pending_user .dwg-count-n { color: var(--warn-tx); }
+.dwg-count.c-confirmed { border-left-color: var(--ok); }
+.dwg-count.c-confirmed .dwg-count-n { color: var(--ok-tx); }
+.dwg-count.c-overridden { border-left-color: var(--ac); }
+.dwg-count.c-overridden .dwg-count-n { color: var(--ac-tx); }
+.dwg-count.c-rejected { border-left-color: var(--bad); }
+.dwg-count.c-rejected .dwg-count-n { color: var(--bad-tx); }
+.dwg-count-prog { cursor: default; border-left-color: var(--ok); }
+.dwg-count-prog:hover { border-color: var(--line); border-left-color: var(--ok); }
+.dwg-count-prog .dwg-rail-prog { width: 100%; }
+
+.dwg-featured { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.dwg-feat { display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 10px; border-radius: var(--r1); border: 1px solid var(--line2); background: var(--s1); color: var(--tx); font: inherit; font-size: 12px; cursor: pointer; }
+.dwg-feat .mono { font-size: 11px; color: var(--tx2); }
+.dwg-feat:hover, .dwg-feat.on { border-color: var(--ac); }
+.dwg-filters-bar { padding: 10px 0 14px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+.dwg-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 12px; align-items: start; }
+.dwg-more { display: flex; justify-content: center; gap: 8px; padding: 18px 0 4px; }
+.dwg-cc { cursor: default; scroll-margin: 80px; }
+.dwg-cc-sel { outline: 2px solid var(--ac); outline-offset: 1px; }
+.dwg-flash { animation: dwg-flash 1.4s var(--ease); }
+@keyframes dwg-flash { 0%, 40% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ac) 45%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+.dwg-q { font-size: 14px; line-height: 1.55; font-weight: 500; }
+.dwg-star { font-size: 10.5px; font-weight: 600; padding: 1px 6px; border-radius: 3px; background: var(--ac-w); color: var(--ac-tx); }
+.dwg-vs { display: grid; grid-template-columns: 1fr auto 1fr; align-items: stretch; gap: 8px; margin: 12px 16px 0; position: relative; }
+.dwg-vs-c { display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: var(--r2); border: 1px solid var(--line); background: var(--s2); }
+.dwg-vs-c.l { border-color: color-mix(in srgb, var(--warn) 45%, var(--line)); }
+.dwg-vs-c.r { border-color: color-mix(in srgb, var(--ac) 45%, var(--line)); }
+.dwg-vs-k { font-size: 11px; color: var(--tx3); }
+.dwg-vs-v { font-size: 22px; font-weight: 600; line-height: 1.2; }
+.dwg-vs-v small { font-size: 12px; color: var(--tx3); font-weight: 400; }
+.dwg-vs-x { align-self: center; font-size: 18px; color: var(--bad-tx); }
+.dwg-vs-d { position: absolute; right: 8px; top: -9px; font-size: 10.5px; padding: 0 6px; border-radius: 3px; background: var(--bad-w); color: var(--bad-tx); }
+.dwg-def { display: flex; align-items: baseline; gap: 10px; margin: 12px 16px 0; padding: 8px 12px; border-radius: var(--r2); background: var(--s2); border: 1px solid var(--line); font-size: 13px; }
+.dwg-alts { list-style: none; margin: 8px 16px 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.dwg-alts li { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--tx2); padding: 4px 8px; border-radius: var(--r1); background: var(--s2); }
+.dwg-alts li.chosen { color: var(--tx); background: color-mix(in srgb, var(--ok) 10%, var(--s2)); }
+.dwg-rework { display: flex; align-items: center; gap: 6px; margin: 6px 16px 0; color: var(--tx3); }
+.dwg-custom { display: flex; align-items: center; gap: 6px; width: 100%; }
+.dwg-custom .dwg-input { width: 180px; }
+.dwg-err { display: flex; align-items: center; gap: 6px; margin: 0 16px 10px; padding: 6px 10px; border-radius: var(--r1); background: var(--bad-w); color: var(--bad-tx); }
+.dwg-finding { padding: 8px 10px; margin-top: 8px; border-radius: var(--r2); background: var(--s2); border: 1px solid var(--line); line-height: 1.5; }
+.dwg-finding-h { display: flex; gap: 8px; align-items: center; margin-bottom: 2px; }
+.dwg-json { font-size: 11px; line-height: 1.5; background: var(--s2); border: 1px solid var(--line); border-radius: var(--r2); padding: 8px 10px; margin: 6px 0 8px; overflow: auto; max-height: 240px; white-space: pre; }
+.dwg-audit { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.dwg-audit:last-child { border-bottom: 0; }
+.dwg-audit-h { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; }
+.dwg-eps { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.dwg-eps li { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; }
+.dwg-eps-n { grid-column: 2 / -1; }
+.dwg-m { font-family: var(--mono); font-size: 10px; font-weight: 600; text-align: center; padding: 1px 0; border-radius: 3px; }
+.dwg-m.m-GET { background: var(--ok-w); color: var(--ok-tx); }
+.dwg-m.m-POST { background: var(--ac-w); color: var(--ac-tx); }
+
+/* ---------- Step 3 ---------- */
+.dwg-p3-main { display: flex; flex-direction: column; }
+.dwg-p3 { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 12px; flex: 1; min-height: 540px; }
+.dwg-plist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; overflow: auto; }
+.dwg-pitem { width: 100%; display: flex; gap: 10px; align-items: flex-start; text-align: left; padding: 10px; border: 1px solid var(--line); border-radius: var(--r2); background: var(--s1); color: var(--tx); cursor: pointer; font: inherit; }
+.dwg-pitem:hover { border-color: var(--tx3); }
+.dwg-pitem.on { border-color: var(--ac); box-shadow: 0 0 0 3px var(--ac-w); }
+.dwg-light { flex: none; min-width: 58px; text-align: center; font-family: var(--mono); font-size: 10.5px; font-weight: 600; padding: 3px 4px; border-radius: 3px; margin-top: 1px; }
+.dwg-light.l-pass { background: var(--ok-w); color: var(--ok-tx); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ok) 45%, transparent); }
+.dwg-light.l-asm { background: var(--warn-w); color: var(--warn-tx); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--warn) 45%, transparent); }
+.dwg-light.l-fail { background: var(--bad-w); color: var(--bad-tx); }
+.dwg-pitem-b { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.dwg-pitem-t { font-size: 12.5px; font-weight: 600; }
+.dwg-pitem-badges { display: flex; gap: 4px; flex-wrap: wrap; }
+.dwg-badge { font-size: 10.5px; padding: 1px 6px; border-radius: 3px; white-space: nowrap; }
+.dwg-badge.b-sw { background: var(--ac-w); color: var(--ac-tx); font-family: var(--mono); }
+.dwg-badge.b-ok { background: var(--ok-w); color: var(--ok-tx); }
+.dwg-badge.b-bad { background: var(--bad-w); color: var(--bad-tx); }
+.dwg-stage { display: flex; flex-direction: column; min-width: 0; min-height: 0; border: 1px solid var(--line); border-radius: var(--r3); overflow: hidden; background: var(--s1); }
+.dwg-stage-bar { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.dwg-views { display: flex; gap: 4px; flex-wrap: wrap; }
+.dwg-views .chip { height: 26px; padding: 0 9px; }
+.dwg-check { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--tx2); cursor: pointer; }
+.dwg-viewer { position: relative; flex: 1; min-height: 420px; background: var(--viewer-bg); }
+.dwg-viewer-gl { position: absolute; inset: 0; }
+.dwg-viewer-gl canvas { display: block; width: 100% !important; height: 100% !important; outline: none; }
+.dwg-viewer-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; color: var(--tx2); pointer-events: none; }
+.dwg-viewer-tris { position: absolute; left: 10px; bottom: 8px; font-size: 10.5px; color: var(--tx3); pointer-events: none; }
+.dwg-readout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 16px; padding: 8px 12px; border-top: 1px solid var(--line); font-size: 11.5px; background: var(--s2); }
+.dwg-readout > div { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dwg-sk { display: flex; flex-wrap: wrap; gap: 4px; }
+.dwg-sk-i { display: inline-flex; gap: 5px; align-items: center; font-size: 10.5px; padding: 1px 6px; border-radius: 3px; background: var(--s3); color: var(--tx2); }
+.dwg-sk-i b { color: var(--tx); font-weight: 600; }
+.dwg-warns { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; color: var(--tx2); line-height: 1.5; word-break: break-word; }
+.dwg-asm-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 8px; font-size: 11.5px; color: var(--tx2); }
+.dwg-asm-stats span { display: flex; flex-direction: column; align-items: center; padding: 6px 0; border-radius: var(--r1); background: var(--s2); }
+.dwg-asm-stats b { font-size: 17px; color: var(--tx); }
+.dwg-honest { display: flex; gap: 6px; align-items: flex-start; padding: 8px 10px; border-radius: var(--r2); background: var(--warn-w); color: var(--warn-tx); line-height: 1.5; margin-bottom: 6px; }
+.dwg-honest svg { flex: none; margin-top: 2px; }
+
+/* ---------- Step 4 ---------- */
+.dwg-pchips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.dwg-pchip { display: inline-flex; align-items: center; gap: 7px; height: 30px; padding: 0 10px; border-radius: var(--r1); border: 1px solid var(--line2); background: var(--s1); color: var(--tx); cursor: pointer; font: inherit; font-size: 12.5px; }
+.dwg-pchip:hover { border-color: var(--tx3); }
+.dwg-pchip.on { border-color: var(--ac); box-shadow: 0 0 0 3px var(--ac-w); }
+.dwg-tracks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 12px; }
+.dwg-track { border: 1px solid var(--line); border-radius: var(--r3); background: var(--s1); padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.dwg-track-h { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.dwg-track-m { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.dwg-metric-v { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.dwg-metric.strong .dwg-metric-v { color: var(--ok-tx); }
+.dwg-metric-b { height: 4px; border-radius: 2px; background: var(--s4); overflow: hidden; margin-top: 4px; }
+.dwg-metric-b i { display: block; height: 100%; background: var(--tx3); }
+.dwg-metric.strong .dwg-metric-b i { background: var(--ok); }
+.dwg-track-f { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 8px; border-top: 1px solid var(--line); }
+.dwg-callout { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: var(--r3); border: 1px solid color-mix(in srgb, #f08a24 55%, var(--line)); background: color-mix(in srgb, #f08a24 9%, var(--s1)); margin-bottom: 12px; flex-wrap: wrap; }
+.dwg-callout-b { flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 2px; }
+.dwg-cmp-bar { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
+.dwg-btn-orange { border-color: color-mix(in srgb, #f08a24 60%, var(--line2)); color: #f08a24; }
+[data-theme='light'] .dwg-btn-orange { color: #b85d00; }
+.dwg-legend { display: flex; gap: 12px; flex-wrap: wrap; color: var(--tx2); }
+.dwg-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.dwg-legend i { display: inline-block; width: 18px; height: 0; border-top: 3px solid; }
+.dwg-legend i.dash { border-top-style: dashed; }
+.lg-blue { border-color: #2f6fe4; }
+.lg-red { border-color: #e2343a; }
+.lg-orange { border-color: #f08a24; }
+.dwg-cmp { position: relative; height: clamp(420px, 62vh, 760px); border: 1px solid var(--line); border-radius: var(--r3); overflow: hidden; background: #f6f8fa; }
+.dwg-cmp .dwg-zs { position: absolute; inset: 0; background: #f6f8fa; }
+.dwg-layer { position: absolute; inset: 0; pointer-events: none; }
+.dwg-layer-bg { position: absolute; top: 0; bottom: 0; right: 0; background: #f6f8fa; }
+.dwg-hot { position: absolute; pointer-events: auto; border: 2px solid transparent; border-radius: 4px; background: transparent; cursor: pointer; padding: 0; transition: border-color var(--t), box-shadow var(--t), background var(--t); }
+.dwg-hot.asm:hover, .dwg-hot.asm.on { border-color: #f08a24; background: rgba(240, 138, 36, 0.12); }
+.dwg-hot.asm.on { box-shadow: 0 0 0 4px rgba(240, 138, 36, 0.35); animation: dwg-pulse 1.6s ease-in-out infinite; }
+.dwg-hot.std:hover, .dwg-hot.std.on { border-color: #8a939e; background: rgba(138, 147, 158, 0.12); }
+@keyframes dwg-pulse { 0%, 100% { box-shadow: 0 0 0 3px rgba(240, 138, 36, 0.35); } 50% { box-shadow: 0 0 0 8px rgba(240, 138, 36, 0.12); } }
+.dwg-split { position: absolute; top: 0; bottom: 0; width: 0; z-index: 2; pointer-events: none; }
+.dwg-split::before { content: ''; position: absolute; top: 0; bottom: 0; left: -1px; width: 2px; background: #2f6fe4; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.7); }
+.dwg-split-h { position: absolute; top: 50%; left: 0; transform: translate(-50%, -50%); pointer-events: auto; display: flex; align-items: center; justify-content: center; gap: 0; width: 34px; height: 34px; border-radius: 50%; border: 2px solid #2f6fe4; background: #fff; color: #2f6fe4; cursor: ew-resize; padding: 0; box-shadow: 0 4px 12px rgba(16, 24, 40, 0.25); }
+.dwg-split.drag .dwg-split-h, .dwg-split-h:focus-visible { box-shadow: 0 0 0 4px rgba(47, 111, 228, 0.3); outline: none; }
+.dwg-tag { position: absolute; top: 10px; z-index: 2; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 3px; background: rgba(16, 24, 40, 0.78); color: #fff; pointer-events: none; }
+.dwg-tag.l { left: 10px; }
+.dwg-tag.r { right: 10px; }
+.dwg-cap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 8px 2px 16px; }
+.dwg-cap-on { padding: 8px 12px; margin: 8px 0 16px; border-radius: var(--r2); border: 1px solid color-mix(in srgb, #f08a24 45%, var(--line)); background: var(--s1); }
+.dwg-dev { padding: 8px 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
+.dwg-dev:last-child { border-bottom: 0; }
+.dwg-dev-h { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+.dwg-boxes { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.dwg-boxbtn { width: 100%; display: grid; grid-template-columns: 30px 40px minmax(0, 1fr) auto; gap: 6px; align-items: center; text-align: left; padding: 6px 8px; border-radius: var(--r1); border: 1px solid var(--line); background: var(--s2); color: var(--tx); cursor: pointer; font: inherit; font-size: 12px; }
+.dwg-boxbtn:hover { border-color: var(--tx3); }
+.dwg-boxbtn.on { border-color: #f08a24; background: color-mix(in srgb, #f08a24 10%, var(--s2)); }
+.dwg-boxbtn .mono.tiny { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+@media (max-width: 1500px) {
+  .dwg-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .dwg-counter { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dwg-cards { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 1200px) {
+  .dwg-packs, .dwg-tracks { grid-template-columns: minmax(0, 1fr); }
+  .dwg-p3 { grid-template-columns: minmax(0, 1fr); }
+  .dwg-plist { flex-direction: row; overflow-x: auto; }
+  .dwg-pitem { min-width: 220px; }
+}

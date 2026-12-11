@@ -1,0 +1,184 @@
+{
+ "schema": "photocad_studio.aoi_inspection/1",
+ "mode": "live_cpu",
+ "created": "2026-12-11T17:10:36Z",
+ "source": {
+  "kind": "sample",
+  "sample_id": "syn_dent_51",
+  "title": "凹坑 + 崩边 · 六方点阵件（斜拍）",
+  "origin": "synthetic_val",
+  "has_gt": true,
+  "url": "/demo/aoi/samples/syn_dent_51.jpg"
+ },
+ "model": {
+  "model_id": "metal_aoi_defect",
+  "version": "v1.0",
+  "status": "candidate",
+  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "sha256_verified": true,
+  "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
+ },
+ "engine": {
+  "runtime": "onnxruntime 1.24.1",
+  "providers": [
+   "CPUExecutionProvider"
+  ],
+  "device": "cpu",
+  "threads": 8,
+  "cuda_visible_devices": ""
+ },
+ "image": {
+  "width": 1024,
+  "height": 1024,
+  "processed_width": 1024,
+  "processed_height": 1024,
+  "scale": 1.0,
+  "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
+ },
+ "timing_ms": {
+  "decode": 9.8,
+  "preprocess": 26.4,
+  "inference": 7094.3,
+  "postprocess": 106.2,
+  "total": 7278.9
+ },
+ "class_pixels": {
+  "background": 700275,
+  "good_metal": 346961,
+  "scratch": 0,
+  "dent_pit": 1077,
+  "burr_chip": 246,
+  "stain_blister": 17
+ },
+ "class_pct_of_image": {
+  "background": 66.7834,
+  "good_metal": 33.0888,
+  "scratch": 0.0,
+  "dent_pit": 0.1027,
+  "burr_chip": 0.0235,
+  "stain_blister": 0.0016
+ },
+ "part_px": 348301,
+ "defect_px": 1340,
+ "defect_pct_of_part": 0.3847,
+ "defect_pct_by_class_of_part": {
+  "scratch": 0.0,
+  "dent_pit": 0.3092,
+  "burr_chip": 0.0706,
+  "stain_blister": 0.0049
+ },
+ "components": [
+  {
+   "class": "dent_pit",
+   "area_px": 702,
+   "bbox": [
+    703,
+    198,
+    733,
+    227
+   ],
+   "mean_prob": 0.9778
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 332,
+   "bbox": [
+    719,
+    128,
+    738,
+    151
+   ],
+   "mean_prob": 0.9536
+  },
+  {
+   "class": "burr_chip",
+   "area_px": 246,
+   "bbox": [
+    540,
+    352,
+    560,
+    368
+   ],
+   "mean_prob": 0.9572
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 43,
+   "bbox": [
+    267,
+    697,
+    273,
+    707
+   ],
+   "mean_prob": 0.772
+  }
+ ],
+ "components_total": 4,
+ "components_by_class": {
+  "scratch": 0,
+  "dent_pit": 3,
+  "burr_chip": 1,
+  "stain_blister": 0
+ },
+ "components_below_threshold": 5,
+ "verdict": {
+  "state": "review",
+  "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
+  "min_component_px": 25
+ },
+ "masks": {
+  "label_png": "/demo/aoi/precomputed/syn_dent_51_label.png",
+  "heat_png": {
+   "scratch": "/demo/aoi/precomputed/syn_dent_51_scratch.png",
+   "dent_pit": "/demo/aoi/precomputed/syn_dent_51_dent_pit.png",
+   "burr_chip": "/demo/aoi/precomputed/syn_dent_51_burr_chip.png",
+   "stain_blister": "/demo/aoi/precomputed/syn_dent_51_stain_blister.png"
+  },
+  "encoding": "label: uint8 class id per pixel; heat: uint8 = round(255 x softmax probability)"
+ },
+ "ground_truth": {
+  "per_class": {
+   "background": {
+    "iou": 0.9974,
+    "gt_px": 700029,
+    "pred_px": 700275,
+    "recall": 0.9989
+   },
+   "good_metal": {
+    "iou": 0.9935,
+    "gt_px": 347355,
+    "pred_px": 346961,
+    "recall": 0.9962
+   },
+   "dent_pit": {
+    "iou": 0.7542,
+    "gt_px": 907,
+    "pred_px": 1077,
+    "recall": 0.9405
+   },
+   "burr_chip": {
+    "iou": 0.5526,
+    "gt_px": 285,
+    "pred_px": 246,
+    "recall": 0.6632
+   },
+   "stain_blister": {
+    "iou": 0.0,
+    "gt_px": 0,
+    "pred_px": 17,
+    "recall": null
+   }
+  },
+  "defect_any": {
+   "iou": 0.7166,
+   "note": null,
+   "gt_px": 1192,
+   "pred_px": 1340
+  },
+  "gt_defect_classes": [
+   "dent_pit",
+   "burr_chip"
+  ],
+  "gt_verdict": "review"
+ }
+}

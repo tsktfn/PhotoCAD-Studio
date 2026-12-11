@@ -1,0 +1,749 @@
+{
+  "copies": [
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\ykk_u50_v2-creo12_4.stp",
+      "dst": "/demo/deliver/ykk_u50_v2-creo12_4.stp",
+      "bytes": 1643694,
+      "sha256": "8ef56b14139bb0dc8cbd77607d04921d5f1b8d1fad01599130c7cdeff0a19ee9"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\ykk_u50_v2-creo12_4.pdf",
+      "dst": "/demo/deliver/ykk_u50_v2-creo12_4.pdf",
+      "bytes": 183173,
+      "sha256": "a3c7ef3b5c3516f3366bf082394ab21a55237b3a20f9ff1b727fe6a67ad19eb9"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\ykk_u50_v2-creo12_4.prt",
+      "dst": "/demo/deliver/ykk_u50_v2-creo12_4.prt",
+      "bytes": 2526040,
+      "sha256": "7f2324fd7662de4dfb921e17145ad9566c944790c83bfac87ff7ecc0a2aadd53"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\ykk_u50_v2-creo12_4.drw",
+      "dst": "/demo/deliver/ykk_u50_v2-creo12_4.drw",
+      "bytes": 2198281,
+      "sha256": "41fcaa54349707f61544a9167cf6c0d74429671960e3b7257c5c38fbb8ba567c"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\creo_build_plan.json",
+      "dst": "/demo/deliver/creo_build_plan.json",
+      "bytes": 154698,
+      "sha256": "f325186a8d10f8f8010c93541d02039e51564e7b2be95d70c1d233156ce9a182"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\deliver\\stage2_coldstart.spec.json",
+      "dst": "/demo/deliver/stage2_coldstart.spec.json",
+      "bytes": 80887,
+      "sha256": "a9aae7b44222edb88e38903ceb055df0eedac78701f520a6e32110e8f51a80e0"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\DELIVERY_MANIFEST.json",
+      "dst": "/demo/deliver/DELIVERY_MANIFEST.json",
+      "bytes": 22976,
+      "sha256": "0525646987528f840761babf55383eb39bcd7b7afecf0cac2236dbdac71ad8f9"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\SHA256SUMS.txt",
+      "dst": "/demo/deliver/SHA256SUMS.txt",
+      "bytes": 2574,
+      "sha256": "d99e860b44c878465d35c3ab31787faa807fff90810c9f3d8b27bd3904d2aa28"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\DELIVERY_MANIFEST.json",
+      "dst": "/demo/data/DELIVERY_MANIFEST.json",
+      "bytes": 22976,
+      "sha256": "0525646987528f840761babf55383eb39bcd7b7afecf0cac2236dbdac71ad8f9"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\tail_hole_wall_section.json",
+      "dst": "/demo/data/tail_hole_wall_section.json",
+      "bytes": 10090,
+      "sha256": "50702e9e5a3626e6d6319dc5ad162f2f417f3643a6109a1b471340756efe4f7c"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\reprojection_report.json",
+      "dst": "/demo/data/reprojection_report.json",
+      "bytes": 17974,
+      "sha256": "0aea13e022d8c6bbee4dfbadea075b07cacc31a41f9ee93d92545352a624c6d4"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_heatmap.json",
+      "dst": "/demo/data/draft_heatmap.json",
+      "bytes": 6785,
+      "sha256": "71a995b425e42307b43b062547677a12619ecd4b518b027589d047aefa5b2a76"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\verify_report.json",
+      "dst": "/demo/data/verify_report.json",
+      "bytes": 119801,
+      "sha256": "27fd61347890ad9633dbeb44cd98380d18f75ae4d427cbb8b5fb71efd0d4f39d"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\intake\\intake_gate_report.json",
+      "dst": "/demo/data/intake_gate_report.json",
+      "bytes": 13642,
+      "sha256": "9882db4e7cd61fdb0d980cfe6688980a0cc20dfc1d3c2a360e3022d45633f621"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track0\\track0_geom_metrics.json",
+      "dst": "/demo/data/track0_geom_metrics.json",
+      "bytes": 14620,
+      "sha256": "dc3aa33fb4e87dae23b810081cd8f97ef7156399e977470d391987603a3467a4"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\track2_spectral_metrics.json",
+      "dst": "/demo/data/track2_spectral_metrics.json",
+      "bytes": 30172,
+      "sha256": "fcd018941c95958541d0bfaded412a1aed769b56d7160e483e955e2088a1064d"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\vlm_blind_audit_parsed.json",
+      "dst": "/demo/data/vlm_blind_audit_parsed.json",
+      "bytes": 15021,
+      "sha256": "86e86aab7906ee77b385005b96e1ce8cdc95d59e6839978574baa144643ec86c"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\QWEN4_MAX_AUDIT_SUMMARY.md",
+      "dst": "/demo/data/QWEN4_MAX_AUDIT_SUMMARY.md",
+      "bytes": 2274,
+      "sha256": "72a839a386c0ddae6e3c6b196a618c5b6710f8312a5ada670a872fb5c02dc500"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+      "dst": "/demo/photos/v2_front_bare.jpg",
+      "bytes": 1680817,
+      "sha256": "ca6a58f97f9837fd8dc12ff359aa40067e11845dbfe1e6705eb2536540c30b90"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+      "dst": "/demo/photos/v2_side_bare.jpg",
+      "bytes": 1238231,
+      "sha256": "f6dffecff6cd6b753acab29d8751fc7329ff7cb533fe5dad0d6b715403891349"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+      "dst": "/demo/photos/v2_oblique_phone_sharp.jpg",
+      "bytes": 5748086,
+      "sha256": "7ee1bbf4f79c35b6659c516ad75b25cc4bd77eca567d4a53875c5f7fc9823551"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg",
+      "dst": "/demo/photos/v2_oblique_cam_blur.jpg",
+      "bytes": 2026276,
+      "sha256": "351428ce79d3441c44cd681dc4663bc486e372e2d51f223972a12d5f585796c5"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_front.png",
+      "dst": "/demo/views/draft_heatmap/draft_front.png",
+      "bytes": 104254,
+      "sha256": "e6bd6db145c5cd88ddf7f504251df939550506bd1cb608746e4ba3b06f6f05d3"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_back.png",
+      "dst": "/demo/views/draft_heatmap/draft_back.png",
+      "bytes": 82999,
+      "sha256": "31fbb7637f9dab520d16ae89f2399a8a7a3cf912933b46cfd819082e90eaf585"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_closeup_H01_head_end.png",
+      "dst": "/demo/views/draft_heatmap/draft_closeup_H01_head_end.png",
+      "bytes": 60123,
+      "sha256": "d85f4f036cea9564ad192c6d8480376a9e5144fc2ff7488dd1f945cd45449c08"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_closeup_H01_tail_end.png",
+      "dst": "/demo/views/draft_heatmap/draft_closeup_H01_tail_end.png",
+      "bytes": 76685,
+      "sha256": "11038fc91e98c2ff6e0142de12712d95af31d6763e411b43ab38ef99aaf209e5"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_closeup_H02_head_end.png",
+      "dst": "/demo/views/draft_heatmap/draft_closeup_H02_head_end.png",
+      "bytes": 80928,
+      "sha256": "19602a50d9e709a0361df25b128626975e80c636da05aab6e2bb391fd554883a"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\draft_heatmap\\draft_closeup_H02_tail_end.png",
+      "dst": "/demo/views/draft_heatmap/draft_closeup_H02_tail_end.png",
+      "bytes": 57854,
+      "sha256": "99365a1572f4e2ad464a6fc8a6aec6150ed109148b25d035dc5cf9e67f389145"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\01_ortho_6views.jpg",
+      "dst": "/demo/views/track1/01_ortho_6views.jpg",
+      "bytes": 116849,
+      "sha256": "a0ca9685bcdb403a78848b1e806a81d6cce6749d33e1fef750d6eb83052ca7d6"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\02_oblique_4views.jpg",
+      "dst": "/demo/views/track1/02_oblique_4views.jpg",
+      "bytes": 144167,
+      "sha256": "0d42c94daaa51ba1c84c183dc12f6130a335aa32bf30d78245fad34352953fcb"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03a_macro_end_a.jpg",
+      "dst": "/demo/views/track1/03a_macro_end_a.jpg",
+      "bytes": 80827,
+      "sha256": "0be73f2e3d25f4deaf862f166dc7ca090b927c8f9c097fca88c577b91ec61d81"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03b_macro_end_b.jpg",
+      "dst": "/demo/views/track1/03b_macro_end_b.jpg",
+      "bytes": 72368,
+      "sha256": "1bbbcbf963b739a0e50a7d47f510b9fbbcff10c63881ea8db77851b301c90066"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\03c_macro_center_fb.jpg",
+      "dst": "/demo/views/track1/03c_macro_center_fb.jpg",
+      "bytes": 75736,
+      "sha256": "dc8e72b8c9a68dc55daf959d6db1271bff0b90672fd4c60f654b55b8c49b1235"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\04_zmap_and_section.jpg",
+      "dst": "/demo/views/track1/04_zmap_and_section.jpg",
+      "bytes": 155248,
+      "sha256": "c42b47c7b23c3104f9a4ed6177ac256882b2b5bf7d425ac731c5205d4ca04ebd"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views/track1/05_same_pose_front_overlay.jpg",
+      "bytes": 455711,
+      "sha256": "8d1487cefe2e482bb8b41faba04f477723198b15fbee537eec1a5182ff972956"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\06_same_pose_side_thickness.jpg",
+      "dst": "/demo/views/track1/06_same_pose_side_thickness.jpg",
+      "bytes": 138855,
+      "sha256": "665bc04544f1267ac642b30716c34c6717ff3850ab473d2877fdd45f00ba4fe7"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\07_prev_vs_curr_regression_ab.jpg",
+      "dst": "/demo/views/track1/07_prev_vs_curr_regression_ab.jpg",
+      "bytes": 434805,
+      "sha256": "befe2a70ac2de64fc05fb975648d38600fbd254770e773237bf8a5cde90c2c33"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\aligned_real_front.png",
+      "dst": "/demo/views/pbr/aligned_real_front.png",
+      "bytes": 1102446,
+      "sha256": "252cc520d58795d35839320311fe072d2dcf2a3a8b103e4ff3528923f4299121"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_pbr_rgb.png",
+      "dst": "/demo/views/pbr/front_pbr_rgb.png",
+      "bytes": 412289,
+      "sha256": "344b25d6768bcc42717a75da0edfa9714f0f0c1f8c688f50f8bfe929f55235b8"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\front_pbr_mask.png",
+      "dst": "/demo/views/pbr/front_pbr_mask.png",
+      "bytes": 3774,
+      "sha256": "8d17c509bdb9b30abca574ceb0671bb2a972d4fb744dc85f4f639a5e527d72d3"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\aligned_real_side.png",
+      "dst": "/demo/views/pbr/aligned_real_side.png",
+      "bytes": 506120,
+      "sha256": "52957ac5f07b2ff3166b0b6a00844023a3c850c57d8266fefd280fa8a751721a"
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\pbr_relight\\oblique_pbr_rgb.png",
+      "dst": "/demo/views/pbr/oblique_pbr_rgb.png",
+      "bytes": 402054,
+      "sha256": "14c4d51f7e6f3bc12c71f90b53799d10f2d8b3fde21db650bc36f0c20d01b177"
+    }
+  ],
+  "derived": [
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+      "dst": "/demo/photos_web/v2_front_bare.jpg",
+      "w": 1200,
+      "h": 1800,
+      "bytes": 384139,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_正面_底板V2.jpg",
+      "dst": "/demo/photos_web/v2_front_bare_thumb.jpg",
+      "w": 347,
+      "h": 520,
+      "bytes": 36029,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+      "dst": "/demo/photos_web/v2_side_bare.jpg",
+      "w": 1800,
+      "h": 1200,
+      "bytes": 229936,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_侧面_底板V2.jpg",
+      "dst": "/demo/photos_web/v2_side_bare_thumb.jpg",
+      "w": 520,
+      "h": 347,
+      "bytes": 28585,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+      "dst": "/demo/photos_web/v2_oblique_phone_sharp.jpg",
+      "w": 1800,
+      "h": 1350,
+      "bytes": 433424,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_手机对焦准.jpg",
+      "dst": "/demo/photos_web/v2_oblique_phone_sharp_thumb.jpg",
+      "w": 520,
+      "h": 390,
+      "bytes": 46069,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg",
+      "dst": "/demo/photos_web/v2_oblique_cam_blur.jpg",
+      "w": 1800,
+      "h": 1200,
+      "bytes": 190776,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-runs\\stage2-demo-v1-selftest\\UNVERIFIED_run14_v2_hd\\u50_v2_photos\\金属_斜视_底板V2_相机对焦不准.jpg",
+      "dst": "/demo/photos_web/v2_oblique_cam_blur_thumb.jpg",
+      "w": 520,
+      "h": 347,
+      "bytes": 26025,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\front_v2_front_bare_whole.png",
+      "dst": "/demo/views/reprojection/front_v2_front_bare_whole.jpg",
+      "w": 1127,
+      "h": 2400,
+      "bytes": 535296,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\front_v2_front_bare_head.png",
+      "dst": "/demo/views/reprojection/front_v2_front_bare_head.jpg",
+      "w": 2000,
+      "h": 1331,
+      "bytes": 368348,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\front_v2_front_bare_tail.png",
+      "dst": "/demo/views/reprojection/front_v2_front_bare_tail.jpg",
+      "w": 2000,
+      "h": 1264,
+      "bytes": 350591,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_whole.png",
+      "dst": "/demo/views/reprojection/oblique_v2_oblique_phone_sharp_whole.jpg",
+      "w": 2400,
+      "h": 1088,
+      "bytes": 618991,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_head.png",
+      "dst": "/demo/views/reprojection/oblique_v2_oblique_phone_sharp_head.jpg",
+      "w": 1777,
+      "h": 2400,
+      "bytes": 632173,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_tail.png",
+      "dst": "/demo/views/reprojection/oblique_v2_oblique_phone_sharp_tail.jpg",
+      "w": 1609,
+      "h": 2400,
+      "bytes": 605229,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z1_tail_hole_same_model_3row.png",
+      "dst": "/demo/views/track2/Z1_tail_hole_same_model_3row.jpg",
+      "w": 2092,
+      "h": 1323,
+      "bytes": 233757,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z2_head_hole_same_model_3row.png",
+      "dst": "/demo/views/track2/Z2_head_hole_same_model_3row.jpg",
+      "w": 2092,
+      "h": 1323,
+      "bytes": 298191,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z3_center_relief_same_model_3row.png",
+      "dst": "/demo/views/track2/Z3_center_relief_same_model_3row.jpg",
+      "w": 2092,
+      "h": 1323,
+      "bytes": 253274,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z4_side_rail_upper_same_model_3row.png",
+      "dst": "/demo/views/track2/Z4_side_rail_upper_same_model_3row.jpg",
+      "w": 2092,
+      "h": 1323,
+      "bytes": 171104,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track2\\cards\\Z6_side_rail_lower_same_model_3row.png",
+      "dst": "/demo/views/track2/Z6_side_rail_lower_same_model_3row.jpg",
+      "w": 2092,
+      "h": 1323,
+      "bytes": 173955,
+      "crop": null
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views/slider/pair_real_aligned.jpg",
+      "w": 560,
+      "h": 1120,
+      "bytes": 184971,
+      "crop": [
+        16,
+        68,
+        576,
+        1188
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views/slider/pair_cad_contour.jpg",
+      "w": 560,
+      "h": 1120,
+      "bytes": 192879,
+      "crop": [
+        592,
+        68,
+        1152,
+        1188
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views/slider/pair_cad_pbr.jpg",
+      "w": 560,
+      "h": 1120,
+      "bytes": 76828,
+      "crop": [
+        1168,
+        68,
+        1728,
+        1188
+      ]
+    },
+    {
+      "src": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\RELEASE_v0.3_u50_client_ready\\qwen4_max_blind_audit\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views/slider/pair_cad_contour_clean.png",
+      "w": 560,
+      "h": 1120,
+      "bytes": 1104793,
+      "crop": "panel2 contour pixels over aligned_real_front.png, caption removed"
+    },
+    {
+      "src": "/demo/views/pbr/aligned_real_front.png",
+      "dst": "/demo/views/slider/l_real_front.png",
+      "w": 1120,
+      "h": 560,
+      "bytes": 1097950,
+      "crop": "rotate 90 ccw"
+    },
+    {
+      "src": "/demo/views/slider/pair_cad_contour_clean.png",
+      "dst": "/demo/views/slider/l_cad_contour.png",
+      "w": 1120,
+      "h": 560,
+      "bytes": 1100524,
+      "crop": "rotate 90 ccw"
+    },
+    {
+      "src": "/demo/views/pbr/front_pbr_rgb.png",
+      "dst": "/demo/views/slider/l_cad_pbr.png",
+      "w": 1120,
+      "h": 560,
+      "bytes": 375246,
+      "crop": "rotate 90 ccw"
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_back.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_back.jpg",
+      "w": 480,
+      "h": 220,
+      "bytes": 9224,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_closeup_H01_head_end.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_closeup_H01_head_end.jpg",
+      "w": 480,
+      "h": 436,
+      "bytes": 12347,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_closeup_H01_tail_end.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_closeup_H01_tail_end.jpg",
+      "w": 480,
+      "h": 307,
+      "bytes": 16008,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_closeup_H02_head_end.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_closeup_H02_head_end.jpg",
+      "w": 315,
+      "h": 480,
+      "bytes": 9617,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_closeup_H02_tail_end.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_closeup_H02_tail_end.jpg",
+      "w": 480,
+      "h": 389,
+      "bytes": 12674,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\draft_heatmap\\draft_front.png",
+      "dst": "/demo/views_thumb/draft_heatmap/draft_front.jpg",
+      "w": 480,
+      "h": 220,
+      "bytes": 11680,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\aligned_real_front.png",
+      "dst": "/demo/views_thumb/pbr/aligned_real_front.jpg",
+      "w": 240,
+      "h": 480,
+      "bytes": 25488,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\aligned_real_side.png",
+      "dst": "/demo/views_thumb/pbr/aligned_real_side.jpg",
+      "w": 480,
+      "h": 154,
+      "bytes": 6759,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\front_pbr_mask.png",
+      "dst": "/demo/views_thumb/pbr/front_pbr_mask.jpg",
+      "w": 240,
+      "h": 480,
+      "bytes": 6425,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\front_pbr_rgb.png",
+      "dst": "/demo/views_thumb/pbr/front_pbr_rgb.jpg",
+      "w": 240,
+      "h": 480,
+      "bytes": 10451,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\pbr\\oblique_pbr_rgb.png",
+      "dst": "/demo/views_thumb/pbr/oblique_pbr_rgb.jpg",
+      "w": 480,
+      "h": 320,
+      "bytes": 9719,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\front_v2_front_bare_head.jpg",
+      "dst": "/demo/views_thumb/reprojection/front_v2_front_bare_head.jpg",
+      "w": 480,
+      "h": 319,
+      "bytes": 31691,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\front_v2_front_bare_tail.jpg",
+      "dst": "/demo/views_thumb/reprojection/front_v2_front_bare_tail.jpg",
+      "w": 480,
+      "h": 303,
+      "bytes": 28394,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\front_v2_front_bare_whole.jpg",
+      "dst": "/demo/views_thumb/reprojection/front_v2_front_bare_whole.jpg",
+      "w": 225,
+      "h": 480,
+      "bytes": 25229,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\oblique_v2_oblique_phone_sharp_head.jpg",
+      "dst": "/demo/views_thumb/reprojection/oblique_v2_oblique_phone_sharp_head.jpg",
+      "w": 355,
+      "h": 480,
+      "bytes": 38532,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\oblique_v2_oblique_phone_sharp_tail.jpg",
+      "dst": "/demo/views_thumb/reprojection/oblique_v2_oblique_phone_sharp_tail.jpg",
+      "w": 322,
+      "h": 480,
+      "bytes": 34228,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\reprojection\\oblique_v2_oblique_phone_sharp_whole.jpg",
+      "dst": "/demo/views_thumb/reprojection/oblique_v2_oblique_phone_sharp_whole.jpg",
+      "w": 480,
+      "h": 218,
+      "bytes": 26993,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\01_ortho_6views.jpg",
+      "dst": "/demo/views_thumb/track1/01_ortho_6views.jpg",
+      "w": 480,
+      "h": 280,
+      "bytes": 16542,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\02_oblique_4views.jpg",
+      "dst": "/demo/views_thumb/track1/02_oblique_4views.jpg",
+      "w": 480,
+      "h": 341,
+      "bytes": 18582,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\03a_macro_end_a.jpg",
+      "dst": "/demo/views_thumb/track1/03a_macro_end_a.jpg",
+      "w": 480,
+      "h": 170,
+      "bytes": 11067,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\03b_macro_end_b.jpg",
+      "dst": "/demo/views_thumb/track1/03b_macro_end_b.jpg",
+      "w": 480,
+      "h": 187,
+      "bytes": 10573,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\03c_macro_center_fb.jpg",
+      "dst": "/demo/views_thumb/track1/03c_macro_center_fb.jpg",
+      "w": 480,
+      "h": 187,
+      "bytes": 11287,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\04_zmap_and_section.jpg",
+      "dst": "/demo/views_thumb/track1/04_zmap_and_section.jpg",
+      "w": 480,
+      "h": 270,
+      "bytes": 20372,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\05_same_pose_front_overlay.jpg",
+      "dst": "/demo/views_thumb/track1/05_same_pose_front_overlay.jpg",
+      "w": 480,
+      "h": 331,
+      "bytes": 31089,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\06_same_pose_side_thickness.jpg",
+      "dst": "/demo/views_thumb/track1/06_same_pose_side_thickness.jpg",
+      "w": 480,
+      "h": 295,
+      "bytes": 16605,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track1\\07_prev_vs_curr_regression_ab.jpg",
+      "dst": "/demo/views_thumb/track1/07_prev_vs_curr_regression_ab.jpg",
+      "w": 433,
+      "h": 480,
+      "bytes": 34259,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track2\\Z1_tail_hole_same_model_3row.jpg",
+      "dst": "/demo/views_thumb/track2/Z1_tail_hole_same_model_3row.jpg",
+      "w": 480,
+      "h": 304,
+      "bytes": 21277,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track2\\Z2_head_hole_same_model_3row.jpg",
+      "dst": "/demo/views_thumb/track2/Z2_head_hole_same_model_3row.jpg",
+      "w": 480,
+      "h": 304,
+      "bytes": 28675,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track2\\Z3_center_relief_same_model_3row.jpg",
+      "dst": "/demo/views_thumb/track2/Z3_center_relief_same_model_3row.jpg",
+      "w": 480,
+      "h": 304,
+      "bytes": 23287,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track2\\Z4_side_rail_upper_same_model_3row.jpg",
+      "dst": "/demo/views_thumb/track2/Z4_side_rail_upper_same_model_3row.jpg",
+      "w": 480,
+      "h": 304,
+      "bytes": 17638,
+      "crop": null
+    },
+    {
+      "src": "E:\\PhotoCAD-Studio\\public\\demo\\views\\track2\\Z6_side_rail_lower_same_model_3row.jpg",
+      "dst": "/demo/views_thumb/track2/Z6_side_rail_lower_same_model_3row.jpg",
+      "w": 480,
+      "h": 304,
+      "bytes": 17601,
+      "crop": null
+    }
+  ],
+  "slider_panels": [
+    [
+      16,
+      68,
+      576,
+      1188
+    ],
+    [
+      592,
+      68,
+      1152,
+      1188
+    ],
+    [
+      1168,
+      68,
+      1728,
+      1188
+    ]
+  ]
+}

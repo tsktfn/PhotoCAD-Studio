@@ -1,0 +1,138 @@
+{
+ "schema": "photocad_studio.aoi_inspection/1",
+ "mode": "live_cpu",
+ "created": "2026-12-11T17:10:51Z",
+ "source": {
+  "kind": "sample",
+  "sample_id": "syn_stain_82",
+  "title": "污渍 / 起泡 · 车削轮毂（近景）",
+  "origin": "synthetic_val",
+  "has_gt": true,
+  "url": "/demo/aoi/samples/syn_stain_82.jpg"
+ },
+ "model": {
+  "model_id": "metal_aoi_defect",
+  "version": "v1.0",
+  "status": "candidate",
+  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "sha256_verified": true,
+  "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
+ },
+ "engine": {
+  "runtime": "onnxruntime 1.24.1",
+  "providers": [
+   "CPUExecutionProvider"
+  ],
+  "device": "cpu",
+  "threads": 8,
+  "cuda_visible_devices": ""
+ },
+ "image": {
+  "width": 1024,
+  "height": 1024,
+  "processed_width": 1024,
+  "processed_height": 1024,
+  "scale": 1.0,
+  "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
+ },
+ "timing_ms": {
+  "decode": 5.9,
+  "preprocess": 25.5,
+  "inference": 7372.1,
+  "postprocess": 107.3,
+  "total": 7551.0
+ },
+ "class_pixels": {
+  "background": 376181,
+  "good_metal": 670323,
+  "scratch": 0,
+  "dent_pit": 0,
+  "burr_chip": 0,
+  "stain_blister": 2072
+ },
+ "class_pct_of_image": {
+  "background": 35.8754,
+  "good_metal": 63.927,
+  "scratch": 0.0,
+  "dent_pit": 0.0,
+  "burr_chip": 0.0,
+  "stain_blister": 0.1976
+ },
+ "part_px": 672395,
+ "defect_px": 2072,
+ "defect_pct_of_part": 0.3082,
+ "defect_pct_by_class_of_part": {
+  "scratch": 0.0,
+  "dent_pit": 0.0,
+  "burr_chip": 0.0,
+  "stain_blister": 0.3082
+ },
+ "components": [
+  {
+   "class": "stain_blister",
+   "area_px": 2072,
+   "bbox": [
+    584,
+    644,
+    639,
+    692
+   ],
+   "mean_prob": 0.9817
+  }
+ ],
+ "components_total": 1,
+ "components_by_class": {
+  "scratch": 0,
+  "dent_pit": 0,
+  "burr_chip": 0,
+  "stain_blister": 1
+ },
+ "components_below_threshold": 0,
+ "verdict": {
+  "state": "review",
+  "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
+  "min_component_px": 25
+ },
+ "masks": {
+  "label_png": "/demo/aoi/precomputed/syn_stain_82_label.png",
+  "heat_png": {
+   "scratch": "/demo/aoi/precomputed/syn_stain_82_scratch.png",
+   "dent_pit": "/demo/aoi/precomputed/syn_stain_82_dent_pit.png",
+   "burr_chip": "/demo/aoi/precomputed/syn_stain_82_burr_chip.png",
+   "stain_blister": "/demo/aoi/precomputed/syn_stain_82_stain_blister.png"
+  },
+  "encoding": "label: uint8 class id per pixel; heat: uint8 = round(255 x softmax probability)"
+ },
+ "ground_truth": {
+  "per_class": {
+   "background": {
+    "iou": 0.9939,
+    "gt_px": 377960,
+    "pred_px": 376181,
+    "recall": 0.9946
+   },
+   "good_metal": {
+    "iou": 0.9964,
+    "gt_px": 668503,
+    "pred_px": 670323,
+    "recall": 0.9996
+   },
+   "stain_blister": {
+    "iou": 0.9547,
+    "gt_px": 2113,
+    "pred_px": 2072,
+    "recall": 0.9673
+   }
+  },
+  "defect_any": {
+   "iou": 0.9547,
+   "note": null,
+   "gt_px": 2113,
+   "pred_px": 2072
+  },
+  "gt_defect_classes": [
+   "stain_blister"
+  ],
+  "gt_verdict": "review"
+ }
+}

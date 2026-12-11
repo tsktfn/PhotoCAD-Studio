@@ -1,0 +1,44 @@
+{
+  "schema": "photocad_studio.model_meta/1",
+  "key": "v24",
+  "source_step": "/demo/v24/v24_straight_tab.stp",
+  "source_step_sha256": "a1e661df9afa3aff23e2a9881c84d7400c9e08b837b59a000f38907080a53fdd",
+  "tessellator": "OCP BRepMesh_IncrementalMesh (CPU)",
+  "linear_deflection_mm": 0.004,
+  "angular_deflection_rad": 0.15,
+  "solids": 1,
+  "brep_faces": 122,
+  "triangles": 26548,
+  "vertices": 16083,
+  "edge_segments_sharp": 102,
+  "edge_segments_tangent": 2589,
+  "bbox_step_mm": [
+    -3.46631,
+    -0.0,
+    -0.0,
+    3.46631,
+    17.1,
+    0.9
+  ],
+  "size_mm": {
+    "x": 6.9326,
+    "y": 17.1,
+    "z": 0.9
+  },
+  "volume_mm3": 62.5687,
+  "surface_area_mm2": 199.4253,
+  "gl_axes": "glTF (x, y, z) = STEP (x, z, -y) - centre; units mm",
+  "centre_step_mm": [
+    -0.0,
+    8.55,
+    0.45
+  ],
+  "files": {
+    "glb": {
+      "path": "/demo/v24/v24_straight_tab.glb",
+      "bytes": 771164,
+      "sha256": "68018939d545e37e24b168b362c33b306dce0e96d69b3365846c7d43b2226105"
+    }
+  },
+  "elapsed_s": 0.6
+}

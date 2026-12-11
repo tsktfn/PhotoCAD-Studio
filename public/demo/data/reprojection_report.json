@@ -1,0 +1,797 @@
+{
+ "schema": "reprojection_report/1",
+ "inputs": {
+  "step": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\creo_build\\ykk_u50_v2-creo12_4\\deliver\\ykk_u50_v2-creo12_4.stp",
+  "evidence_dir": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart"
+ },
+ "conventions": {
+  "board": "ChArUco board frame, z = 0 on the printed sheet; part back face (STEP Z = 0) on the sheet",
+  "height_to_board_z": "board z = z_sign_to_cam * part Z (camera side), as backproject_uv_to_board_z",
+  "front_frame": {
+   "view_id": "v2_front_bare",
+   "origin_tail_mm": [
+    144.672966,
+    248.134242
+   ],
+   "u_ax": [
+    0.999668,
+    -0.02576
+   ],
+   "v_ax": [
+    0.02576,
+    0.999668
+   ],
+   "z_sil_mm": 0.9228
+  },
+  "front_frame_fit_height_mm": 0.9228,
+  "solid_parting_height_mm": 1.125,
+  "frame_parallax_mid_part_mm": 0.02265,
+  "placement": {
+   "placement": "rigid",
+   "det": 1.0,
+   "x_axis_board": [
+    0.02576,
+    0.999668
+   ],
+   "y_axis_board": [
+    0.999668,
+    -0.02576
+   ],
+   "z_board_sign": -1.0,
+   "origin_board_mm": [
+    144.672966,
+    248.134242,
+    0.0
+   ],
+   "pipeline_mapping_is_mirror": true
+  },
+  "other_placement": {
+   "placement": "pipeline",
+   "det": -1.0,
+   "x_axis_board": [
+    -0.02576,
+    -0.999668
+   ],
+   "y_axis_board": [
+    0.999668,
+    -0.02576
+   ],
+   "z_board_sign": -1.0,
+   "origin_board_mm": [
+    144.672966,
+    248.134242,
+    0.0
+   ],
+   "pipeline_mapping_is_mirror": true
+  }
+ },
+ "solid": {
+  "bbox": [
+   -3.999999999995,
+   0.0,
+   -1e-07,
+   3.999999999995,
+   21.600000100000006,
+   2.2500001
+  ],
+  "length_mm": 21.600000100000006,
+  "z_top": 2.2500001,
+  "z_bottom": -1e-07,
+  "near_rule": {
+   "max_draft_deg": 15.0,
+   "round_mm": 0.2
+  },
+  "edge_counts": {
+   "top": 36,
+   "bottom": 36,
+   "parting": 3,
+   "hole": 258,
+   "outline": 300,
+   "feature": 750
+  },
+  "loops": {
+   "outer_area_mm2": 152.68173547541593,
+   "holes": [
+    24.601547799286493,
+    21.275844704460646
+   ]
+  },
+  "triangles": 39056,
+  "mesh_deflection_mm": 0.004
+ },
+ "views": [
+  {
+   "view_id": "v2_front_bare",
+   "role": "front",
+   "photo": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart\\work\\photos\\v2_front_bare.jpg",
+   "mask": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart\\work\\seg\\v2_front_bare_pull.png",
+   "tilt_deg": 6.17,
+   "image_wh": [
+    2336,
+    3504
+   ],
+   "direct": {
+    "mask_cuts": [],
+    "outline_points_beyond_mask_cut": 0,
+    "outline_model_to_photo": {
+     "n": 6716,
+     "median_px": 2.0,
+     "p90_px": 6.0,
+     "max_px": 26.163,
+     "median_mm": 0.0301,
+     "p90_mm": 0.0895,
+     "max_mm": 0.3948,
+     "max_at_uv_px": [
+      1142.0,
+      1211.5
+     ],
+     "median_signed_mm": -0.0106
+    },
+    "outline_photo_to_model": {
+     "n": 6812,
+     "median_px": 2.0,
+     "p90_px": 5.831,
+     "max_px": 20.988,
+     "median_mm": 0.0301,
+     "p90_mm": 0.0882,
+     "max_mm": 0.3168,
+     "max_at_uv_px": [
+      1123.5,
+      1230.0
+     ]
+    },
+    "photo_edge_points_far_from_model": 0,
+    "px_per_mm_median": 66.646,
+    "per_class": {
+     "top": {
+      "n": 0,
+      "visible_samples": 2768,
+      "on_outline_samples": 0,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "bottom": {
+      "n": 0
+     },
+     "parting": {
+      "n": 3444,
+      "median_px": 1.505,
+      "p90_px": 5.244,
+      "max_px": 26.125,
+      "median_mm": 0.0226,
+      "p90_mm": 0.0792,
+      "max_mm": 0.3943,
+      "max_at_uv_px": [
+       1141.7,
+       1211.3
+      ],
+      "max_at_part_mm": [
+       -2.447,
+       1.521,
+       1.125
+      ],
+      "median_signed_mm": -0.0091,
+      "visible_samples": 4232,
+      "on_outline_samples": 3444,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "hole": {
+      "n": 2763,
+      "median_px": 3.491,
+      "p90_px": 8.415,
+      "max_px": 27.16,
+      "median_mm": 0.0527,
+      "p90_mm": 0.1265,
+      "max_mm": 0.412,
+      "max_at_uv_px": [
+       1143.2,
+       1211.3
+      ],
+      "max_at_part_mm": [
+       -2.415,
+       1.427,
+       0.397
+      ],
+      "median_signed_mm": -0.0303,
+      "visible_samples": 7195,
+      "on_outline_samples": 2763,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "outline": {
+      "n": 3164,
+      "median_px": 1.351,
+      "p90_px": 4.147,
+      "max_px": 11.583,
+      "median_mm": 0.0202,
+      "p90_mm": 0.0623,
+      "max_mm": 0.1748,
+      "max_at_uv_px": [
+       1221.4,
+       1157.3
+      ],
+      "max_at_part_mm": [
+       -3.63,
+       0.69,
+       1.125
+      ],
+      "median_signed_mm": -0.0066,
+      "visible_samples": 6781,
+      "on_outline_samples": 3164,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "feature": {
+      "n": 128,
+      "median_px": 8.114,
+      "p90_px": 18.023,
+      "max_px": 26.43,
+      "median_mm": 0.1235,
+      "p90_mm": 0.2738,
+      "max_mm": 0.4014,
+      "max_at_uv_px": [
+       1142.8,
+       1211.9
+      ],
+      "max_at_part_mm": [
+       -2.397,
+       1.415,
+       0.238
+      ],
+      "median_signed_mm": -0.1235,
+      "visible_samples": 13730,
+      "on_outline_samples": 128,
+      "on_outline_beyond_mask_cut": 0
+     }
+    },
+    "ends": {
+     "tail": {
+      "n": 1017,
+      "median_signed_mm": 0.0218,
+      "p10_signed_mm": -0.0214,
+      "p90_signed_mm": 0.1127
+     },
+     "head": {
+      "n": 1248,
+      "median_signed_mm": -0.0481,
+      "p10_signed_mm": -0.076,
+      "p90_signed_mm": 0.0027
+     },
+     "side_x_neg": {
+      "n": 2287,
+      "median_signed_mm": -0.0107,
+      "p10_signed_mm": -0.0565,
+      "p90_signed_mm": 0.0256
+     },
+     "side_x_pos": {
+      "n": 2056,
+      "median_signed_mm": 0.0026,
+      "p10_signed_mm": -0.0187,
+      "p90_signed_mm": 0.0298
+     }
+    }
+   },
+   "frame_used": "front_frame_as_is",
+   "registration": null,
+   "other_placement_check": {
+    "outline_model_to_photo": {
+     "n": 6716,
+     "median_px": 2.0,
+     "p90_px": 6.0,
+     "max_px": 26.163,
+     "median_mm": 0.0301,
+     "p90_mm": 0.0895,
+     "max_mm": 0.3948,
+     "max_at_uv_px": [
+      1142.0,
+      1211.5
+     ],
+     "median_signed_mm": -0.0106
+    },
+    "outline_photo_to_model": {
+     "n": 6812,
+     "median_px": 2.0,
+     "p90_px": 5.831,
+     "max_px": 20.988,
+     "median_mm": 0.0301,
+     "p90_mm": 0.0882,
+     "max_mm": 0.3168,
+     "max_at_uv_px": [
+      1123.5,
+      1230.0
+     ]
+    }
+   },
+   "images": [
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\front_v2_front_bare_whole.png",
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\front_v2_front_bare_tail.png",
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\front_v2_front_bare_head.png"
+   ],
+   "edge_samples": {
+    "visible": 34706,
+    "hidden": 24234
+   }
+  },
+  {
+   "view_id": "v2_oblique_phone_sharp",
+   "role": "oblique",
+   "photo": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart\\work\\photos\\v2_oblique_phone_sharp.jpg",
+   "mask": "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\stage1_coldstart\\work\\seg\\v2_oblique_phone_sharp_pull.png",
+   "tilt_deg": 30.39,
+   "image_wh": [
+    4096,
+    3072
+   ],
+   "direct": {
+    "mask_cuts": [
+     {
+      "side": "x_min",
+      "at_px": 1622,
+      "run_px": 81
+     }
+    ],
+    "outline_points_beyond_mask_cut": 2032,
+    "outline_model_to_photo": {
+     "n": 4958,
+     "median_px": 41.437,
+     "p90_px": 105.733,
+     "max_px": 136.693,
+     "median_mm": 0.6119,
+     "p90_mm": 1.5965,
+     "max_mm": 1.9641,
+     "max_at_uv_px": [
+      2875.5,
+      1836.0
+     ],
+     "median_signed_mm": 0.3002
+    },
+    "outline_photo_to_model": {
+     "n": 4679,
+     "median_px": 35.504,
+     "p90_px": 79.0,
+     "max_px": 118.512,
+     "median_mm": 0.5237,
+     "p90_mm": 1.1577,
+     "max_mm": 1.7568,
+     "max_at_uv_px": [
+      2230.5,
+      1611.0
+     ]
+    },
+    "photo_edge_points_far_from_model": 0,
+    "px_per_mm_median": 67.818,
+    "per_class": {
+     "top": {
+      "n": 0,
+      "visible_samples": 2768,
+      "on_outline_samples": 0,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "bottom": {
+      "n": 0
+     },
+     "parting": {
+      "n": 387,
+      "median_px": 118.948,
+      "p90_px": 131.666,
+      "max_px": 136.419,
+      "median_mm": 1.7688,
+      "p90_mm": 1.8999,
+      "max_mm": 1.9606,
+      "max_at_uv_px": [
+       2875.5,
+       1834.4
+      ],
+      "max_at_part_mm": [
+       3.555,
+       21.274,
+       1.125
+      ],
+      "median_signed_mm": 1.7688,
+      "visible_samples": 2671,
+      "on_outline_samples": 387,
+      "on_outline_beyond_mask_cut": 366
+     },
+     "hole": {
+      "n": 1550,
+      "median_px": 49.901,
+      "p90_px": 81.289,
+      "max_px": 105.523,
+      "median_mm": 0.733,
+      "p90_mm": 1.1872,
+      "max_mm": 1.555,
+      "max_at_uv_px": [
+       2347.7,
+       1584.9
+      ],
+      "max_at_part_mm": [
+       -0.03,
+       14.311,
+       1.783
+      ],
+      "median_signed_mm": -0.1612,
+      "visible_samples": 6533,
+      "on_outline_samples": 1550,
+      "on_outline_beyond_mask_cut": 482
+     },
+     "outline": {
+      "n": 2435,
+      "median_px": 45.515,
+      "p90_px": 123.789,
+      "max_px": 136.419,
+      "median_mm": 0.6682,
+      "p90_mm": 1.8024,
+      "max_mm": 1.9606,
+      "max_at_uv_px": [
+       2875.5,
+       1834.4
+      ],
+      "max_at_part_mm": [
+       3.555,
+       21.274,
+       1.125
+      ],
+      "median_signed_mm": 0.6306,
+      "visible_samples": 6683,
+      "on_outline_samples": 2435,
+      "on_outline_beyond_mask_cut": 886
+     },
+     "feature": {
+      "n": 10,
+      "median_px": 8.685,
+      "p90_px": 13.416,
+      "max_px": 14.305,
+      "median_mm": 0.1316,
+      "p90_mm": 0.1941,
+      "max_mm": 0.207,
+      "max_at_uv_px": [
+       2647.6,
+       1835.7
+      ],
+      "max_at_part_mm": [
+       3.294,
+       18.277,
+       0.655
+      ],
+      "median_signed_mm": -0.0998,
+      "visible_samples": 13132,
+      "on_outline_samples": 10,
+      "on_outline_beyond_mask_cut": 139
+     }
+    },
+    "ends": {
+     "tail": {
+      "n": 0
+     },
+     "head": {
+      "n": 965,
+      "median_signed_mm": 1.7925,
+      "p10_signed_mm": 1.5375,
+      "p90_signed_mm": 1.9115
+     },
+     "side_x_neg": {
+      "n": 945,
+      "median_signed_mm": -0.3115,
+      "p10_signed_mm": -0.7142,
+      "p90_signed_mm": -0.066
+     },
+     "side_x_pos": {
+      "n": 912,
+      "median_signed_mm": 0.6263,
+      "p10_signed_mm": -1.1037,
+      "p90_signed_mm": 1.0162
+     }
+    }
+   },
+   "frame_used": "front_frame_registered_in_board_plane",
+   "registration": {
+    "rotation_deg": 2.98294,
+    "shift_board_mm": [
+     -1.67363,
+     -0.65227
+    ],
+    "shift_along_part_length_mm": -1.65627,
+    "shift_across_part_mm": -0.69517,
+    "rotation_centre_board_mm": [
+     155.4694,
+     247.856
+    ],
+    "rounds": [
+     {
+      "round": 0,
+      "delta": [
+       0.057286837325814,
+       -1.5899128602582455,
+       -0.6842600389257538
+      ],
+      "median_px": 6.172976511049306,
+      "samples": 4372
+     },
+     {
+      "round": 1,
+      "delta": [
+       0.05303732990133353,
+       -1.6746766221826954,
+       -0.6595760304968791
+      ],
+      "median_px": 3.579817495163901,
+      "samples": 3618
+     },
+     {
+      "round": 2,
+      "delta": [
+       0.05242665510921242,
+       -1.6740394341869902,
+       -0.6549138794199698
+      ],
+      "median_px": 3.42016739859926,
+      "samples": 3613
+     },
+     {
+      "round": 3,
+      "delta": [
+       0.05206216605403408,
+       -1.6736253427037777,
+       -0.6522745814303079
+      ],
+      "median_px": 3.355114217875979,
+      "samples": 3603
+     }
+    ],
+    "placement_after": {
+     "A": [
+      [
+       -0.02629628,
+       0.99965404,
+       0.0
+      ],
+      [
+       0.99965404,
+       0.02629628,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0
+      ]
+     ],
+     "b": [
+      142.999491,
+      246.91976,
+      0.0
+     ]
+    }
+   },
+   "direct_ok": false,
+   "direct_ok_rule": {
+    "median_mm_max": 0.05,
+    "p90_mm_max": 0.15
+   },
+   "registered": {
+    "mask_cuts": [
+     {
+      "side": "x_min",
+      "at_px": 1622,
+      "run_px": 81
+     }
+    ],
+    "outline_points_beyond_mask_cut": 2717,
+    "outline_model_to_photo": {
+     "n": 4255,
+     "median_px": 4.0,
+     "p90_px": 12.0,
+     "max_px": 24.042,
+     "median_mm": 0.0602,
+     "p90_mm": 0.172,
+     "max_mm": 0.3525,
+     "max_at_uv_px": [
+      2703.5,
+      1691.0
+     ],
+     "median_signed_mm": 0.044
+    },
+    "outline_photo_to_model": {
+     "n": 4679,
+     "median_px": 4.0,
+     "p90_px": 19.0,
+     "max_px": 78.502,
+     "median_mm": 0.0611,
+     "p90_mm": 0.2843,
+     "max_mm": 1.1911,
+     "max_at_uv_px": [
+      1644.5,
+      1381.0
+     ]
+    },
+    "photo_edge_points_far_from_model": 0,
+    "px_per_mm_median": 67.361,
+    "per_class": {
+     "top": {
+      "n": 0,
+      "visible_samples": 2768,
+      "on_outline_samples": 0,
+      "on_outline_beyond_mask_cut": 0
+     },
+     "bottom": {
+      "n": 0
+     },
+     "parting": {
+      "n": 294,
+      "median_px": 2.119,
+      "p90_px": 5.784,
+      "max_px": 8.935,
+      "median_mm": 0.0314,
+      "p90_mm": 0.0845,
+      "max_mm": 0.1333,
+      "max_at_uv_px": [
+       2223.5,
+       1537.9
+      ],
+      "max_at_part_mm": [
+       -0.671,
+       14.367,
+       1.125
+      ],
+      "median_signed_mm": -0.0271,
+      "visible_samples": 2881,
+      "on_outline_samples": 294,
+      "on_outline_beyond_mask_cut": 646
+     },
+     "hole": {
+      "n": 1008,
+      "median_px": 2.693,
+      "p90_px": 17.408,
+      "max_px": 24.628,
+      "median_mm": 0.0399,
+      "p90_mm": 0.2592,
+      "max_mm": 0.3622,
+      "max_at_uv_px": [
+       2703.8,
+       1691.9
+      ],
+      "max_at_part_mm": [
+       1.343,
+       20.97,
+       0.849
+      ],
+      "median_signed_mm": -0.012,
+      "visible_samples": 6538,
+      "on_outline_samples": 1008,
+      "on_outline_beyond_mask_cut": 884
+     },
+     "outline": {
+      "n": 2304,
+      "median_px": 3.846,
+      "p90_px": 9.967,
+      "max_px": 21.077,
+      "median_mm": 0.0573,
+      "p90_mm": 0.1448,
+      "max_mm": 0.3163,
+      "max_at_uv_px": [
+       1625.6,
+       1301.1
+      ],
+      "max_at_part_mm": [
+       -3.609,
+       6.02,
+       2.001
+      ],
+      "median_signed_mm": 0.0493,
+      "visible_samples": 6743,
+      "on_outline_samples": 2304,
+      "on_outline_beyond_mask_cut": 1144
+     },
+     "feature": {
+      "n": 10,
+      "median_px": 1.938,
+      "p90_px": 6.586,
+      "max_px": 7.377,
+      "median_mm": 0.0294,
+      "p90_mm": 0.0955,
+      "max_mm": 0.107,
+      "max_at_uv_px": [
+       2511.0,
+       1816.9
+      ],
+      "max_at_part_mm": [
+       3.294,
+       18.277,
+       0.655
+      ],
+      "median_signed_mm": 0.0294,
+      "visible_samples": 13151,
+      "on_outline_samples": 10,
+      "on_outline_beyond_mask_cut": 139
+     }
+    },
+    "ends": {
+     "tail": {
+      "n": 0
+     },
+     "head": {
+      "n": 1077,
+      "median_signed_mm": -0.0174,
+      "p10_signed_mm": -0.0818,
+      "p90_signed_mm": 0.0471
+     },
+     "side_x_neg": {
+      "n": 778,
+      "median_signed_mm": 0.0481,
+      "p10_signed_mm": 0.0182,
+      "p90_signed_mm": 0.0854
+     },
+     "side_x_pos": {
+      "n": 743,
+      "median_signed_mm": 0.1302,
+      "p10_signed_mm": 0.0685,
+      "p90_signed_mm": 0.1696
+     }
+    }
+   },
+   "other_placement_check": {
+    "outline_model_to_photo": {
+     "n": 4255,
+     "median_px": 4.0,
+     "p90_px": 12.0,
+     "max_px": 24.042,
+     "median_mm": 0.0602,
+     "p90_mm": 0.172,
+     "max_mm": 0.3525,
+     "max_at_uv_px": [
+      2703.5,
+      1691.0
+     ],
+     "median_signed_mm": 0.044
+    },
+    "outline_photo_to_model": {
+     "n": 4679,
+     "median_px": 4.0,
+     "p90_px": 19.0,
+     "max_px": 78.502,
+     "median_mm": 0.0611,
+     "p90_mm": 0.2843,
+     "max_mm": 1.1911,
+     "max_at_uv_px": [
+      1644.5,
+      1381.0
+     ]
+    }
+   },
+   "images": [
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_whole.png",
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_tail.png",
+    "E:\\DWG-2D-3D-cache\\photocad_phase0_fable\\live_creo_phase1_detox3\\acceptance_views\\reprojection\\oblique_v2_oblique_phone_sharp_head.png"
+   ],
+   "edge_samples": {
+    "visible": 32081,
+    "hidden": 26859
+   }
+  }
+ ],
+ "oblique_choice": {
+  "target_tilt_deg": 30.0,
+  "picked": "v2_oblique_phone_sharp",
+  "candidates": [
+   {
+    "id": "v2_oblique_phone_sharp",
+    "tilt_deg": 30.39,
+    "intake": "PASS"
+   },
+   {
+    "id": "v04_oblique_right",
+    "tilt_deg": 38.79,
+    "intake": "PASS"
+   },
+   {
+    "id": "v05_oblique_left",
+    "tilt_deg": 40.04,
+    "intake": "PASS"
+   },
+   {
+    "id": "v2_oblique_cam_blur",
+    "tilt_deg": null,
+    "intake": "REJECT"
+   }
+  ]
+ },
+ "seconds": 32.9,
+ "exit_code": 0
+}

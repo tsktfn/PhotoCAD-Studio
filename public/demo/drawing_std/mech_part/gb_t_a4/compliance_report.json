@@ -1,0 +1,253 @@
+{
+  "schema": "photocad.drawing-compliance/1",
+  "sheet": "mech_part",
+  "profile": "gb_t_a4",
+  "standard": "gb_t_a4",
+  "family": "GB",
+  "base_standard": "",
+  "legacy": false,
+  "declared_overrides": {},
+  "compliant": true,
+  "failed": [],
+  "summary": {
+    "PASS": 16
+  },
+  "checks": [
+    {
+      "id": "standard_declared",
+      "rule": "the sheet follows exactly one drafting standard",
+      "status": "PASS",
+      "detail": "gb_t_a4 (GB)",
+      "evidence": {}
+    },
+    {
+      "id": "projection_symbol",
+      "rule": "projection symbol shows first_angle (GB red line)",
+      "status": "PASS",
+      "detail": "drawn symbol reads first_angle, profile says first_angle",
+      "evidence": {
+        "circles": [
+          [
+            104.25,
+            15.0,
+            1.75
+          ],
+          [
+            104.25,
+            15.0,
+            3.5
+          ]
+        ],
+        "cone_left_end_h": 3.5,
+        "cone_right_end_h": 7.0,
+        "circles_side": "right",
+        "concentric": true
+      }
+    },
+    {
+      "id": "view_arrangement",
+      "rule": "each projected view sits where the projection method (symbol) puts it",
+      "status": "PASS",
+      "detail": "0 of 2 views misplaced",
+      "evidence": {
+        "views": [
+          {
+            "view": "A-A",
+            "observer": "right",
+            "expected": "left",
+            "placed": "left"
+          },
+          {
+            "view": "end",
+            "observer": "down",
+            "expected": "up",
+            "placed": "up"
+          }
+        ]
+      }
+    },
+    {
+      "id": "border_margins",
+      "rule": "border margins (left, bottom, right, top) per sheet standard",
+      "status": "PASS",
+      "detail": "drawn (25.0, 5.0, 5.0, 5.0), required (25.0, 5.0, 5.0, 5.0)",
+      "evidence": {
+        "margins_lbrt": [
+          25.0,
+          5.0,
+          5.0,
+          5.0
+        ],
+        "required": [
+          25.0,
+          5.0,
+          5.0,
+          5.0
+        ],
+        "binding": true
+      }
+    },
+    {
+      "id": "title_block",
+      "rule": "title block in the lower right corner, width <= 180 mm",
+      "status": "PASS",
+      "detail": "width 180, lower right True",
+      "evidence": {
+        "box": [
+          112.0,
+          5.0,
+          292.0,
+          61.0
+        ],
+        "layout": "gb_10609"
+      }
+    },
+    {
+      "id": "tolerance_standard",
+      "rule": "own general-tolerance standard cited; no other family's standard on the sheet",
+      "status": "PASS",
+      "detail": "",
+      "evidence": {
+        "foreign": {},
+        "own_reference": true
+      }
+    },
+    {
+      "id": "section_label",
+      "rule": "section name above the section view, format ^([A-Z])\\s*-\\s*\\1$",
+      "status": "PASS",
+      "detail": "A-A: ok",
+      "evidence": {
+        "labels": [
+          {
+            "view": "A-A",
+            "text": "A-A",
+            "label_box": [
+              158.631,
+              157.95,
+              170.49,
+              162.95
+            ],
+            "view_box": [
+              159.561,
+              95.95,
+              169.561,
+              155.95
+            ],
+            "above": true,
+            "below": false,
+            "ok": true,
+            "format_ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "view_names",
+      "rule": "view names and vocabulary of the standard's language",
+      "status": "PASS",
+      "detail": "",
+      "evidence": {}
+    },
+    {
+      "id": "text_orientation",
+      "rule": "dimension text aligned; notes and names horizontal",
+      "status": "PASS",
+      "detail": "0 dimension values and 0 notes off",
+      "evidence": {
+        "dims": [],
+        "notes": []
+      }
+    },
+    {
+      "id": "notation",
+      "rule": "quantity prefix and diameter symbol of the standard",
+      "status": "PASS",
+      "detail": "",
+      "evidence": {
+        "diameter": [
+          "Ø"
+        ]
+      }
+    },
+    {
+      "id": "hole_callout",
+      "rule": "round-hole diameters by leader: arrow on the circle, extension through the centre",
+      "status": "PASS",
+      "detail": "2 leaders, 0 linear fallbacks (space-limited)",
+      "evidence": {
+        "callouts": [
+          {
+            "dim": "front.hole0.D",
+            "form": "leader",
+            "error_mm": 0.0,
+            "ok": true
+          },
+          {
+            "dim": "front.hole1.D",
+            "form": "leader",
+            "error_mm": 0.0,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "line_widths",
+      "rule": "thick : thin = 2 : 1 from the standard's series; centre lines thin; border thick",
+      "status": "PASS",
+      "detail": "thick 0.5, thin 0.25, centre [0.25], border [0.5]",
+      "evidence": {}
+    },
+    {
+      "id": "scale",
+      "rule": "sheet and isometric scale from the standard's series",
+      "status": "PASS",
+      "detail": "sheet 1, iso 1",
+      "evidence": {}
+    },
+    {
+      "id": "text_heights",
+      "rule": "lettering heights from the standard's series",
+      "status": "PASS",
+      "detail": "",
+      "evidence": {
+        "heights": {
+          "dimension": 3.5,
+          "note": 3.5,
+          "label": 5.0
+        }
+      }
+    },
+    {
+      "id": "line_spacing",
+      "rule": "parallel lines keep a clear gap >= 0.7 mm (JIS B 0001 4 c), GB/T 4457.4)",
+      "status": "PASS",
+      "detail": "0 crowded pairs",
+      "evidence": {
+        "pairs": []
+      }
+    },
+    {
+      "id": "hard_collisions",
+      "rule": "no hard collision: text/text, line through text, view overlap, out of frame, line on line",
+      "status": "PASS",
+      "detail": "",
+      "evidence": {
+        "counts": {
+          "text_collisions": 0,
+          "text_line_hits": 0,
+          "view_overlaps": 0,
+          "out_of_frame": 0,
+          "line_overlaps": 0,
+          "views_overlapping": 0,
+          "static_text_clashes": 0,
+          "outside_border": 0,
+          "must_show_missing": 0
+        },
+        "line_crossings": 1,
+        "ext_crossings": 0
+      }
+    }
+  ]
+}

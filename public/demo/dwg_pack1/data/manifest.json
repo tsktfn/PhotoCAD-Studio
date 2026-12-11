@@ -1,0 +1,215 @@
+{
+ "schema": "photocad_studio.dwg_pack_manifest/1",
+ "generated_at": "2026-12-11T16:55:13Z",
+ "generator": "tools/prepare_dwg_pack1.py",
+ "source_note": "read-only copies of the archived SolidWorks live run (Pack 1) and the 3-pack drawing audit",
+ "sources_sha256": {
+  "qa_visuals/GD300-T-12.5_multiview.png": "ce09b10326b11b91a5f64bf7124ab22a15fba642c2a367d9cf6e3a7f3aa99132",
+  "qa_visuals/GD300-T-12.5_overlay.png": "e9c6e9814312820d9a11410e49c4586735768fd45cd3ed330e5385c69ed680d3",
+  "qa_visuals/TLJ300-01-01-01_multiview.png": "08d22588adf787e8655b8db94a961a108fba2a0833c599d92659da487aa0914e",
+  "qa_visuals/TLJ300-01-01-01_overlay.png": "66e55ebd558ef68ed9fc3bcb044dbb400d9865abf7d201dc4f0f9062e7131ad6",
+  "qa_visuals/TLJ300-01-01-02_multiview.png": "9db32a36f8980fc2b0481a34a0b45beb91c8f6728d643846b6efddf4f31b9e25",
+  "qa_visuals/TLJ300-01-01-02_overlay.png": "e457bbca2acf8436e7035b4c38b58f7afd81ea9694f8b1eb5fa48d866b51b6c9",
+  "qa_visuals/TLJ300-01-01-03_multiview.png": "d6ba69b0d9a4c25e425d878f3a2eee9f0076a629c3864240488e3223e40c5591",
+  "qa_visuals/TLJ300-01-01-03_overlay.png": "df71e228626e5f52ce908cb5362626f46846f79d9e6f824cdc4b35b05e620903",
+  "qa_visuals/TLJ300-01-01-04_multiview.png": "06382757449cf5ad569fbe7f2772540d6dc1553051eedf0a1a5035c3a73291b0",
+  "qa_visuals/TLJ300-01-01-04_overlay.png": "02b8e93da2c4d7cf9312749d6397902269bb92b5b514b60f5ff084a700fedb51",
+  "qa_visuals/TLJ300-01-01-05_multiview.png": "233d1c83d213f6a131feb3861eb4a24bfa6362f1cc25b6837eb90a2514569d92",
+  "qa_visuals/TLJ300-01-01-05_overlay.png": "faf44bc36c546ff56e7a719e5e98482260f1d5bfc4bde6f4e44d169113e1f143",
+  "qa_visuals/TLJ300-01-01-07M1_multiview.png": "98b35f7d3aab1c5057972981769bb204fc9006c40846d16802a1ee970706922c",
+  "qa_visuals/TLJ300-01-01-07M1_overlay.png": "0151131234c0bead554ff88bdc7bd9d38d33ec88d127251ab497fd8551472dff",
+  "qa_visuals/TLJ300-01-01-08-01_multiview.png": "39f8bab2a402233175eeea751fc5edaf4fd47162fdb5e7dfd5be6aaf11767e5b",
+  "qa_visuals/TLJ300-01-01-08-01_overlay.png": "2318bebf1348aec3b50baceafdbeaefebf26fb57333ae3e1e311b760f7cd80f6",
+  "qa_visuals/TLJ300-01-01-08-02_multiview.png": "9eac75199e009a234aa328bb982fbe0b44b4e013399d25832ec334071138b78b",
+  "qa_visuals/TLJ300-01-01-08-02_overlay.png": "0c8e6653ae1fa217e9b7b582d7e3eb657af8f31c330b136a24c9e25a4a79d112",
+  "work_sw2026/step/GD300-T-12.5.step": "f9ac9681d0d5371dda24c21009f2ef22b51c6e71aae69c33c0291e26bb7b19e3",
+  "work_sw2026/step/TLJ300-01-01-01.step": "315d81d062d63d49b44fcf499fc80c6178e0eb6bad5a546379970da32a622c7e",
+  "work_sw2026/step/TLJ300-01-01-02.step": "dbaf71dee70007ddca4199b1f25b8cfa19eb50233b7f1098ac9896b79e526eb5",
+  "work_sw2026/step/TLJ300-01-01-03.step": "71a9a88f1d195c6539696e87eb3ad4bd6deb45fcbcf456112e00cae1eb0e3914",
+  "work_sw2026/step/TLJ300-01-01-04.step": "e4fb2e092f70c19f43aa53fffda7bdb8345e8ee8655967d230ce8065d87b443a",
+  "work_sw2026/step/TLJ300-01-01-05.step": "5ff0f50858cbe1a86eec7081d33d9d3f5da8b4160766ff6f19f9c4e5a160c7e6",
+  "work_sw2026/step/TLJ300-01-01-07M1.step": "c51abf2199e6f49b1254d9f60aeb6367d22db601e3187f7f5ff9e6705915d11d",
+  "work_sw2026/step/TLJ300-01-01-08-01.step": "23f165a8802d42eea1ce3b64f63d0f57eb0a97e31da0761563a5697752488e5c",
+  "work_sw2026/step/TLJ300-01-01-08-02.step": "bebb920c0e6fec051184610d52bf39e8dff44b41cc58d4e1664381aa04c0c680",
+  "LIVE_RUN_REPORT.json": "30c43e7c2068bad0b4aab646e276dbbc482d39c717a1ebe007fa540d208666f3",
+  "closed_loop_verify.json": "fde5b9f070f916414b0dd9374acddf2844e11335ae935cb5a13301afa937ddb6",
+  "dashboard_summary.json": "41f2d18cd66e9dfe54d4016bc71daeb55342b01b20588dc0720a3d7e3c74bb78",
+  "tlj300-01-01_copper_scraper/audit_report.json": "45daeff4baa85e5e177623c3f670455cdf7050996ca59e3d5d7c85b4cd8f1acb",
+  "tlj300-01-01_copper_scraper/audit_ledger.json": "ed3233c194c1a86d28f20d64aaffcc3d8ac81fa134e662cf71e97aeb5906d906",
+  "tlj300-01-03_compaction_roller/audit_report.json": "dcd2a2369ea945b64174141730bd7f06204c8c6884ad1e96c5288bcd40ca51ed",
+  "tlj300-01-03_compaction_roller/audit_ledger.json": "bfdd072dc092f56fa4d98e89c0bee78467b84b67d8e1ec9c5c8f9eb0faa43597",
+  "tfx18c-00_payoff_reel/audit_report.json": "e5d15daac22fbd3576b47aa20587456ca4519a3c5f8593cce3e06782e457ce1e",
+  "tfx18c-00_payoff_reel/audit_ledger.json": "6afeaf2249d401ffec9f2d4a852b635aaec6fa67f2e379d85d1cb3ade72fa433"
+ },
+ "outputs": [
+  {
+   "path": "/demo/dwg_pack1/qa/GD300-T-12.5_multiview.png",
+   "bytes": 134347,
+   "sha256": "ce09b10326b11b91a5f64bf7124ab22a15fba642c2a367d9cf6e3a7f3aa99132"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/GD300-T-12.5_overlay.png",
+   "bytes": 107500,
+   "sha256": "e9c6e9814312820d9a11410e49c4586735768fd45cd3ed330e5385c69ed680d3"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-01_multiview.png",
+   "bytes": 190171,
+   "sha256": "08d22588adf787e8655b8db94a961a108fba2a0833c599d92659da487aa0914e"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-01_overlay.png",
+   "bytes": 139543,
+   "sha256": "66e55ebd558ef68ed9fc3bcb044dbb400d9865abf7d201dc4f0f9062e7131ad6"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-02_multiview.png",
+   "bytes": 167491,
+   "sha256": "9db32a36f8980fc2b0481a34a0b45beb91c8f6728d643846b6efddf4f31b9e25"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-02_overlay.png",
+   "bytes": 102441,
+   "sha256": "e457bbca2acf8436e7035b4c38b58f7afd81ea9694f8b1eb5fa48d866b51b6c9"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-03_multiview.png",
+   "bytes": 209965,
+   "sha256": "d6ba69b0d9a4c25e425d878f3a2eee9f0076a629c3864240488e3223e40c5591"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-03_overlay.png",
+   "bytes": 175530,
+   "sha256": "df71e228626e5f52ce908cb5362626f46846f79d9e6f824cdc4b35b05e620903"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-04_multiview.png",
+   "bytes": 198693,
+   "sha256": "06382757449cf5ad569fbe7f2772540d6dc1553051eedf0a1a5035c3a73291b0"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-04_overlay.png",
+   "bytes": 135715,
+   "sha256": "02b8e93da2c4d7cf9312749d6397902269bb92b5b514b60f5ff084a700fedb51"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-05_multiview.png",
+   "bytes": 108145,
+   "sha256": "233d1c83d213f6a131feb3861eb4a24bfa6362f1cc25b6837eb90a2514569d92"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-05_overlay.png",
+   "bytes": 64842,
+   "sha256": "faf44bc36c546ff56e7a719e5e98482260f1d5bfc4bde6f4e44d169113e1f143"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-07M1_multiview.png",
+   "bytes": 205602,
+   "sha256": "98b35f7d3aab1c5057972981769bb204fc9006c40846d16802a1ee970706922c"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-07M1_overlay.png",
+   "bytes": 67231,
+   "sha256": "0151131234c0bead554ff88bdc7bd9d38d33ec88d127251ab497fd8551472dff"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-08-01_multiview.png",
+   "bytes": 203920,
+   "sha256": "39f8bab2a402233175eeea751fc5edaf4fd47162fdb5e7dfd5be6aaf11767e5b"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-08-01_overlay.png",
+   "bytes": 165582,
+   "sha256": "2318bebf1348aec3b50baceafdbeaefebf26fb57333ae3e1e311b760f7cd80f6"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-08-02_multiview.png",
+   "bytes": 128779,
+   "sha256": "9eac75199e009a234aa328bb982fbe0b44b4e013399d25832ec334071138b78b"
+  },
+  {
+   "path": "/demo/dwg_pack1/qa/TLJ300-01-01-08-02_overlay.png",
+   "bytes": 85805,
+   "sha256": "0c8e6653ae1fa217e9b7b582d7e3eb657af8f31c330b136a24c9e25a4a79d112"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/GD300-T-12.5.glb",
+   "bytes": 118540,
+   "sha256": "f5f157331e986fd4d8a5464d5ec4e4c963c4e152868ae68f57929560e0a17fbf"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-01.glb",
+   "bytes": 150480,
+   "sha256": "9462155780ac428dcf36279f37a0c8014c4bc851ae2368c5637fe935ec8bcd5b"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-02.glb",
+   "bytes": 126756,
+   "sha256": "936faad02f67558e86b2a2f7a6b2cb491fda5e7866650aa62470ee7dd4f60bd2"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-03.glb",
+   "bytes": 394648,
+   "sha256": "dc0aea51ee52eb22d553a5c8a8aa619430d5de856637b111a7282f1f2aa7013a"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-04.glb",
+   "bytes": 369408,
+   "sha256": "f9fc5412fdb450c0bc11546a251335b4518320f655d7198c04461f17c326ea96"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-05.glb",
+   "bytes": 54208,
+   "sha256": "bc141a709f56d1a0c2087933590795835218093bb604ff5b936f4096af3c1a5b"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-07M1.glb",
+   "bytes": 158216,
+   "sha256": "1d7de63ff314b8a8f2fb065d3396a80e2e6321b54e946a083686b7dd0dab8a07"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-08-01.glb",
+   "bytes": 441160,
+   "sha256": "ffa65ce6bd4b463ba2657bb3bcc096a03393110da4ecdd3013667d3d03a09200"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/TLJ300-01-01-08-02.glb",
+   "bytes": 135544,
+   "sha256": "161ac6e6e40df66162a95a73d44b55b8298b5427017775d8e28195e345ed730c"
+  },
+  {
+   "path": "/demo/dwg_pack1/data/live_run.json",
+   "bytes": 20920,
+   "sha256": "b44316718e527448241f4678c9c4ce0842f1c41626a19d09e4b027971df3585a"
+  },
+  {
+   "path": "/demo/dwg_pack1/data/closed_loop.json",
+   "bytes": 47653,
+   "sha256": "8a066d7743d8a3e68e7321d42f9137d777ac2ca872103ec95a58e988f8cdc02d"
+  },
+  {
+   "path": "/demo/dwg_pack1/data/audit_dashboard.json",
+   "bytes": 43811,
+   "sha256": "e426192b8770fa3e89f773ae04bc41aecd0822fe2e6cb8bbc9e59bd115625dc7"
+  },
+  {
+   "path": "/demo/dwg_pack1/data/audit_packs.json",
+   "bytes": 240322,
+   "sha256": "3187c2de7d36ccde26cc2e1e113e257731403f4c9b297096465b92ebf981277f"
+  },
+  {
+   "path": "/demo/dwg_pack1/models/meta.json",
+   "bytes": 7941,
+   "sha256": "ea961b9a9ed1d124f892b3d1b844d3bfa5ee8e49e55674afd64d937b6431b853"
+  }
+ ],
+ "counts": {
+  "qa_png": 18,
+  "glb": 9,
+  "parts": 9,
+  "findings": 141,
+  "assumptions": 115
+ },
+ "bbox_matches_live_build": true,
+ "elapsed_s": 0.46
+}

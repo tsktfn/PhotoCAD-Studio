@@ -1,0 +1,1780 @@
+{
+ "schema": "photocad_studio.dwg_closed_loop/1",
+ "pack_id": "tlj300-01-01",
+ "parts": [
+  {
+   "part_id": "GD300-T-12.5",
+   "reference_views": [
+    "front",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.983174055,
+    "raw_draw_score": 0.983174055,
+    "explained_draw_score": 0.988366682,
+    "visible_recall": 0.954524784,
+    "visible_precision_raw": 0.988220755,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 4.9704e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 1.911090572,
+    "view": "front",
+    "views": {
+     "front": 0.9767,
+     "top": 1.0
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       297.845677809,
+       355.614292788,
+       301.771988752,
+       359.683497902
+      ],
+      "covered_3d_samples": 13
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       297.845677809,
+       363.457087674,
+       301.771988752,
+       367.526292788
+      ],
+      "covered_3d_samples": 13
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       300.161077809,
+       457.654951035,
+       301.161077809,
+       461.369677049
+      ],
+      "covered_3d_samples": 12
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.983235937,
+    "min_draw_score": 0.971534378,
+    "raw_draw_score": 0.983235937,
+    "explained_draw_score": 0.988366682,
+    "visible_recall": 0.954524784,
+    "visible_precision_raw": 0.988354031,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 4.9704e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 0.9715,
+     "top": 0.9949
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.9715,
+      "explained_draw_score": 0.9767,
+      "visible_recall": 0.9545,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     },
+     "top": {
+      "raw_draw_score": 0.9949,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     }
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       297.845677809,
+       355.614292788,
+       301.771988752,
+       359.683497902
+      ],
+      "covered_3d_samples": 13
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       297.845677809,
+       363.457087674,
+       301.771988752,
+       367.526292788
+      ],
+      "covered_3d_samples": 13
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       300.161077809,
+       457.654954095,
+       301.161077809,
+       461.369680331
+      ],
+      "covered_3d_samples": 12
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/GD300-T-12.5_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/GD300-T-12.5_multiview.png"
+   },
+   "overall_score": 0.983204996,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.983204996,
+   "explained_draw_score": 0.988366682,
+   "visible_recall": 0.954524784,
+   "unexplained_error_mm": 4.9704e-05,
+   "cited_assumption_ids": [
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top"
+    ],
+    "boxes": [
+     {
+      "x": 146,
+      "y": 312,
+      "w": 239,
+      "h": 135,
+      "view": "front",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 7999
+     },
+     {
+      "x": 962,
+      "y": 392,
+      "w": 240,
+      "h": 60,
+      "view": "top",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 3947
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-01",
+   "reference_views": [
+    "front",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.963729967,
+    "raw_draw_score": 0.963729967,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 1e-09,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 14.807900709,
+    "view": "front",
+    "views": {
+     "front": 1.0,
+     "top": 1.0
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       308.652768634,
+       367.296198326,
+       309.652768634,
+       406.805515097
+      ],
+      "covered_3d_samples": 156
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       294.652768634,
+       367.296198326,
+       295.652768634,
+       406.805515097
+      ],
+      "covered_3d_samples": 156
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.963729883,
+    "min_draw_score": 0.927459935,
+    "raw_draw_score": 0.963729883,
+    "explained_draw_score": 0.999999916,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 0.000967485,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 0.9275,
+     "top": 1.0
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.9275,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     },
+     "top": {
+      "raw_draw_score": 1.0,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     }
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       308.652768634,
+       367.296198326,
+       309.652768634,
+       406.805515097
+      ],
+      "covered_3d_samples": 156
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       294.652768634,
+       367.296198326,
+       295.652768634,
+       406.805515097
+      ],
+      "covered_3d_samples": 156
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-01_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-01_multiview.png"
+   },
+   "overall_score": 0.963729925,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.963729925,
+   "explained_draw_score": 0.999999958,
+   "visible_recall": 1.0,
+   "unexplained_error_mm": 0.000967485,
+   "cited_assumption_ids": [
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top"
+    ],
+    "boxes": [
+     {
+      "x": 346,
+      "y": 208,
+      "w": 341,
+      "h": 342,
+      "view": "front",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 10279
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-02",
+   "reference_views": [
+    "front",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 1.0,
+    "raw_draw_score": 1.0,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 1.6e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 2.1999e-05,
+    "view": "front",
+    "views": {
+     "front": 1.0,
+     "top": 1.0
+    },
+    "cited_assumption_ids": [],
+    "explained_deviations": []
+   },
+   "track_b": {
+    "mean_draw_score": 0.99993578,
+    "min_draw_score": 0.999871561,
+    "raw_draw_score": 0.99993578,
+    "explained_draw_score": 0.99993578,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 0.012,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 0.9999,
+     "top": 1.0
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.9999,
+      "explained_draw_score": 0.9999,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     },
+     "top": {
+      "raw_draw_score": 1.0,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     }
+    },
+    "cited_assumption_ids": [],
+    "explained_deviations": [],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-02_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-02_multiview.png"
+   },
+   "overall_score": 0.99996789,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.99996789,
+   "explained_draw_score": 0.99996789,
+   "visible_recall": 1.0,
+   "unexplained_error_mm": 0.012,
+   "cited_assumption_ids": [],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top"
+    ],
+    "boxes": [],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-03",
+   "reference_views": [
+    "front",
+    "left",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.989853022,
+    "raw_draw_score": 0.989853022,
+    "explained_draw_score": 0.992047725,
+    "visible_recall": 0.992688277,
+    "visible_precision_raw": 0.986292835,
+    "visible_precision_explained": 0.986292835,
+    "unexplained_error_mm": 3.261843258,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 15.0,
+    "view": "front",
+    "views": {
+     "front": 0.9963,
+     "top": 0.9798,
+     "left": 1.0
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       149.616294789,
+       200.516152072,
+       151.482320192,
+       205.37329493
+      ],
+      "covered_3d_samples": 16
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       149.616294789,
+       145.516152072,
+       151.482320192,
+       150.37329493
+      ],
+      "covered_3d_samples": 16
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       198.444723501,
+       143.997705214,
+       201.944723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       203.944723501,
+       143.997705214,
+       207.444723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       143.444723501,
+       143.997705214,
+       146.944723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       148.944723501,
+       143.997705214,
+       152.444723501
+      ],
+      "covered_3d_samples": 6
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.989792165,
+    "min_draw_score": 0.979812451,
+    "raw_draw_score": 0.989792165,
+    "explained_draw_score": 0.991986868,
+    "visible_recall": 0.992688277,
+    "visible_precision_raw": 0.986292835,
+    "visible_precision_explained": 0.986292835,
+    "unexplained_error_mm": 2.988,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 0.9897,
+     "top": 0.9798,
+     "left": 0.9998
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.9897,
+      "explained_draw_score": 0.9963,
+      "visible_recall": 0.9927,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     },
+     "top": {
+      "raw_draw_score": 0.9798,
+      "explained_draw_score": 0.9798,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     },
+     "left": {
+      "raw_draw_score": 0.9998,
+      "explained_draw_score": 0.9998,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     }
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       149.616294789,
+       200.516152072,
+       151.482320192,
+       205.37329493
+      ],
+      "covered_3d_samples": 16
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       149.616294789,
+       145.516152072,
+       151.482320192,
+       150.37329493
+      ],
+      "covered_3d_samples": 16
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       198.444723501,
+       143.997705214,
+       201.944723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       203.944723501,
+       143.997705214,
+       207.444723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       143.444723501,
+       143.997705214,
+       146.944723501
+      ],
+      "covered_3d_samples": 6
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "front",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       142.997705214,
+       148.944723501,
+       143.997705214,
+       152.444723501
+      ],
+      "covered_3d_samples": 6
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-03_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-03_multiview.png"
+   },
+   "overall_score": 0.989822594,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.989822594,
+   "explained_draw_score": 0.992017297,
+   "visible_recall": 0.992688277,
+   "unexplained_error_mm": 3.261843258,
+   "cited_assumption_ids": [
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 5,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top",
+     "left"
+    ],
+    "boxes": [
+     {
+      "x": 78,
+      "y": 254,
+      "w": 261,
+      "h": 84,
+      "view": "front",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 9863
+     },
+     {
+      "x": 78,
+      "y": 421,
+      "w": 261,
+      "h": 83,
+      "view": "front",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 9434
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-04",
+   "reference_views": [
+    "front",
+    "top"
+   ],
+   "hidden_reference_views": [
+    "front"
+   ],
+   "track_a": {
+    "draw_score": 0.945880814,
+    "raw_draw_score": 0.828012169,
+    "explained_draw_score": 0.945880814,
+    "visible_recall": 0.953345191,
+    "visible_precision_raw": 0.878112053,
+    "visible_precision_explained": 0.920380273,
+    "unexplained_error_mm": 2.749999999,
+    "verdict": "pass_with_explained_deviations",
+    "status": "warn",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 19.988,
+    "view": "front",
+    "views": {
+     "front": 0.9761,
+     "top": 0.9156
+    },
+    "cited_assumption_ids": [
+     "ASM-0005",
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       171.98768275,
+       384.145075853,
+       180.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       271.98768275,
+       384.145075853,
+       280.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       271.98768275,
+       264.145075853,
+       280.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       221.98768275,
+       384.145075853,
+       230.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       221.98768275,
+       264.145075853,
+       230.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       171.98768275,
+       264.145075853,
+       180.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 81
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       171.395090157,
+       466.254708508,
+       179.802497564,
+       467.995449249
+      ],
+      "covered_3d_samples": 27
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.828745424,
+    "min_draw_score": 0.740592729,
+    "raw_draw_score": 0.828745424,
+    "explained_draw_score": 0.946506774,
+    "visible_recall": 0.953345191,
+    "visible_precision_raw": 0.878133306,
+    "visible_precision_explained": 0.920760234,
+    "unexplained_error_mm": 2.736353765,
+    "verdict": "pass_with_explained_deviations",
+    "status": "warn",
+    "views": {
+     "front": 0.9761,
+     "top": 0.9169
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.7406,
+      "explained_draw_score": 0.9761,
+      "visible_recall": 0.9533,
+      "verdict": "pass_with_explained_deviations",
+      "cited_assumption_ids": [
+       "ASM-0005"
+      ]
+     },
+     "top": {
+      "raw_draw_score": 0.9169,
+      "explained_draw_score": 0.9169,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     }
+    },
+    "cited_assumption_ids": [
+     "ASM-0005",
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       171.98768275,
+       264.145075853,
+       180.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       171.98768275,
+       384.145075853,
+       180.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       221.98768275,
+       264.145075853,
+       230.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       221.98768275,
+       384.145075853,
+       230.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       271.98768275,
+       264.145075853,
+       280.237529086,
+       279.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "ASM-0005",
+      "category": "dim_override_ruling",
+      "view_name": "front",
+      "reason": "Explicit dxf.text override takes precedence over drawn geometry per mechanical drafting rules; recorded as declared_nominal alongside cad_readback geometry.",
+      "bbox_mm": [
+       271.98768275,
+       384.145075853,
+       280.237529086,
+       399.145075853
+      ],
+      "covered_3d_samples": 82
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       171.395090157,
+       466.254708508,
+       179.802497564,
+       467.995449249
+      ],
+      "covered_3d_samples": 27
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-04_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-04_multiview.png"
+   },
+   "overall_score": 0.946193794,
+   "overall_status": "warn",
+   "verdict": "pass_with_explained_deviations",
+   "raw_draw_score": 0.828378797,
+   "explained_draw_score": 0.946193794,
+   "visible_recall": 0.953345191,
+   "unexplained_error_mm": 2.749999999,
+   "cited_assumption_ids": [
+    "ASM-0005",
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top"
+    ],
+    "boxes": [
+     {
+      "x": 211,
+      "y": 146,
+      "w": 78,
+      "h": 102,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1489
+     },
+     {
+      "x": 363,
+      "y": 146,
+      "w": 78,
+      "h": 102,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1489
+     },
+     {
+      "x": 515,
+      "y": 146,
+      "w": 78,
+      "h": 102,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1489
+     },
+     {
+      "x": 211,
+      "y": 532,
+      "w": 78,
+      "h": 81,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1476
+     },
+     {
+      "x": 363,
+      "y": 532,
+      "w": 78,
+      "h": 81,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1475
+     },
+     {
+      "x": 515,
+      "y": 532,
+      "w": 78,
+      "h": 81,
+      "view": "front",
+      "assumption_ids": [
+       "ASM-0005"
+      ],
+      "orange_px": 1475
+     },
+     {
+      "x": 877,
+      "y": 363,
+      "w": 240,
+      "h": 45,
+      "view": "top",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 4065
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-05",
+   "reference_views": [
+    "front",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 1.0,
+    "raw_draw_score": 1.0,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 6e-06,
+    "verdict": "pass",
+    "status": "warn",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 6e-06,
+    "view": "front",
+    "views": {
+     "front": 1.0,
+     "top": 1.0
+    },
+    "cited_assumption_ids": [],
+    "explained_deviations": []
+   },
+   "track_b": {
+    "mean_draw_score": 1.0,
+    "min_draw_score": 1.0,
+    "raw_draw_score": 1.0,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 1.0,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 3e-06,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 1.0,
+     "top": 1.0
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 1.0,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     },
+     "top": {
+      "raw_draw_score": 1.0,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     }
+    },
+    "cited_assumption_ids": [],
+    "explained_deviations": [],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-05_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-05_multiview.png"
+   },
+   "overall_score": 1.0,
+   "overall_status": "warn",
+   "verdict": "pass",
+   "raw_draw_score": 1.0,
+   "explained_draw_score": 1.0,
+   "visible_recall": 1.0,
+   "unexplained_error_mm": 6e-06,
+   "cited_assumption_ids": [],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top"
+    ],
+    "boxes": [],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-07M1",
+   "reference_views": [
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.955485781,
+    "raw_draw_score": 0.955485781,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 0.919308357,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 1.6e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 1.5,
+    "view": "top",
+    "views": {
+     "top": 1.0
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       72.228835247,
+       244.757507945,
+       79.74124904,
+       258.521144309
+      ],
+      "covered_3d_samples": 98
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       78.496421453,
+       244.757507945,
+       86.008835247,
+       258.521144309
+      ],
+      "covered_3d_samples": 98
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.957018899,
+    "min_draw_score": 0.957018899,
+    "raw_draw_score": 0.957018899,
+    "explained_draw_score": 1.0,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 0.913813459,
+    "visible_precision_explained": 1.0,
+    "unexplained_error_mm": 1.6e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "top": 0.957
+    },
+    "view_details": {
+     "top": {
+      "raw_draw_score": 0.957,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     }
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       72.70216858,
+       244.757507945,
+       85.535501913,
+       259.121144309
+      ],
+      "covered_3d_samples": 219
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-07M1_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-07M1_multiview.png"
+   },
+   "overall_score": 0.95625234,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.95625234,
+   "explained_draw_score": 1.0,
+   "visible_recall": 1.0,
+   "unexplained_error_mm": 1.6e-05,
+   "cited_assumption_ids": [
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 3,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "top"
+    ],
+    "boxes": [
+     {
+      "x": 786,
+      "y": 145,
+      "w": 239,
+      "h": 72,
+      "view": "top",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 4095
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-08-01",
+   "reference_views": [
+    "front",
+    "left",
+    "top"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.922595404,
+    "raw_draw_score": 0.922595404,
+    "explained_draw_score": 0.922988331,
+    "visible_recall": 0.955066079,
+    "visible_precision_raw": 0.881591471,
+    "visible_precision_explained": 0.881591471,
+    "unexplained_error_mm": 9.000006,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 56.032632706,
+    "view": "front",
+    "views": {
+     "front": 0.9899,
+     "top": 0.9124,
+     "left": 0.8667
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       1692.523204532,
+       60.580381551,
+       1698.826234835,
+       66.883411854
+      ],
+      "covered_3d_samples": 17
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       1710.553507562,
+       78.610684582,
+       1714.381790391,
+       82.43896741
+      ],
+      "covered_3d_samples": 12
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2053.395142396,
+       264.944497715,
+       2054.395142396,
+       268.944497715
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2053.395142396,
+       255.944497715,
+       2054.395142396,
+       259.944497715
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2043.910527418,
+       258.515926286,
+       2045.776552822,
+       261.015926286
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2043.910527418,
+       263.873069144,
+       2045.776552822,
+       266.373069144
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2057.312610641,
+       385.069497715,
+       2058.793735866,
+       386.902831048
+      ],
+      "covered_3d_samples": 5
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2057.312610641,
+       377.986164382,
+       2058.793735866,
+       379.819497715
+      ],
+      "covered_3d_samples": 5
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.9232839,
+    "min_draw_score": 0.86769931,
+    "raw_draw_score": 0.9232839,
+    "explained_draw_score": 0.923715192,
+    "visible_recall": 0.955066079,
+    "visible_precision_raw": 0.883312883,
+    "visible_precision_explained": 0.883312883,
+    "unexplained_error_mm": 9.0,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 0.9899,
+     "top": 0.9123,
+     "left": 0.8677
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 0.9899,
+      "explained_draw_score": 0.9899,
+      "visible_recall": 0.9801,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     },
+     "top": {
+      "raw_draw_score": 0.9123,
+      "explained_draw_score": 0.9136,
+      "visible_recall": 0.9551,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     },
+     "left": {
+      "raw_draw_score": 0.8677,
+      "explained_draw_score": 0.8677,
+      "visible_recall": 0.98,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ]
+     }
+    },
+    "cited_assumption_ids": [
+     "GB-T-4459.1-simplified-drafting"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       1692.523204532,
+       60.580381551,
+       1698.826234835,
+       66.883411854
+      ],
+      "covered_3d_samples": 17
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "top",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       1710.553507562,
+       78.610684582,
+       1714.381790391,
+       82.43896741
+      ],
+      "covered_3d_samples": 12
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2053.395142396,
+       264.944497715,
+       2054.395142396,
+       268.944497715
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2053.395142396,
+       255.944497715,
+       2054.395142396,
+       259.944497715
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2043.910527418,
+       258.515926286,
+       2045.776552822,
+       261.015926286
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2043.910527418,
+       263.873069144,
+       2045.776552822,
+       266.373069144
+      ],
+      "covered_3d_samples": 8
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2057.312610641,
+       385.069497715,
+       2058.793735866,
+       386.902831048
+      ],
+      "covered_3d_samples": 5
+     },
+     {
+      "assumption_id": "GB-T-4459.1-simplified-drafting",
+      "category": "simplified_geometry_policy",
+      "view_name": "left",
+      "reason": "GB simplified geometry policy (GB-T-4459.1-simplified-drafting)",
+      "bbox_mm": [
+       2057.312610641,
+       377.986164382,
+       2058.793735866,
+       379.819497715
+      ],
+      "covered_3d_samples": 5
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-08-01_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-08-01_multiview.png"
+   },
+   "overall_score": 0.922939652,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.922939652,
+   "explained_draw_score": 0.923351761,
+   "visible_recall": 0.955066079,
+   "unexplained_error_mm": 9.000006,
+   "cited_assumption_ids": [
+    "GB-T-4459.1-simplified-drafting"
+   ],
+   "audit_ledger_records": 5,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "top",
+     "left"
+    ],
+    "boxes": [
+     {
+      "x": 624,
+      "y": 367,
+      "w": 274,
+      "h": 100,
+      "view": "top",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 7739
+     },
+     {
+      "x": 1349,
+      "y": 240,
+      "w": 240,
+      "h": 65,
+      "view": "left",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 5599
+     },
+     {
+      "x": 1325,
+      "y": 456,
+      "w": 256,
+      "h": 79,
+      "view": "left",
+      "assumption_ids": [
+       "GB-T-4459.1-simplified-drafting"
+      ],
+      "orange_px": 10286
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  },
+  {
+   "part_id": "TLJ300-01-01-08-02",
+   "reference_views": [
+    "front",
+    "left"
+   ],
+   "hidden_reference_views": [],
+   "track_a": {
+    "draw_score": 0.975093554,
+    "raw_draw_score": 0.975093554,
+    "explained_draw_score": 0.981021898,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 0.947082768,
+    "visible_precision_explained": 0.963431786,
+    "unexplained_error_mm": 1.3073e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "extents_error_mm": 0.0,
+    "max_hausdorff_mm": 6.999994,
+    "view": "front",
+    "views": {
+     "front": 1.0,
+     "left": 0.962
+    },
+    "cited_assumption_ids": [
+     "ASM-0014"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "ASM-0014",
+      "category": "omitted_feature_default",
+      "view_name": "left",
+      "reason": "Match-drilled features are modeled at nominal mating alignment in 3D CAD.",
+      "bbox_mm": [
+       355.691753633,
+       287.865654095,
+       369.441753633,
+       288.865654095
+      ],
+      "covered_3d_samples": 52
+     }
+    ]
+   },
+   "track_b": {
+    "mean_draw_score": 0.975547485,
+    "min_draw_score": 0.951094969,
+    "raw_draw_score": 0.975547485,
+    "explained_draw_score": 0.981573352,
+    "visible_recall": 1.0,
+    "visible_precision_raw": 0.948514851,
+    "visible_precision_explained": 0.964456596,
+    "unexplained_error_mm": 1.3313e-05,
+    "verdict": "pass",
+    "status": "pass",
+    "views": {
+     "front": 1.0,
+     "left": 0.9511
+    },
+    "view_details": {
+     "front": {
+      "raw_draw_score": 1.0,
+      "explained_draw_score": 1.0,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": []
+     },
+     "left": {
+      "raw_draw_score": 0.9511,
+      "explained_draw_score": 0.9631,
+      "visible_recall": 1.0,
+      "verdict": "pass",
+      "cited_assumption_ids": [
+       "ASM-0014"
+      ]
+     }
+    },
+    "cited_assumption_ids": [
+     "ASM-0014"
+    ],
+    "explained_deviations": [
+     {
+      "assumption_id": "ASM-0014",
+      "category": "omitted_feature_default",
+      "view_name": "left",
+      "reason": "Match-drilled features are modeled at nominal mating alignment in 3D CAD.",
+      "bbox_mm": [
+       355.691750633,
+       287.865654095,
+       369.441750633,
+       288.865654095
+      ],
+      "covered_3d_samples": 52
+     }
+    ],
+    "overlay_png": "/demo/dwg_pack1/qa/TLJ300-01-01-08-02_overlay.png",
+    "multiview_png": "/demo/dwg_pack1/qa/TLJ300-01-01-08-02_multiview.png"
+   },
+   "overall_score": 0.975320519,
+   "overall_status": "pass",
+   "verdict": "pass",
+   "raw_draw_score": 0.975320519,
+   "explained_draw_score": 0.981297625,
+   "visible_recall": 1.0,
+   "unexplained_error_mm": 1.3313e-05,
+   "cited_assumption_ids": [
+    "ASM-0014"
+   ],
+   "audit_ledger_records": 4,
+   "overlay_annotations": {
+    "image_w": 1620,
+    "image_h": 680,
+    "panel_order": [
+     "front",
+     "left"
+    ],
+    "boxes": [
+     {
+      "x": 1180,
+      "y": 147,
+      "w": 78,
+      "h": 43,
+      "view": "left",
+      "assumption_ids": [
+       "ASM-0014"
+      ],
+      "orange_px": 1390
+     }
+    ],
+    "method": "RGB threshold on the 'Explained ASM (Orange)' ink, 12 px dilation, connected components; panel -> view by the renderer's fixed order front, top, left"
+   }
+  }
+ ]
+}

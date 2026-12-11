@@ -1,0 +1,648 @@
+{
+  "source_run": "E:\\DWG-2D-3D-cache\\photocad_phase1_m3\\v24_smoke\\original_r2_noavg",
+  "selection": {
+    "family": "straight_rounded_tab",
+    "variant": "convex_knee:flat+flat",
+    "rms_mm": 0.03798,
+    "status": "accepted",
+    "criterion": "lowest BIC = 2 NLL + k log(n_eff) over admissible candidates; NLL: Gaussian rim residuals plus log(half width) per hidden effective sample (rim > 0.35 mm inside the outline); n_eff = arc length / 0.5 mm per view",
+    "thresholds": {
+      "accept_rms_mm": 0.12,
+      "reject_rms_mm": 0.25,
+      "hidden_depth_mm": 0.35,
+      "max_hidden_frac": 0.4,
+      "max_hidden_runs": 2,
+      "corr_len_mm": 0.5
+    },
+    "family_best": {
+      "waisted_ear_tab": {
+        "variant": null,
+        "rms_mm": null,
+        "bic": null,
+        "error": "hides the rim in 4 separate runs (> 2)"
+      },
+      "straight_rounded_tab": {
+        "variant": "convex_knee:flat+flat",
+        "rms_mm": 0.03798,
+        "bic": -166.312,
+        "hidden_frac": 0.2993,
+        "k": 8
+      }
+    },
+    "table": [
+      {
+        "family": "waisted_ear_tab",
+        "variant": "two_line_knee",
+        "k": 11,
+        "rms_mm": 0.97456,
+        "rms_all_mm": 0.97725,
+        "max_outside_mm": 2.0359,
+        "hidden_frac": 0.089,
+        "hidden_runs": 4,
+        "n_eff": 110.4,
+        "nll": 152.395,
+        "bic": 356.536,
+        "admissible": false,
+        "inadmissible_reasons": [
+          "hides the rim in 4 separate runs (> 2)"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:flat+flat",
+        "k": 5,
+        "rms_mm": 0.10431,
+        "rms_all_mm": 0.91505,
+        "max_outside_mm": 0.16594,
+        "hidden_frac": 0.3003,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -23.582,
+        "bic": -23.644,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:flat+arch",
+        "k": 6,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.04 on [0.04, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.04 on [0.04, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:flat+full_round",
+        "k": 4,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:arch+flat",
+        "k": 6,
+        "rms_mm": 0.10441,
+        "rms_all_mm": 0.91523,
+        "max_outside_mm": 0.16585,
+        "hidden_frac": 0.3003,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -23.507,
+        "bic": -18.789,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:arch+arch",
+        "k": 7,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.04 on [0.04, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.04 on [0.04, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:arch+full_round",
+        "k": 5,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:full_round+flat",
+        "k": 4,
+        "rms_mm": 0.11996,
+        "rms_all_mm": 0.91029,
+        "max_outside_mm": 0.27771,
+        "hidden_frac": 0.3003,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -12.782,
+        "bic": -6.748,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:full_round+arch",
+        "k": 5,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.04 on [0.04, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.04 on [0.04, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "single_line:full_round+full_round",
+        "k": 3,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:flat+flat",
+        "k": 8,
+        "rms_mm": 0.03798,
+        "rms_all_mm": 0.93492,
+        "max_outside_mm": 0.09154,
+        "hidden_frac": 0.2993,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -101.973,
+        "bic": -166.312,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:flat+arch",
+        "k": 9,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.03992 on [0.03992, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.03992 on [0.03992, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:flat+full_round",
+        "k": 7,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535], r_knee=786.26 on [0.22567, 786.26])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535], r_knee=786.26 on [0.22567, 786.26]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:arch+flat",
+        "k": 9,
+        "rms_mm": 0.03711,
+        "rms_all_mm": 0.93497,
+        "max_outside_mm": 0.09155,
+        "hidden_frac": 0.2993,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -103.772,
+        "bic": -165.206,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:arch+arch",
+        "k": 10,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.03992 on [0.03992, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.03992 on [0.03992, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:arch+full_round",
+        "k": 8,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535], r_knee=786.33 on [0.22567, 786.34])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535], r_knee=786.33 on [0.22567, 786.34]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:full_round+flat",
+        "k": 7,
+        "rms_mm": 0.0908,
+        "rms_all_mm": 0.93439,
+        "max_outside_mm": 0.30876,
+        "hidden_frac": 0.2993,
+        "hidden_runs": 1,
+        "n_eff": 110.4,
+        "nll": -34.545,
+        "bic": -36.161,
+        "admissible": true,
+        "inadmissible_reasons": []
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:full_round+arch",
+        "k": 8,
+        "error": "fit pinned at a search-range edge (head_k_rel=0.039917 on [0.039917, 0.96])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: head_k_rel=0.039917 on [0.039917, 0.96]"
+        ]
+      },
+      {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:full_round+full_round",
+        "k": 6,
+        "error": "fit pinned at a search-range edge (length_mm=15.535 on [14.774, 15.535], r_knee=784.81 on [0.22567, 784.82])",
+        "admissible": false,
+        "rms_mm": null,
+        "bic": null,
+        "notes": [
+          "fit ends on the edge of its search range: length_mm=15.535 on [14.774, 15.535], r_knee=784.81 on [0.22567, 784.82]"
+        ]
+      }
+    ],
+    "outer_planform": {
+      "mode": "parametric_g1_profile",
+      "outline_family": "straight_rounded_tab",
+      "length_mm": 14.9535,
+      "side_half_width_tail_mm": 2.3138,
+      "side_half_width_head_mm": 3.4294,
+      "side_profile": "convex_knee",
+      "side_slope_tail": 0.128306,
+      "side_slope_head": -0.008349,
+      "side_knee_radius_mm": 22.8281,
+      "tail_end_cap": "flat",
+      "tail_end_corner_radius_mm": 1.754,
+      "head_end_cap": "flat",
+      "head_end_corner_radius_mm": 0.3409,
+      "outline_family_selection": {
+        "family": "straight_rounded_tab",
+        "variant": "convex_knee:flat+flat",
+        "rms_mm": 0.03798,
+        "status": "accepted",
+        "criterion": "lowest BIC = 2 NLL + k log(n_eff) over admissible candidates; NLL: Gaussian rim residuals plus log(half width) per hidden effective sample (rim > 0.35 mm inside the outline); n_eff = arc length / 0.5 mm per view",
+        "thresholds": {
+          "accept_rms_mm": 0.12,
+          "reject_rms_mm": 0.25,
+          "hidden_depth_mm": 0.35,
+          "max_hidden_frac": 0.4,
+          "max_hidden_runs": 2,
+          "corr_len_mm": 0.5
+        },
+        "family_best": {
+          "waisted_ear_tab": {
+            "variant": null,
+            "rms_mm": null,
+            "bic": null,
+            "error": "hides the rim in 4 separate runs (> 2)"
+          },
+          "straight_rounded_tab": {
+            "variant": "convex_knee:flat+flat",
+            "rms_mm": 0.03798,
+            "bic": -166.312,
+            "hidden_frac": 0.2993,
+            "k": 8
+          }
+        }
+      },
+      "subpixel_fit_rms_mm": 0.038
+    },
+    "seconds": 57.9
+  },
+  "seconds_selection": 57.9,
+  "window": {
+    "loop_xy": [
+      {
+        "line": [
+          [
+            9.460967,
+            -2.007343
+          ],
+          [
+            14.273546,
+            -2.007343
+          ]
+        ]
+      },
+      {
+        "arc": [
+          [
+            14.273546,
+            -2.007343
+          ],
+          [
+            15.225996,
+            -1.612825
+          ],
+          [
+            15.620514,
+            -0.660375
+          ]
+        ]
+      },
+      {
+        "line": [
+          [
+            15.620514,
+            -0.660375
+          ],
+          [
+            15.620514,
+            0.660375
+          ]
+        ]
+      },
+      {
+        "arc": [
+          [
+            15.620514,
+            0.660375
+          ],
+          [
+            15.225996,
+            1.612825
+          ],
+          [
+            14.273546,
+            2.007343
+          ]
+        ]
+      },
+      {
+        "line": [
+          [
+            14.273546,
+            2.007343
+          ],
+          [
+            9.460967,
+            2.007343
+          ]
+        ]
+      },
+      {
+        "arc": [
+          [
+            9.460967,
+            2.007343
+          ],
+          [
+            8.508517,
+            1.612825
+          ],
+          [
+            8.113999,
+            0.660375
+          ]
+        ]
+      },
+      {
+        "line": [
+          [
+            8.113999,
+            0.660375
+          ],
+          [
+            8.113999,
+            -0.660375
+          ]
+        ]
+      },
+      {
+        "arc": [
+          [
+            8.113999,
+            -0.660375
+          ],
+          [
+            8.508517,
+            -1.612825
+          ],
+          [
+            9.460967,
+            -2.007343
+          ]
+        ]
+      }
+    ],
+    "params": {
+      "x0": 8.114,
+      "x1": 15.6205,
+      "half_height": 2.0073,
+      "corner_r": 1.347
+    },
+    "rms_mm": 0.048574141348686484,
+    "p95_mm": 0.12660099257271146,
+    "n_rim": 614,
+    "x_visible_end_mm": 15.03,
+    "side_beam_mm": 1.4762848012300887,
+    "x_close_mm": 15.620513920492035,
+    "length_3d_mm": 17.096798721722124
+  },
+  "outer_planform_visible": {
+    "mode": "parametric_g1_profile",
+    "outline_family": "straight_rounded_tab",
+    "length_mm": 14.9535,
+    "side_half_width_tail_mm": 2.3138,
+    "side_half_width_head_mm": 3.4294,
+    "side_profile": "convex_knee",
+    "side_slope_tail": 0.128306,
+    "side_slope_head": -0.008349,
+    "side_knee_radius_mm": 22.8281,
+    "tail_end_cap": "flat",
+    "tail_end_corner_radius_mm": 1.754,
+    "head_end_cap": "flat",
+    "head_end_corner_radius_mm": 0.3409,
+    "outline_family_selection": {
+      "family": "straight_rounded_tab",
+      "variant": "convex_knee:flat+flat",
+      "rms_mm": 0.03798,
+      "status": "accepted",
+      "criterion": "lowest BIC = 2 NLL + k log(n_eff) over admissible candidates; NLL: Gaussian rim residuals plus log(half width) per hidden effective sample (rim > 0.35 mm inside the outline); n_eff = arc length / 0.5 mm per view",
+      "thresholds": {
+        "accept_rms_mm": 0.12,
+        "reject_rms_mm": 0.25,
+        "hidden_depth_mm": 0.35,
+        "max_hidden_frac": 0.4,
+        "max_hidden_runs": 2,
+        "corr_len_mm": 0.5
+      },
+      "family_best": {
+        "waisted_ear_tab": {
+          "variant": null,
+          "rms_mm": null,
+          "bic": null,
+          "error": "hides the rim in 4 separate runs (> 2)"
+        },
+        "straight_rounded_tab": {
+          "variant": "convex_knee:flat+flat",
+          "rms_mm": 0.03798,
+          "bic": -166.312,
+          "hidden_frac": 0.2993,
+          "k": 8
+        }
+      }
+    },
+    "subpixel_fit_rms_mm": 0.038
+  },
+  "outer_planform_3d": {
+    "mode": "parametric_g1_profile",
+    "outline_family": "straight_rounded_tab",
+    "length_mm": 17.096799,
+    "side_half_width_tail_mm": 2.3138,
+    "side_half_width_head_mm": 3.411506,
+    "side_profile": "convex_knee",
+    "side_slope_tail": 0.128306,
+    "side_slope_head": -0.008349,
+    "side_knee_radius_mm": 22.8281,
+    "tail_end_cap": "flat",
+    "tail_end_corner_radius_mm": 1.754,
+    "head_end_cap": "flat",
+    "head_end_corner_radius_mm": 0.3409,
+    "outline_family_selection": {
+      "family": "straight_rounded_tab",
+      "variant": "convex_knee:flat+flat",
+      "rms_mm": 0.03798,
+      "status": "accepted",
+      "criterion": "lowest BIC = 2 NLL + k log(n_eff) over admissible candidates; NLL: Gaussian rim residuals plus log(half width) per hidden effective sample (rim > 0.35 mm inside the outline); n_eff = arc length / 0.5 mm per view",
+      "thresholds": {
+        "accept_rms_mm": 0.12,
+        "reject_rms_mm": 0.25,
+        "hidden_depth_mm": 0.35,
+        "max_hidden_frac": 0.4,
+        "max_hidden_runs": 2,
+        "corr_len_mm": 0.5
+      },
+      "family_best": {
+        "waisted_ear_tab": {
+          "variant": null,
+          "rms_mm": null,
+          "bic": null,
+          "error": "hides the rim in 4 separate runs (> 2)"
+        },
+        "straight_rounded_tab": {
+          "variant": "convex_knee:flat+flat",
+          "rms_mm": 0.03798,
+          "bic": -166.312,
+          "hidden_frac": 0.2993,
+          "k": 8
+        }
+      }
+    },
+    "subpixel_fit_rms_mm": 0.038,
+    "head_completion": {
+      "visible_length_mm": 14.9535,
+      "length_mm": 17.096799,
+      "basis": "slot run-on 0.4 + end bar 1.0 side beams past the last visible column"
+    }
+  },
+  "offline": {
+    "ok": true,
+    "refusal_count": 0
+  },
+  "n_ops": 9,
+  "rounds": [
+    {
+      "op": 3,
+      "radius_mm": 0.08,
+      "edges": 8,
+      "expected_edges": 8,
+      "label": "棱边倒圆_通孔_近尾端_正面"
+    },
+    {
+      "op": 4,
+      "radius_mm": 0.08,
+      "edges": 8,
+      "expected_edges": 8,
+      "label": "棱边倒圆_通孔_近尾端_背面"
+    },
+    {
+      "op": 5,
+      "radius_mm": 0.08,
+      "edges": 14,
+      "expected_edges": 14,
+      "label": "棱边倒圆_外形_正面"
+    },
+    {
+      "op": 6,
+      "radius_mm": 0.08,
+      "edges": 14,
+      "expected_edges": 14,
+      "label": "棱边倒圆_外形_背面"
+    },
+    {
+      "op": 7,
+      "radius_mm": 0.08,
+      "edges": 8,
+      "expected_edges": 8,
+      "label": "棱边倒圆_通孔_近头端_正面"
+    },
+    {
+      "op": 8,
+      "radius_mm": 0.08,
+      "edges": 8,
+      "expected_edges": 8,
+      "label": "棱边倒圆_通孔_近头端_背面"
+    }
+  ],
+  "check_replayed": {
+    "brep_valid": true,
+    "solids": 1,
+    "shells": 1,
+    "shells_closed": true,
+    "faces": 122,
+    "edges": 270,
+    "free_edges": 0,
+    "edges_not_two_faces": 0,
+    "volume_mm3": 62.56870088166552,
+    "mesh_triangles": 26552,
+    "mesh_watertight": true,
+    "mesh_euler": -2,
+    "mesh_volume_mm3": 62.56628638307644,
+    "watertight": true
+  },
+  "check_step_reloaded": {
+    "brep_valid": true,
+    "solids": 1,
+    "shells": 1,
+    "shells_closed": true,
+    "faces": 122,
+    "edges": 270,
+    "free_edges": 0,
+    "edges_not_two_faces": 0,
+    "volume_mm3": 62.56869848682166,
+    "mesh_triangles": 26548,
+    "mesh_watertight": true,
+    "mesh_euler": -2,
+    "mesh_volume_mm3": 62.566286492641815,
+    "watertight": true
+  },
+  "not_replayed": [],
+  "step": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab.stp",
+  "preview": "E:\\DWG-2D-3D-cache\\photocad_phase1_v24_family\\v24_straight_tab_3d_preview.png",
+  "assumptions": [
+    "head end hidden under the slider: outline run on along its head-side line; window slot +0.4 side beams past the last visible column, end bar 1.0 side beams",
+    "pressed block, transverse grooves and the relief logo are not part of this acceptance build"
+  ]
+}

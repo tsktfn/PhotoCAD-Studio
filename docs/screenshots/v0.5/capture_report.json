@@ -1,0 +1,146 @@
+{
+  "suite": "v05",
+  "shots": 26,
+  "exceptions": 0,
+  "console_errors": 0,
+  "log_errors": 0,
+  "console_warnings": 0,
+  "http_errors": 0,
+  "http_404": 0,
+  "failed_loads": 0,
+  "base": "http://127.0.0.1:8797/",
+  "network_problems": [],
+  "checks": {
+    "api": "API 0.5.0 · ok",
+    "sketch_engine": "PhotoCAD-Core · bricks.input_sketch_2d",
+    "svg_download": {
+      "file": "plate_90x40_D10_P56_R8_solved.svg",
+      "bytes": 5115,
+      "xml": true,
+      "closed": true,
+      "mm_units": true
+    },
+    "aoi_first": {
+      "verdict": "aoi-verdict review",
+      "note": "实时 CPU 推理 1024 × 1024 → 1024 × 1024 · v1.0 · 2b085738…8cd4fb 拖动分割线左右对比 · 悬停放大 ×4",
+      "sample": "syn_multi_10"
+    },
+    "aoi_real": {
+      "verdict": "aoi-verdict review",
+      "note": "实时 CPU 推理 1200 × 1600 → 768 × 1024 · v1.0 · 2b085738…8cd4fb 拖动分割线左右对比 · 悬停放大 ×4",
+      "sample": "real_v24_p10"
+    },
+    "aoi_good": {
+      "verdict": "aoi-verdict pass",
+      "note": "实时 CPU 推理 1024 × 1024 → 1024 × 1024 · v1.0 · 2b085738…8cd4fb 拖动分割线左右对比 · 悬停放大 ×4",
+      "sample": "syn_good_07"
+    }
+  },
+  "files": [
+    {
+      "file": "01-home-four-workflows.png",
+      "note": "light theme · four workflows in the top bar, local API 0.5.0 online"
+    },
+    {
+      "file": "02-v24-3d-family-card.png",
+      "note": "V24 straight_rounded_tab GLB in Three.js · family card: BIC RMS 0.975 → 0.038 mm, 122 faces, 0 free edges, head-end blind zone"
+    },
+    {
+      "file": "03-v24-bic-selection.png",
+      "note": "shape-family selection by BIC (waisted_ear inadmissible) + U50 regression 43 ops / 0 diff"
+    },
+    {
+      "file": "04-v24-quality-gate.png",
+      "note": "quality gate: watertight / free edges / volume, visible 14.95 of 17.10 mm, assumptions, STEP/GLB/JSON downloads"
+    },
+    {
+      "file": "05-v24-draft-heatmap.png",
+      "note": "V24 draft heat map, U50 ↔ V24 one-click switch in the library panel"
+    },
+    {
+      "file": "06-synthlab-v2-vs-sam3.png",
+      "note": "SynthLab v2 vs SAM3 on real photos: coverage 100 vs 63.57 %, background FP 0, ONNX CPU = GPU 99.99 %"
+    },
+    {
+      "file": "07-synthlab-ab-u50-oblique.png",
+      "note": "zoom: U50 oblique, SAM3 56.02 % vs v2 100 %, CAD-prior guard keeps 2 holes"
+    },
+    {
+      "file": "08-synthlab-ab-known-failure.png",
+      "note": "known failure kept visible: V24 edge-on view refused (VIEW_UNUSABLE_EDGE_ON)"
+    },
+    {
+      "file": "09-std-gb.png",
+      "note": "GB/T 4458: first-angle symbol, 25 mm binding margin, Chinese title block, GB/T 1804-m, 0 hard collisions"
+    },
+    {
+      "file": "10-std-jis.png",
+      "note": "JIS B 0001: third-angle symbol, 10 mm margins, Japanese title block, JIS B 0405-m, φ"
+    },
+    {
+      "file": "11-std-asme.png",
+      "note": "ASME Y14.5: third-angle, English title block, 2X count format, 0 hard collisions"
+    },
+    {
+      "file": "12-std-mech-asme.png",
+      "note": "same switch on the machined part (1:1), 16/16 checks PASS"
+    },
+    {
+      "file": "13-std-mech-gb-checks.png",
+      "note": "GB/T sheet of the machined part with the 16 compliance checks expanded"
+    },
+    {
+      "file": "14-sketch2d-live.png",
+      "note": "live re-solve: distorted sketch → PhotoCAD-Core input_sketch_2d → 1:1 outline, residual ~1e-13"
+    },
+    {
+      "file": "15-sketch2d-live-edited.png",
+      "note": "edited 90 × 40 · Ø10 · P56 · R8: outline, parameter table and history refresh at once"
+    },
+    {
+      "file": "16-sketch2d-live-conflict.png",
+      "note": "injected contradictory right-margin label → least-squares conflict, 4 alternatives, wrong label ranked first"
+    },
+    {
+      "file": "17-sketch2d-live-infeasible.png",
+      "note": "infeasible edit (R30 on a 40 mm plate) answered in place; the last valid solve stays"
+    },
+    {
+      "file": "18-aoi-live-multi.png",
+      "note": "AOI live CPU ONNX inference (v1.0): 4-class mask, swipe compare, verdict review, model card with SHA-256"
+    },
+    {
+      "file": "19-aoi-heat-layers.png",
+      "note": "probability heat view, stain/blister layer switched off"
+    },
+    {
+      "file": "20-aoi-real-v24.png",
+      "note": "real V24 photo (no ground truth): live inference, defect area %, component table"
+    },
+    {
+      "file": "21-aoi-good-pass.png",
+      "note": "good part: verdict pass, production-line summary card"
+    },
+    {
+      "file": "22-dwg-mode.png",
+      "note": "workflow 03 DWG/PDF → SolidWorks (see DWG_MODE_DELIVERY.md)"
+    },
+    {
+      "file": "23-dark-aoi.png",
+      "note": "dark theme · AOI"
+    },
+    {
+      "file": "24-dark-sketch2d-live-conflict.png",
+      "note": "dark theme · 2D live conflict"
+    },
+    {
+      "file": "25-dark-std-jis.png",
+      "note": "dark theme · JIS B 0001 sheet"
+    },
+    {
+      "file": "26-dark-v24-3d.png",
+      "note": "dark theme · V24 viewer"
+    }
+  ],
+  "at": "2026-12-11T17:33:37.122Z"
+}
