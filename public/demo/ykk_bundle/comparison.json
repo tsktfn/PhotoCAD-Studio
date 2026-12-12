@@ -1,0 +1,15 @@
+{
+  "zip_sha256": "08e1e7b5a7ebed8b55aa05a6086cb7893aa4f1e12bff87a9ed09938f641ebe63",
+  "spec_sha256": "a9aae7b44222edb88e38903ceb055df0eedac78701f520a6e32110e8f51a80e0",
+  "base_sources": 0,
+  "base_pyc": 179,
+  "base_modules": 115,
+  "ops": 43,
+  "refusals": 0,
+  "ops_equal_before_migration": true,
+  "ops_key_diffs": 0,
+  "complete_json_equal": true,
+  "source_sha256": "92eaf7ac4ac64b199cf2d3ae8f8e8b49b737625e8bcd7d165fff9eebada5a712",
+  "isolated_sha256": "92eaf7ac4ac64b199cf2d3ae8f8e8b49b737625e8bcd7d165fff9eebada5a712",
+  "byte_equal": true
+}

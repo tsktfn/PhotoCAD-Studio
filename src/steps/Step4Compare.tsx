@@ -6,6 +6,7 @@ import { Lightbox, type LightItem } from '../components/Lightbox';
 import { ModelViewer } from '../components/ModelViewer';
 import { Pill, Segmented, SubTabs } from '../components/ui';
 import { DATA, loadJson } from '../lib/data';
+import { ColdStartView } from './ColdStartView';
 import { SynthLabView } from './SynthLabView';
 
 type Mode = 'contour' | 'pbr' | 'live';
@@ -78,7 +79,7 @@ const GALLERY: { group: string; items: LightItem[] }[] = [
 
 const SEV_TONE: Record<string, 'bad' | 'warn' | 'info' | 'neutral'> = { P0: 'bad', P1: 'warn', P2: 'info', INFO: 'neutral' };
 
-type Sub = 'overlay' | 'synth';
+type Sub = 'overlay' | 'synth' | 'coldstart';
 
 export function Step4Compare({ ctx }: { ctx: AppCtx }) {
   const [sub, setSub] = useState<Sub>('overlay');
@@ -90,9 +91,11 @@ export function Step4Compare({ ctx }: { ctx: AppCtx }) {
       options={[
         { value: 'overlay', label: '叠图对比与四轨盲审' },
         { value: 'synth', label: 'AI 视觉分割引擎（零标注合成数据）', badge: 'v0.4' },
+        { value: 'coldstart', label: 'T1 冷启动跨件 E2E', badge: 'v0.5.1' },
       ]}
     />
   );
+  if (sub === 'coldstart') return <ColdStartView tabs={tabs} />;
   return sub === 'overlay' ? <OverlayView ctx={ctx} tabs={tabs} /> : <SynthLabView tabs={tabs} />;
 }
 

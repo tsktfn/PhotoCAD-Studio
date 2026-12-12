@@ -1,7 +1,7 @@
 {
  "schema": "photocad_studio.aoi_inspection/1",
  "mode": "live_cpu",
- "created": "2026-12-11T17:10:21Z",
+ "created": "2026-12-12T06:55:01Z",
  "source": {
   "kind": "sample",
   "sample_id": "syn_good_07",
@@ -12,9 +12,9 @@
  },
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -36,29 +36,29 @@
   "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
  },
  "timing_ms": {
-  "decode": 18.0,
-  "preprocess": 16.6,
-  "inference": 7186.7,
-  "postprocess": 582.3,
-  "total": 7843.4
+  "decode": 14.5,
+  "preprocess": 13.0,
+  "inference": 4841.7,
+  "postprocess": 317.2,
+  "total": 5212.8
  },
  "class_pixels": {
-  "background": 195962,
-  "good_metal": 852614,
+  "background": 196231,
+  "good_metal": 852345,
   "scratch": 0,
   "dent_pit": 0,
   "burr_chip": 0,
   "stain_blister": 0
  },
  "class_pct_of_image": {
-  "background": 18.6884,
-  "good_metal": 81.3116,
+  "background": 18.714,
+  "good_metal": 81.286,
   "scratch": 0.0,
   "dent_pit": 0.0,
   "burr_chip": 0.0,
   "stain_blister": 0.0
  },
- "part_px": 852614,
+ "part_px": 852345,
  "defect_px": 0,
  "defect_pct_of_part": 0.0,
  "defect_pct_by_class_of_part": {
@@ -94,16 +94,16 @@
  "ground_truth": {
   "per_class": {
    "background": {
-    "iou": 0.9991,
+    "iou": 0.9987,
     "gt_px": 196016,
-    "pred_px": 195962,
-    "recall": 0.9994
+    "pred_px": 196231,
+    "recall": 0.9999
    },
    "good_metal": {
-    "iou": 0.9998,
+    "iou": 0.9997,
     "gt_px": 852560,
-    "pred_px": 852614,
-    "recall": 0.9999
+    "pred_px": 852345,
+    "recall": 0.9997
    }
   },
   "defect_any": {

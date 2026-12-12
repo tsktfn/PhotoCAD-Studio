@@ -120,14 +120,27 @@ def _sha_file(p: Path) -> str:
 
 
 # ------------------------------------------------------------------------------------------------- registry
+def _fpr(image_level: dict[str, Any] | None) -> dict[str, Any]:
+    il = image_level or {}
+    return {"@8px": il.get("good_part_fpr@8px"), "@25px": il.get("good_part_fpr@25px"), "@64px": il.get("good_part_fpr@64px")}
+
+
 def _card_summary(card: dict[str, Any]) -> dict[str, Any]:
+    """Headline numbers of a model card. v1.0 cards carry `gate2_val*`; v1.1 cards (and later ones of that layout)
+    carry `gate2_v11.{v1_val, v1_val_good, v11_val, v11_val_good}` plus the v1.0 model re-measured on the same sets
+    (`gate2_v10_same_sets`) and the real-photo false-alarm comparison (`gate3_real_compare`). The headline values
+    are always taken on the v1 validation sets, so versions stay comparable; the v1.1 extras go to `v11`."""
     m = card.get("metrics", {})
+    if "gate2_v11" in m:
+        return _card_summary_v11(card)
     g2 = m.get("gate2_val", {})
     good = m.get("gate2_val_good_parts", {}).get("image_level", {})
     inst = m.get("gate2_val_instance", {})
     lat = card.get("inference", {}).get("latency_ms", {})
     td = card.get("training_data", {})
     return {
+        "layout": "v1.0",
+        "eval_set": "datasets/aoi_v1 val (150) + val_good (100)",
         "headline": m.get("headline"),
         "mIoU_defect4": g2.get("mIoU_defect4"), "mIoU_all6": g2.get("mIoU_all6"),
         "per_class_iou": g2.get("per_class_iou", {}),
@@ -147,6 +160,79 @@ def _card_summary(card: dict[str, Any]) -> dict[str, Any]:
         "pixel_scale": card.get("inference", {}).get("recommended_pixel_scale_mm"),
         "caveats": card.get("caveats", []),
         "license": card.get("license", {}),
+    }
+
+
+def _card_summary_v11(card: dict[str, Any]) -> dict[str, Any]:
+    m = card.get("metrics", {})
+    g = m.get("gate2_v11", {})
+    old = m.get("gate2_v10_same_sets", {})
+    v1, v1g, v11, v11g = (g.get(k, {}) for k in ("v1_val", "v1_val_good", "v11_val", "v11_val_good"))
+    lat = card.get("inference", {}).get("latency_ms", {})
+    td = card.get("training_data", {})
+    sets = td.get("datasets", {})
+    tot = lambda k: sum(int(s.get(k) or 0) for s in sets.values()) or None  # noqa: E731
+    hn, hng = m.get("hard_negatives_v11_val", {}), m.get("hard_negatives_v11_val_good", {})
+
+    def hard(group: str) -> dict[str, Any]:
+        def one(src: dict[str, Any], ver: str) -> dict[str, Any] | None:
+            r = (src.get(ver) or {}).get(group)
+            return None if r is None else {"images": r.get("images"), "image_false_alarm_rate": r.get("image_false_alarm_rate(>=25px comp)"),
+                                            "pixel_false_alarm_rate": r.get("pixel_false_alarm_rate"), "images_with_alarm": r.get("images_with_alarm")}
+        return {"val": {"v1.0": one(hn, "v1.0"), "v1.1": one(hn, "v1.1")}, "val_good": {"v1.0": one(hng, "v1.0"), "v1.1": one(hng, "v1.1")}}
+
+    g3 = m.get("gate3_real_compare", {})
+    t_old = (g3.get("totals") or {}).get("v1.0", {})
+    t_new = (g3.get("totals") or {}).get("v1.1", {})
+    c_old, c_new = t_old.get("defect_components_ge25px_total"), t_new.get("defect_components_ge25px_total")
+    return {
+        "layout": "v1.1",
+        "eval_set": "datasets/aoi_v1 val (150) + val_good (100) — same sets as v1.0",
+        "headline": m.get("headline"),
+        "mIoU_defect4": v1.get("mIoU_defect4"), "mIoU_all6": None,
+        "per_class_iou": v1.get("per_class_iou", {}),
+        "per_class_pixel_recall": {},
+        "good_part_fpr": {**_fpr(v1g.get("image_level")), "n_images": v1g.get("n_images")},
+        "good_metal_pixel_fp_rate": v1g.get("good_metal_fp_rate"),
+        "defect_image_recall": (v1.get("image_level") or {}).get("defect_image_recall"),
+        "instance_recall_mean@20": v1.get("instance_mean_class_recall@20_tol1"),
+        "instance_recall_per_class@20": {},
+        "instance_recall_per_size@20": {},
+        "latency_gpu_ms": {"bf16_1024": lat.get("bf16_1024_ms"), "fp32_1024": lat.get("fp32_1024_ms"), "device": lat.get("device")},
+        "training": {"train": tot("train"), "val": tot("val"), "val_good_eval_only": tot("val_good_eval_only"),
+                     "real_images_used": td.get("real_images_used"), "manual_annotations": td.get("manual_annotations"),
+                     "epochs": td.get("training", {}).get("epochs"), "best_epoch": td.get("training", {}).get("best_epoch"),
+                     "init": td.get("training", {}).get("init"), "per_dataset": sets},
+        "architecture": {k: card.get("architecture", {}).get(k) for k in ("name", "backbone", "head", "params_millions")},
+        "pixel_scale": card.get("inference", {}).get("recommended_pixel_scale_mm"),
+        "caveats": card.get("caveats", []),
+        "license": card.get("license", {}),
+        "supersedes": card.get("supersedes"),
+        "description": card.get("description"),
+        # v1.0 measured on exactly the same sets, as recorded in the v1.1 card (not recomputed here)
+        "compare_v10": {
+            "v1_val": {"mIoU_defect4": (old.get("v1_val") or {}).get("mIoU_defect4"), "per_class_iou": (old.get("v1_val") or {}).get("per_class_iou", {}),
+                       "defect_image_recall": ((old.get("v1_val") or {}).get("image_level") or {}).get("defect_image_recall")},
+            "v1_val_good_fpr": _fpr((old.get("v1_val_good") or {}).get("image_level")),
+            "v11_val": {"mIoU_defect4": (old.get("v11_val") or {}).get("mIoU_defect4"), "per_class_iou": (old.get("v11_val") or {}).get("per_class_iou", {})},
+            "v11_val_good_fpr": _fpr((old.get("v11_val_good") or {}).get("image_level")),
+        },
+        "v11": {
+            "v11_val": {"mIoU_defect4": v11.get("mIoU_defect4"), "per_class_iou": v11.get("per_class_iou", {}),
+                        "instance_recall_mean@20": v11.get("instance_mean_class_recall@20_tol1"),
+                        "defect_image_recall": (v11.get("image_level") or {}).get("defect_image_recall")},
+            "v11_val_good_fpr": {**_fpr(v11g.get("image_level")), "n_images": v11g.get("n_images")},
+            "hard_negatives": {k: hard(k) for k in ("all distractors", "fingers (skin+glove)", "zipper chain (tape+teeth)", "fabric sheet",
+                                                    "adhesive tape", "all good-surface features", "engraving + laser mark", "frosted")},
+        },
+        "gate3_real": {
+            "sheet": g3.get("sheet"),
+            "totals": g3.get("totals"),
+            "components_ge25px": {"v1.0": c_old, "v1.1": c_new,
+                                  "reduction_pct": round(100.0 * (c_old - c_new) / c_old, 1) if c_old and c_new is not None else None},
+            "per_photo": g3.get("per_photo", []),
+            "note": "defect-free real pull-tab photos: measures false alarms only (no recall)",
+        } if g3 else None,
     }
 
 

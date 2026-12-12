@@ -1,12 +1,24 @@
 # PhotoCAD Studio · 交付说明
 
 > 工业照片 / 示意图 / 工程图 → 参数化 3D CAD 智能建模 Web 工作台（产品级可交互演示原型）
-> 版本 **0.5.0 · 客户演示级全栈工作台** · 2026-12-12 · 目录 `E:\PhotoCAD-Studio\`
-> 演示数据：YKK U50 拉片 v0.3 客户签收版（`RELEASE_v0.3_u50_client_ready`，`DELIVERED_VERIFIED`）+ V24 直条圆头族 + Phase 2 纹理 / 出图 / 2D 求解 / 三标准出图归档 + SynthLab Gate 2/3 与 v2-vs-SAM3 实拍 A/B + SynthLab `metal_aoi_defect` 模型注册表
+> 版本 **0.5.1 · 今日实测结果接入（AOI v1.1 / Creo 12.4 实机 PDF / 三层交付验包 / T1 冷启动 E2E）** · 2026-12-12 · 目录 `E:\PhotoCAD-Studio\`
+> 演示数据：YKK U50 拉片 v0.3 客户签收版（`RELEASE_v0.3_u50_client_ready`，`DELIVERED_VERIFIED`）+ V24 直条圆头族 + Phase 2 纹理 / 出图 / 2D 求解 / 三标准出图归档 + SynthLab Gate 2/3 与 v2-vs-SAM3 实拍 A/B + SynthLab `metal_aoi_defect` 模型注册表（v1.0 / v1.1）+ Creo 12.4 实机 GB/T · JIS 出图 + YKK 三层交付包验包报告 + T1 冷启动端到端验收
 
 ---
 
-## 0. v0.5.0 新增一览
+## 0. v0.5.1 新增一览（今日实测结果接入客户演示）
+
+| # | 能力 | 位置 | 数据来源（只读） |
+|---|---|---|---|
+| 1 | **AOI 模型升级到 `metal_aoi_defect v1.1`**：注册表自动识别 v1.1（无 accepted 版本时取“最新且 ONNX SHA-256 校验通过”的版本，状态 candidate，SHA `201acb0e…7d2735`），v1.0 保留注册、标“已由 v1.1 取代 · 可回滚”。模型卡读 v1.1 新版式（`gate2_v11` / `gate2_v10_same_sets` / `gate3_real_compare`），头条数值仍在 v1 验证集上取，与 v1.0 可直接比：mIoU(4 类) **0.8147**（v1.0 0.8161）、原良品误报 @25 px **4 %**（v1.0 6 %）、实拍误报连通域 **64 → 17（−73 %）**、新难负样本良品误报 @25 px 49 % → 13 %。`tools/precompute_aoi.py` 用 v1.1 在本机 CPU 重跑 10 个预设（49.4 s），旧 v1.0 批次保留在 `precomputed_v1.0/` 做逐样本对照；灯箱新增 v1.0→v1.1 真实照去误报对比图、难负样本对比、v1.1 训练曲线 | 工作流 04 | SynthLab `model_registry/metal_aoi_defect/v1.1`、`outputs/aoi_v1_1/` |
+| 2 | **Creo 12.4 实机原生 PDF 对照**：Step 5「GB / JIS / ASME」新增出图来源切换「Python 矢量预览 ↔ Creo 12.4 实机原生 PDF」（U50 的 GB/T 与 JIS；ASME / 机加件无 Creo 实机图时该项置灰）。pdf.js 渲染原生 PDF，右栏为 Creo 会话回执：**11/11 必显尺寸**（含 **4.03 / 5.03**，图面放置 + PDF 文字双命中）、**STEP 复核最大误差 0.34 nm**、PDF 文字重叠 0、比例写入→回读、`.dtl` 17 项、JIS 字形替换 1 处如实披露；PDF / 300 DPI PNG 副本 SHA-256 = 回执 | 照片线 Step 5 | `photocad_phase2_creo_handoff` |
+| 3 | **商业三层交付验包卡**：01 闭源底座 228 文件（**179 个无源 .pyc**，明文源码 0，客户词命中 0）/ 02 客户开源层 **27 文件**（底座代码泄漏 0，私有底座导入 0）/ 03 第三方声明（24 包，**GPL/AGPL 0**）；**10/10 验包通过**；**无源隔离实跑 43 op 逐字节一致**（输出 SHA-256 与源码运行相同），10 项检查可展开 | 照片线 Step 5 交付区 | `photocad_v12_ykk_release_bundle`（verify_report / comparison） |
+| 4 | **T1 冷启动端到端**：Step 3 V24 视图新增「遮挡确认 · E2E」页签（外形族卡上也有入口），两段闭环——**真实挂衣照头端被遮挡 → 拒绝猜总长（`pending_user`，length_mm = null）→ 人工输入总长后同一回执变为已决 → 水密建模**（122 面 / 0 自由边 / STEP 体积相对差 2.6e-10 / 质量门 9/9）；3 款未见过的新拉片盲测卡（圆角矩形 RMS 4.3 µm、锥形 7.3 µm 通过；六瓣星形负对照 `OUTLINE_FAMILY_MISMATCH` 拒绝建模）。Step 4 新增子页「T1 冷启动跨件 E2E」：3 张验收大图（可缩放）+ 两段闭环 / 盲测卡 / U50 SAM3 vs SynthLab v2 两路分割对照表 | 照片线 Step 3 / Step 4 | `photocad_phase1_coldstart_e2e`（acceptance.json + 3 张图） |
+| 5 | 版本 0.5.1；`tools/prepare_v051_assets.py`（15 份只读复制 + 10 份派生，SHA-256 15/15）；新测试 `backend/test_v051.py` 24 项；截图脚本 `--suite=v051`（21 张） | — | — |
+
+---
+
+### v0.5.0 新增（沿用）
 
 | # | 能力 | 位置 | 数据来源（只读） |
 |---|---|---|---|
@@ -63,6 +75,8 @@ E:\PhotoCAD-Studio\start_studio.bat
 `node tools/capture_screenshots.mjs <url> --suite=v05` 驱动无头 Edge（`--disable-gpu --use-angle=swiftshader`，纯 CPU 渲染）走完 v0.5 新页面，
 输出到 **`docs/screenshots/v0.5/`**（浅色 22 张 + 深色 4 张）；同时记录页面异常、控制台日志、**每个 HTTP ≥ 400 响应与加载失败**，并实际点一次“下载求解 SVG”检查落盘文件，
 全部写入 `docs/screenshots/v0.5/capture_report.json`。不带 `--suite` 时仍是 v0.4 套件（`docs/screenshots/`，32 张，本次未重截）。
+
+**v0.5.1**：`--suite=v051` 走 AOI v1.1、Step 3 / 4 冷启动、Step 5 Creo 实机 PDF 切换与三层验包卡，输出到 **`docs/screenshots/v0.5.1/`**（浅色 18 张 + 深色 3 张），索引见第 7 节。v0.5 / v0.4 套件本次未重截。
 
 ### v0.5 截图索引（`docs/screenshots/v0.5/`，26 张）
 
@@ -215,13 +229,17 @@ E:\PhotoCAD-Studio\start_studio.bat
 
 ## 5. 本地后端 API
 
-`backend/server.py`（v0.5.0）：Python 标准库 `ThreadingHTTPServer`，只绑定 127.0.0.1；同时托管 `dist/`。核心接口零第三方依赖；AOI 实时推理按需导入 onnxruntime / numpy / Pillow / scipy（缺失时自动降级，见第 1 节）。
+`backend/server.py`（v0.5.1）：Python 标准库 `ThreadingHTTPServer`，只绑定 127.0.0.1；同时托管 `dist/`。核心接口零第三方依赖；AOI 实时推理按需导入 onnxruntime / numpy / Pillow / scipy（缺失时自动降级，见第 1 节）。
+
+#### v0.5.1
+
+无新增接口。`/api/health` 返回 `version: 0.5.1`；`/api/aoi/models` 的活动版本变为 v1.1，`summary` 增加 `layout / supersedes / compare_v10 / v11 / gate3_real`（v1.0 卡新增 `layout: v1.0`，其余字段不变）；`precomputed` 为 v1.1 批次。工作流 03（DWG 模式）协议未改动。
 
 #### v0.5 新增
 
 | 方法 | 路径 | 说明 / 验收 |
 |---|---|---|
-| GET | `/api/health` | 200，`version: 0.5.0`，新增 `v05`（AOI 引擎 / 版本、三标准张数、Core 状态） |
+| GET | `/api/health` | 200，`version`（v0.5.0 时为 0.5.0），新增 `v05`（AOI 引擎 / 版本、三标准张数、Core 状态） |
 | GET | `/api/aoi/models` | 200：注册表扫描结果、活动版本、引擎（CPU）状态 |
 | GET | `/api/aoi/samples` | 200：10 个预设样本（合成 7 · 实拍 3）+ 预计算结果地址 |
 | POST | `/api/aoi/inspect` | `{sample_id, mode: live\|precomputed}` 或 `{image: dataURL, name}` → 200 结果；引擎不可用时样本回退为标注过的预计算结果、上传返回 503 `aoi_engine_unavailable`；未知样本 404、非图片或 base64 损坏 400、超 16 MB 413 |
@@ -251,6 +269,8 @@ E:\PhotoCAD-Studio\start_studio.bat
 
 ## 6. 演示素材（只读复制 + 派生）
 
+**v0.5.1**：`tools/prepare_v051_assets.py`（复用 v0.5 的复制 / 复核函数与 `public/demo` 写入守卫）只读打开源文件 → 复制 → SHA-256 复核，清单写入 `public/demo/data/asset_index_v051.json`：**15 份 · 5.8 MB · 复核 15/15 一致**（`creo_live` 5 · `aoi_v11` 4 · `coldstart_e2e` 4 · `ykk_bundle` 2），另派生 10 份（网页缩略图 + `creo_live_summary.json`，后者由两份 Creo 回执汇总，并核对 PDF / PNG 副本 SHA-256 = 回执记录）。同时用 v0.5 脚本刷新 `aoi` 组（`registry_index.json` 与新增 `cards/metal_aoi_defect_v1.1.json`，59/59 一致）；`public/demo/aoi/precomputed/` 由 `tools/precompute_aoi.py` 用 v1.1 重新生成，`precomputed_v1.0/index.json` 是上一提交里 v1.0 批次索引的逐字节副本（用于对照）。
+
 **v0.5**：`tools/prepare_v05_assets.py` 只读打开源文件 → 复制进 `public/demo/` → 逐一 SHA-256 复核，清单写入 `public/demo/data/asset_index_v05.json`：
 **58 份 · 12.5 MB · 复核 58/58 一致**（`drawing_std` 26 · `aoi` 21 · `v24` 8 · `synth_bridge` 3），另派生 10 个网页缩略图 / 汇总文件；
 V24 GLB 由 `tools/convert_step_to_glb.py --sample v24`（CPU OCP）生成；AOI 批次结果由 `tools/precompute_aoi.py`（CPU ONNXRuntime）生成于 `public/demo/aoi/precomputed/`。
@@ -268,7 +288,47 @@ AOI 模型权重**不复制**：推理时直接只读打开 SynthLab 注册表�
 
 ---
 
-## 7. 验收记录（v0.5.0）
+## 7. 验收记录（v0.5.1）
+
+| 项目 | 结果 |
+|---|---|
+| `npm run build`（`tsc -b` + `vite build`） | **0 个 TS 错误、0 个打包警告**（1.84 s） |
+| 后端单元测试 `py -3 -B -m unittest discover -s backend`（`CUDA_VISIBLE_DEVICES=""`） | **Ran 80 tests · OK，0 skipped** = 契约镜像 `test_contracts_mirror` 20 + DWG 模式 `test_dwg_mode` 15（未改动）+ `test_v05_endpoints` 21（仅把期望版本改为 0.5.1）+ **v0.5.1 新增 `test_v051` 24**（版本 1 · v1.1 卡 5 · 注册表自动选 v1.1 1 · v1.1 批次 3 · 素材清单 / 只读源复核 3 · Creo 3 · 三层验包 2 · 冷启动 4 · HTTP 2） |
+| 同上，用指定的 zipper-cad 解释器 `$PY` | **Ran 80 tests · OK（skipped=3）**：该环境没有 onnxruntime，AOI 实时推理 3 项按设计跳过；其余全部通过。AOI 实时推理与 `precompute_aoi.py` 因此用本机 `py -3`（onnxruntime 1.24.1 CPU 版）运行 |
+| `py -3 -B backend/server.py --check` | `ok: true`；`v05.aoi_versions ["v1.0:ready", "v1.1:ready"]`、`aoi_engine true`、10 样本、三标准 `6/6 compliant, hard 0`；`dwg_mode` 115 确认项 / 9 零件 |
+| 无头截图 `node tools/capture_screenshots.mjs http://127.0.0.1:8797/ --suite=v051` | **21 张** → `docs/screenshots/v0.5.1/`；`capture_report.json`：**exceptions 0 · console_errors 0 · log_errors 0 · console_warnings 0 · http_errors 0 · http_404 0 · failed_loads 0** |
+| 截图中的实测（`capture_report.json` → `checks`） | API `0.5.1 · ok`；AOI 活动版本 **v1.1**，两次均为“实时 CPU 推理 · v1.1 · 201acb0e…7d2735”；模型卡条 `实拍误报连通域 64 → 17 −73%`；Creo 区 `11/11 必显尺寸 · 含 4.03 / 5.03 · 0.34 nm STEP 复核 · 0 文字重叠`；切到 ASME 时 Creo 选项 `disabled = true`；验包卡 `10/10 验包通过`；V24 闭环 `pending_user` |
+| 版式人工复核（1920×1080，浅 / 深） | 逐张查看后修正：Step 3 窄栏里盲测卡三列挤压成竖排（改为单列）、实体指标四格截断（改为两列）、冷启动大图白底与深色验收图不协调（改为深色舞台）、KPI 说明截断 |
+| 依赖 | npm / Python 依赖**均未新增** |
+| 临时进程清理 | 截图用 API（`py -3 backend/server.py --port 8797`，python PID 29784）已按 PID 关闭；无头 Edge 由脚本 `Browser.close` 关闭；8797 / 9343 无 LISTENING，无带调试口的 msedge、无 server.py 进程。截图期间 :8787 无服务在运行，未触碰任何他人进程 |
+
+#### v0.5.1 截图索引（`docs/screenshots/v0.5.1/`）
+
+| 文件 | 内容 |
+|---|---|
+| `01-aoi-v11-live.png` | 工作流 04：v1.1 自动选中并实时 CPU 推理；v1.0 卡标“已由 v1.1 取代 · 可回滚” |
+| `02-aoi-v11-card-iou.png` | v1.1 模型卡：与 v1.0 同验证集的逐类 IoU、良品误报、训练数据 |
+| `03-aoi-v11-gate3-compare.png` | v1.0 → v1.1 去误报：64 → 17（−73 %）、逐张实拍、难负样本良品误报 |
+| `04-aoi-v11-rerun.png` | Studio 本机复跑同 10 个预设：v1.0 vs v1.1 连通域 / IoU（含下降项） |
+| `05-aoi-gate3-real-compare-lightbox.png` | 灯箱：`aoi_v1_1_gate3_real_compare.jpg`（只读副本） |
+| `06-aoi-v11-real-v24.png` | 实拍 V24 p10 用 v1.1 实时推理（v1.0 批次此样本 62 个连通域） |
+| `07-v24-coldstart-loop.png` | Step 3 · V24「遮挡确认 · E2E」：pending_user → 输入总长 → 水密；外形族卡入口 |
+| `08-v24-coldstart-unseen.png` | 同页签下 3 款未见过新拉片盲测卡 |
+| `09-coldstart-e2e-v24.png` | Step 4「T1 冷启动跨件 E2E」：V24 验收大图 + 5 项 KPI |
+| `10-coldstart-e2e-v24-loop.png` | 大图下方两段闭环（01 待人工确认 → 02 已改选 · 水密） |
+| `11-coldstart-e2e-unseen.png` | 3 款新拉片盲测大图 + 卡片（2 通过 · 1 拒绝建模） |
+| `12-coldstart-e2e-u50.png` | U50 SAM3 vs SynthLab v2 两路分割 vs v0.3 参考对照表 |
+| `13-std-gb-creo-live.png` | Step 5 GB/T 4458 · Creo 12.4 实机原生 PDF + 会话回执 |
+| `14-creo-must-show-dims.png` | 11 项必显尺寸表（4.03 / 5.03 高亮）、PDF 文字检查、STEP 复核、文件 SHA-256 = 回执 |
+| `15-std-jis-creo-live.png` | JIS B 0001 · Creo 12.4 实机原生 PDF（含字形替换披露） |
+| `16-std-jis-python-vector.png` | 同一 JIS 图切回 Python 矢量预览（来源切换） |
+| `17-release-bundle-card.png` | 商业三层交付验包卡（01 / 02 / 03 + 无源隔离实跑 43 op 逐字节一致） |
+| `18-release-bundle-checks.png` | 展开 10 项验包明细 |
+| `19-dark-std-gb-creo-live.png` | 深色 · GB/T Creo 实机 PDF |
+| `20-dark-coldstart-e2e.png` | 深色 · T1 冷启动 E2E |
+| `21-dark-aoi-v11-compare.png` | 深色 · AOI v1.0 → v1.1 对比 |
+
+### v0.5.0 验收记录（沿用）
 
 | 项目 | 结果 |
 |---|---|
@@ -300,8 +360,10 @@ AOI 模型权重**不复制**：推理时直接只读打开 SynthLab 注册表�
 | 约束 | 落实 |
 |---|---|
 | 只修改 `E:\PhotoCAD-Studio\` 内文件 | 代码、依赖、构建产物、截图、素材都在本目录；临时脚本放在会话临时目录 |
-| 不写 `PhotoCAD-Core*` / `PhotoCAD-SynthLab` / `DWG-2D-3D*` | 只读打开 → 复制进 `public/demo/` → SHA-256 比对（v0.5 58/58，v0.4 23/23）；AOI 直接只读打开注册表 ONNX；Core 以 `dont_write_bytecode` 只读导入，2D 在线求解的 DXF 写在本目录 `.cache/sketch2d_live/`；`backend/`、`tools/` 无 `__pycache__` |
-| 不占用 GPU 0 | **v0.5 AOI 推理只走 CPU**：导入前清空 `CUDA_VISIBLE_DEVICES`，会话只给 `CPUExecutionProvider` 并断言，本机 onnxruntime 本身是 CPU 版；测试 `test_cpu_only` 断言之；后端测试与截图服务都以 `CUDA_VISIBLE_DEVICES=""` 运行。V24 GLB 用 CPU OCP 细分；截图用 `--disable-gpu` + SwiftShader；SynthLab A/B 与训练数值读取归档 |
+| 不写 `PhotoCAD-Core*` / `PhotoCAD-SynthLab` / `DWG-2D-3D*` | 只读打开 → 复制进 `public/demo/` → SHA-256 比对（v0.5.1 15/15，v0.5 刷新 59/59，v0.4 23/23）；AOI 直接只读打开注册表 ONNX；Core 以 `dont_write_bytecode` 只读导入，2D 在线求解的 DXF 写在本目录 `.cache/sketch2d_live/`；测试与服务均以 `-B` 运行。v0.5.1 例外 1 处：一条检查命令漏了 `-B`，留下 `backend/__pycache__/aoi.cpython-312.pyc`（已被 `.gitignore` 忽略、不在提交里；本会话的删除命令未获许可，可手动删除） |
+| 不占用 GPU 0 | **v0.5 AOI 推理只走 CPU**：导入前清空 `CUDA_VISIBLE_DEVICES`，会话只给 `CPUExecutionProvider` 并断言，本机 onnxruntime 本身是 CPU 版；测试 `test_cpu_only` 断言之；后端测试与截图服务都以 `CUDA_VISIBLE_DEVICES=""` 运行。V24 GLB 用 CPU OCP 细分；截图用 `--disable-gpu` + SwiftShader；SynthLab A/B 与训练数值读取归档。**v0.5.1**：v1.1 预设批次（`precompute_aoi.py`）、80 项测试、截图服务均为 CPU，`CUDA_VISIBLE_DEVICES=""`；`server.py --check` 显示引擎 `CPUExecutionProvider` |
+| 不改工作流 03（DWG 模式）的协议与测试 | v0.5.1 未改动 `backend/dwg_mode.py`、`backend/test_dwg_mode.py`、`src/dwgMode/**`、`DWG_MODE_DELIVERY.md`（`git status` 核对为 0 处）；`test_dwg_mode` 15/15 通过 |
+| 不 push、提交信息不带 Co-Authored-By | 只做本地提交；未执行任何 `git push` |
 | 不启动 Creo | 未启动；Creo / SolidWorks 映射只是特征序列的文字对照 |
 | 不调用云端 LLM | 未调用；无任何外部网络请求（字体本地打包） |
 | 无 GPL / AGPL 依赖 | 见第 7 节 |
@@ -317,8 +379,12 @@ AOI 模型权重**不复制**：推理时直接只读打开 SynthLab 注册表�
 - **MILP 硬约束为 0 是可行性条件**；线交叉 2 处、尺寸界线交叉 9 处属软目标，已列出而非隐藏；尺寸放置 15/17（2×R1.61、3×R0.55 为可选项被舍弃）。客户承认仍以 Creo 12.4 出图 PDF 为准。
 - **2D 冲突卡的 API 是无状态的**：只有推荐项 X01.1 有归档重解结果；改选其他候选时导出状态为 `resolve_pending`，需在 PhotoCAD-Core 重解，界面不伪造结果。
 - **工作流 03** 在 v0.4 时是预留预览；v0.5 的 DWG 模式及其边界见 `DWG_MODE_DELIVERY.md`。
-- **AOI v1.0 的 mIoU / 良品误报 / 召回都来自 SynthLab 合成验证集**（模型卡原值）。真实照片没有像素级真值：手指、布带、拉链牙等训练中没出现的物体会被大面积判为缺陷（实拍 V24 判复检、缺陷面积 30–34 % 即属此类），只能定性参考。v1.1 在注册表中尚未出现（训练中），出现并校验通过后自动启用。
-- **AOI 产线汇总是批次预计算**（同一 ONNX、本机 CPU、75.7 s / 10 张），界面标明；页面上的单张检测默认实时推理。CPU 单帧约 6 s，不是产线节拍指标。
+- **AOI v1.0 / v1.1 的 mIoU / 良品误报 / 召回都来自 SynthLab 验证集**（模型卡原值）。真实照片没有像素级真值：v1.0 会把手指、布带、拉链牙等大面积判为缺陷；v1.1 用难负样本微调后明显收敛，但实拍预设仍全部判“复检”（U50 正面 3 个连通域 / 0.10 %，V24 p10 / p12 仍 23 % / 27 %），只能定性参考。
+- **AOI 产线汇总是批次预计算**（同一 ONNX、本机 CPU；v1.1 49.4 s / 10 张，v1.0 75.7 s），界面标明；页面上的单张检测默认实时推理。CPU 单帧约 4.5–9 s，不是产线节拍指标。
+- **AOI v1.1 是 candidate，不是 accepted**：注册表没有 `latest_accepted`，按规则自动取最新且 SHA-256 校验通过的版本；v1.0 保留，可回滚。Gate 3 只量误报（5 张无缺陷实拍），不量召回；v1.1 在 v1 验证集上的缺陷图召回 93.9 %（与 v1.0 相同）、实例召回 0.814（v1.0 0.817），它减少误报而不是找到更多缺陷。Studio 同 10 个预设复跑：实拍误报连通域 105 → 26，合成样本判定与真值一致 7/7 → 7/7，但 syn_multi_10 IoU 0.677 → 0.500、syn_burr_130 0.744 → 0.652 下降，已在界面列出；失焦拉链特写、磨砂区仍是弱项。
+- **Creo 12.4 实机图是 Phase 2 交接归档**：Creo 会话在交接机器上跑（GB 33.3 s / JIS 36.5 s），Studio 没有启动 Creo，只展示 PDF / PNG 副本与回执；“0.34 nm”是签名几何与出图模型的 STEP 复核最大误差，不是测量精度。JIS 注记里的「・」因 SimHei 缺字被替换为「·」，界面如实列出。
+- **三层交付验包卡读的是验包报告**：`verify_report.json` / `comparison.json` 的只读副本；交付 zip 本身不随 Studio 分发，Studio 也没有重新验包。
+- **T1 冷启动的 V24 总长 18.0 mm 是测试覆盖值**（`decided_by = acceptance_fixture`，NOT measured），只用来证明“给出总长即可闭环”；真实交付仍需实测总长或补拍两端无遮挡的正面照。3 款新拉片来自 0.025 mm/px 受控掩膜（真值不给求解器），不是实拍；U50 B 路线（SynthLab v2）边框宽比 v0.3 宽 0.1735 mm，如实列出。
 - **三标准图纸是 Phase 2 归档产物**（排版器在 Phase 2 机器上生成），Studio 只展示与汇总，不在线重新排版。
 - **2D 在线重解的“手绘图”由系统按名义尺寸生成**（仿射失真 + 固定种子抖动），用来演示“只认标注”；Core 的冲突报告原样展示（候选数以 Core 为准）。
 - **SynthLab v2 vs SAM3 的推理在 SynthLab 机器上完成**（torch，GPU），Studio 只读取产物与指标，不加载权重。
@@ -334,17 +400,17 @@ E:\PhotoCAD-Studio\
 ├─ README.md                 说明与开发指南
 ├─ STUDIO_DELIVERY.md        本文件
 ├─ DWG_MODE_DELIVERY.md      工作流 03 DWG 模式交付说明（并行会话）
-├─ backend\                  server.py · contracts_mirror.py · v05.py · aoi.py · sketch_live.py · standards.py · dwg_mode.py · 测试 56 项
+├─ backend\                  server.py · contracts_mirror.py · v05.py · aoi.py · sketch_live.py · standards.py · dwg_mode.py · 测试 80 项
 ├─ src\
 │  ├─ App.tsx                顶栏工作流切换器 · 左栏 · 路由
-│  ├─ steps\                 Step1–5 · SynthLabView · SynthBridgeView · DrawingViews（MILP / 压测）· DrawingStandards
+│  ├─ steps\                 Step1–5 · SynthLabView · SynthBridgeView · ColdStartView · DrawingViews（MILP / 压测）· DrawingStandards · CreoLive · ReleaseBundle
 │  ├─ workflows\             Sketch2DPage · Sketch2DLive · AoiInspectPage · MechanicalPreview
 │  ├─ dwgMode\               工作流 03 DWG 模式（并行会话）
-│  ├─ components\            ModelViewer · PatternLibrary · V24Family · ConfirmationCard · CompareSlider · PanZoom · TactileConfirm · ui
+│  ├─ components\            ModelViewer · PatternLibrary · V24Family · ColdStartE2E · ConfirmationCard · CompareSlider · PanZoom · TactileConfirm · ui
 │  └─ lib\                   api · aoi · sketchLive · confirmation · models · workflows · types …
-├─ public\demo\              只读复制素材（patterns / synthlab / drawing_v2 / drawing_std / sketch2d / v24 / synth_bridge / aoi / dwg_pack1 / U50）+ 派生 GLB / 缩略图 / AOI 预计算
+├─ public\demo\              只读复制素材（patterns / synthlab / drawing_v2 / drawing_std / sketch2d / v24 / synth_bridge / aoi / dwg_pack1 / U50 / creo_live / ykk_bundle / coldstart_e2e / aoi/archive_v11）+ 派生 GLB / 缩略图 / AOI 预计算（v1.1，v1.0 对照）
 ├─ public\pdfjs\             pdf.js CMap 与标准字体（构建前自动复制）
-├─ tools\                    prepare_v04/v05_assets · precompute_aoi · convert_patterns_to_glb · convert_step_to_glb · 截图脚本（--suite=v04|v05）
-├─ docs\screenshots\         v0.4 32 张；v0.5\ 26 张；各带 capture_report.json
+├─ tools\                    prepare_v04/v05/v051_assets · precompute_aoi · convert_patterns_to_glb · convert_step_to_glb · 截图脚本（--suite=v04|v05|v051）
+├─ docs\screenshots\         v0.4 32 张；v0.5\ 26 张；v0.5.1\ 21 张；各带 capture_report.json
 └─ dist\                     构建产物（由 :8787 服务托管）
 ```

@@ -1,7 +1,7 @@
 {
  "schema": "photocad_studio.aoi_inspection/1",
  "mode": "live_cpu",
- "created": "2026-12-11T17:10:59Z",
+ "created": "2026-12-12T06:55:26Z",
  "source": {
   "kind": "sample",
   "sample_id": "syn_multi_10",
@@ -12,9 +12,9 @@
  },
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -36,91 +36,80 @@
   "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
  },
  "timing_ms": {
-  "decode": 8.3,
-  "preprocess": 30.8,
-  "inference": 7310.5,
-  "postprocess": 120.8,
-  "total": 7517.1
+  "decode": 5.6,
+  "preprocess": 18.6,
+  "inference": 4804.1,
+  "postprocess": 74.6,
+  "total": 4931.9
  },
  "class_pixels": {
-  "background": 736368,
-  "good_metal": 310996,
-  "scratch": 354,
-  "dent_pit": 438,
-  "burr_chip": 89,
-  "stain_blister": 331
+  "background": 736474,
+  "good_metal": 311332,
+  "scratch": 0,
+  "dent_pit": 463,
+  "burr_chip": 66,
+  "stain_blister": 241
  },
  "class_pct_of_image": {
-  "background": 70.2255,
-  "good_metal": 29.6589,
-  "scratch": 0.0338,
-  "dent_pit": 0.0418,
-  "burr_chip": 0.0085,
-  "stain_blister": 0.0316
+  "background": 70.2356,
+  "good_metal": 29.6909,
+  "scratch": 0.0,
+  "dent_pit": 0.0442,
+  "burr_chip": 0.0063,
+  "stain_blister": 0.023
  },
- "part_px": 312208,
- "defect_px": 1212,
- "defect_pct_of_part": 0.3882,
+ "part_px": 312102,
+ "defect_px": 770,
+ "defect_pct_of_part": 0.2467,
  "defect_pct_by_class_of_part": {
-  "scratch": 0.1134,
-  "dent_pit": 0.1403,
-  "burr_chip": 0.0285,
-  "stain_blister": 0.106
+  "scratch": 0.0,
+  "dent_pit": 0.1483,
+  "burr_chip": 0.0211,
+  "stain_blister": 0.0772
  },
  "components": [
   {
    "class": "dent_pit",
-   "area_px": 438,
+   "area_px": 463,
    "bbox": [
     240,
     790,
-    264,
-    813
+    265,
+    814
    ],
-   "mean_prob": 0.9686
-  },
-  {
-   "class": "scratch",
-   "area_px": 351,
-   "bbox": [
-    489,
-    478,
-    572,
-    505
-   ],
-   "mean_prob": 0.9068
+   "mean_prob": 0.977
   },
   {
    "class": "stain_blister",
-   "area_px": 331,
+   "area_px": 241,
    "bbox": [
     424,
-    457,
-    444,
-    484
+    459,
+    442,
+    481
    ],
-   "mean_prob": 0.9484
+   "mean_prob": 0.9312
   },
   {
    "class": "burr_chip",
-   "area_px": 89,
+   "area_px": 66,
    "bbox": [
     445,
-    212,
-    457,
+    213,
+    456,
     229
    ],
-   "mean_prob": 0.9243
+   "mean_prob": 0.9017
   }
  ],
- "components_total": 4,
+ "components_total": 3,
  "components_by_class": {
-  "scratch": 1,
+  "scratch": 0,
   "dent_pit": 1,
   "burr_chip": 1,
   "stain_blister": 1
  },
- "components_below_threshold": 1,
+ "components_below_threshold": 0,
  "verdict": {
   "state": "review",
   "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
@@ -139,47 +128,47 @@
  "ground_truth": {
   "per_class": {
    "background": {
-    "iou": 0.9984,
+    "iou": 0.9985,
     "gt_px": 737240,
-    "pred_px": 736368,
-    "recall": 0.9986
+    "pred_px": 736474,
+    "recall": 0.9987
    },
    "good_metal": {
-    "iou": 0.9948,
+    "iou": 0.9943,
     "gt_px": 310056,
-    "pred_px": 310996,
-    "recall": 0.9989
+    "pred_px": 311332,
+    "recall": 0.9992
    },
    "scratch": {
-    "iou": 0.5224,
+    "iou": 0.0,
     "gt_px": 529,
-    "pred_px": 354,
-    "recall": 0.5728
+    "pred_px": 0,
+    "recall": 0.0
    },
    "dent_pit": {
-    "iou": 0.8333,
+    "iou": 0.8583,
     "gt_px": 442,
-    "pred_px": 438,
-    "recall": 0.905
+    "pred_px": 463,
+    "recall": 0.9457
    },
    "burr_chip": {
-    "iou": 0.4889,
+    "iou": 0.5634,
     "gt_px": 45,
-    "pred_px": 89,
-    "recall": 0.9778
+    "pred_px": 66,
+    "recall": 0.8889
    },
    "stain_blister": {
-    "iou": 0.7708,
+    "iou": 0.8036,
     "gt_px": 264,
-    "pred_px": 331,
-    "recall": 0.9811
+    "pred_px": 241,
+    "recall": 0.8523
    }
   },
   "defect_any": {
-   "iou": 0.677,
+   "iou": 0.4996,
    "note": null,
    "gt_px": 1280,
-   "pred_px": 1212
+   "pred_px": 770
   },
   "gt_defect_classes": [
    "scratch",

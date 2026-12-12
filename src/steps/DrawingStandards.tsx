@@ -8,6 +8,7 @@ import { VectorSheet } from '../components/PanZoom';
 import { KV, Segmented } from '../components/ui';
 import { call } from '../lib/api';
 import { loadJson } from '../lib/data';
+import { CREO_STDS, CreoLivePanel, CreoLiveStage, KEY_DIMS, creoSheetFor, nm, type CreoLiveDoc, type StdSource } from './CreoLive';
 
 export type StdKey = 'gb_t_a4' | 'jis_b0001_a4' | 'asme_y14_5_a4';
 export type StdPart = 'u50' | 'mech_part';
@@ -128,15 +129,35 @@ export function complianceCount(s: StdSheet) {
   return { pass: s.compliance.summary.PASS ?? 0, applicable, na: na.length, naIds: na.map((c) => c.id) };
 }
 
-export function StdSheetView({ doc, part, std, onStd, onPart }: { doc: StdDoc | null; part: StdPart; std: StdKey; onStd: (s: StdKey) => void; onPart: (p: StdPart) => void }) {
+export function StdSheetView({
+  doc, part, std, onStd, onPart, src = 'vector', onSrc, creo = null,
+}: {
+  doc: StdDoc | null; part: StdPart; std: StdKey; onStd: (s: StdKey) => void; onPart: (p: StdPart) => void;
+  src?: StdSource; onSrc?: (s: StdSource) => void; creo?: CreoLiveDoc | null;
+}) {
   const P = doc?.parts.find((p) => p.part === part);
   const S = P?.sheets.find((s) => s.standard === std);
+  // Creo 12.4 was run for the U50 GB/T and JIS sheets only; everywhere else the switch stays on the vector preview
+  const C = part === 'u50' ? creoSheetFor(creo, std) : null;
+  const showCreo = src === 'creo' && !!C;
+  const creoTitle = C ? '' : part !== 'u50' ? 'Creo 实机出图只做了 U50 拉片' : !CREO_STDS.includes(std) ? 'Creo 实机出图只做了 GB/T 与 JIS（ASME 为 Python 矢量预览）' : '读取 creo_live_summary.json…';
   const hardTotal = S ? Object.entries(S.hard).filter(([k]) => k !== 'hard_violations').reduce((a, [, v]) => a + v, 0) : null;
   const cc = S ? complianceCount(S) : null;
   return (
     <div className="milp std">
       <div className="milp-bar std-bar">
         <div className="std-switch" data-testid="std-switch">
+          {onSrc ? (
+            <Segmented<StdSource>
+              ariaLabel="出图来源"
+              value={showCreo ? 'creo' : 'vector'}
+              onChange={onSrc}
+              options={[
+                { value: 'vector', label: 'Python 矢量预览', title: 'Phase 2 自研排版器 SVG（任意倍率无损）' },
+                { value: 'creo', label: (<><Icon name="check" size={12} />Creo 12.4 实机原生 PDF</>), title: creoTitle || 'PTC Creo 12.4 会话直接导出的承认图 PDF', disabled: !C },
+              ]}
+            />
+          ) : null}
           <Segmented<StdKey>
             ariaLabel="制图标准"
             value={std}
@@ -154,6 +175,22 @@ export function StdSheetView({ doc, part, std, onStd, onPart }: { doc: StdDoc | 
             ]}
           />
         </div>
+        {showCreo && C ? (
+          <div className="milp-zero" data-testid="creo-zero">
+            <span className={`zero ${C.must_show.hits === C.must_show.total ? 'ok' : ''}`} title={C.must_show.dims.map((d) => d.text).join(' · ')}>
+              <b className="mono">
+                {C.must_show.hits}/{C.must_show.total}
+              </b>{' '}
+              必显尺寸 · 含 {KEY_DIMS.filter((k) => C.must_show.dims.some((d) => d.text === k)).join(' / ')}
+            </span>
+            <span className="zero ok" title={C.geometry_check.method}>
+              <b className="mono">{nm(C)}</b> STEP 复核
+            </span>
+            <span className={`zero ${C.pdf_check.text_overlaps === 0 ? 'ok' : ''}`}>
+              <b className="mono">{C.pdf_check.text_overlaps}</b> 文字重叠
+            </span>
+          </div>
+        ) : (
         <div className="milp-zero">
           <span className={`zero ${hardTotal === 0 ? 'ok' : ''}`}>
             <b className="mono">{hardTotal ?? '—'}</b> 硬碰撞
@@ -165,9 +202,12 @@ export function StdSheetView({ doc, part, std, onStd, onPart }: { doc: StdDoc | 
             <b className="mono">{S ? S.dims.must_show : '—'}</b> 必显尺寸
           </span>
         </div>
+        )}
       </div>
       <div className="milp-stage">
-        {S ? (
+        {showCreo && C ? (
+          <CreoLiveStage sheet={C} />
+        ) : S ? (
           <VectorSheet
             key={S.svg}
             url={S.svg}
@@ -191,10 +231,13 @@ export function StdSheetView({ doc, part, std, onStd, onPart }: { doc: StdDoc | 
   );
 }
 
-export function StdPanel({ doc, src, part, std, onStd }: { doc: StdDoc | null; src: 'api' | 'static' | null; part: StdPart; std: StdKey; onStd: (s: StdKey) => void }) {
+export function StdPanel({
+  doc, src, part, std, onStd, sheetSrc = 'vector', creo = null,
+}: { doc: StdDoc | null; src: 'api' | 'static' | null; part: StdPart; std: StdKey; onStd: (s: StdKey) => void; sheetSrc?: StdSource; creo?: CreoLiveDoc | null }) {
   const [lb, setLb] = useState<number | null>(null);
   const [openChecks, setOpenChecks] = useState(false);
   const P = doc?.parts.find((p) => p.part === part);
+  const C = sheetSrc === 'creo' && part === 'u50' ? creoSheetFor(creo, std) : null;
   if (!doc || !P) return <div className="t-dim small">读取 standards_summary…</div>;
   const sheets = doc.standards.map((k) => P.sheets.find((s) => s.standard === k)!).filter(Boolean);
   const S = P.sheets.find((s) => s.standard === std)!;
@@ -224,6 +267,7 @@ export function StdPanel({ doc, src, part, std, onStd }: { doc: StdDoc | null; s
     .map((p) => ({ src: p.comparison_png!, thumb: p.comparison_web ?? p.comparison_png!, title: `${p.label} · GB / JIS / ASME 三图对照`, caption: `${p.part}_gb_vs_jis_vs_asme.png（只读副本）` }));
   return (
     <>
+      {C && creo ? <CreoLivePanel doc={creo} sheet={C} /> : null}
       <section className="panel std-panel">
         <header className="panel-h">
           <h3>三标准对照 · {part === 'u50' ? 'U50 拉片' : '机加件'}</h3>

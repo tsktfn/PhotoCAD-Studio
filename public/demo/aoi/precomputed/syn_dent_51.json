@@ -1,7 +1,7 @@
 {
  "schema": "photocad_studio.aoi_inspection/1",
  "mode": "live_cpu",
- "created": "2026-12-11T17:10:36Z",
+ "created": "2026-12-12T06:55:11Z",
  "source": {
   "kind": "sample",
   "sample_id": "syn_dent_51",
@@ -12,9 +12,9 @@
  },
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -36,81 +36,81 @@
   "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
  },
  "timing_ms": {
-  "decode": 9.8,
-  "preprocess": 26.4,
-  "inference": 7094.3,
-  "postprocess": 106.2,
-  "total": 7278.9
+  "decode": 4.1,
+  "preprocess": 14.0,
+  "inference": 4544.7,
+  "postprocess": 61.9,
+  "total": 4651.7
  },
  "class_pixels": {
-  "background": 700275,
-  "good_metal": 346961,
+  "background": 699346,
+  "good_metal": 347976,
   "scratch": 0,
-  "dent_pit": 1077,
-  "burr_chip": 246,
-  "stain_blister": 17
+  "dent_pit": 1001,
+  "burr_chip": 249,
+  "stain_blister": 4
  },
  "class_pct_of_image": {
-  "background": 66.7834,
-  "good_metal": 33.0888,
+  "background": 66.6948,
+  "good_metal": 33.1856,
   "scratch": 0.0,
-  "dent_pit": 0.1027,
-  "burr_chip": 0.0235,
-  "stain_blister": 0.0016
+  "dent_pit": 0.0955,
+  "burr_chip": 0.0237,
+  "stain_blister": 0.0004
  },
- "part_px": 348301,
- "defect_px": 1340,
- "defect_pct_of_part": 0.3847,
+ "part_px": 349230,
+ "defect_px": 1254,
+ "defect_pct_of_part": 0.3591,
  "defect_pct_by_class_of_part": {
   "scratch": 0.0,
-  "dent_pit": 0.3092,
-  "burr_chip": 0.0706,
-  "stain_blister": 0.0049
+  "dent_pit": 0.2866,
+  "burr_chip": 0.0713,
+  "stain_blister": 0.0011
  },
  "components": [
   {
    "class": "dent_pit",
-   "area_px": 702,
+   "area_px": 656,
    "bbox": [
     703,
     198,
     733,
-    227
+    226
    ],
-   "mean_prob": 0.9778
+   "mean_prob": 0.9797
   },
   {
    "class": "dent_pit",
-   "area_px": 332,
+   "area_px": 320,
    "bbox": [
     719,
-    128,
+    127,
     738,
-    151
+    150
    ],
-   "mean_prob": 0.9536
+   "mean_prob": 0.9642
   },
   {
    "class": "burr_chip",
-   "area_px": 246,
+   "area_px": 249,
    "bbox": [
     540,
-    352,
+    353,
     560,
-    368
+    369
    ],
-   "mean_prob": 0.9572
+   "mean_prob": 0.9736
   },
   {
    "class": "dent_pit",
-   "area_px": 43,
+   "area_px": 25,
    "bbox": [
     267,
-    697,
-    273,
-    707
+    698,
+    271,
+    706
    ],
-   "mean_prob": 0.772
+   "mean_prob": 0.84
   }
  ],
  "components_total": 4,
@@ -120,7 +120,7 @@
   "burr_chip": 1,
   "stain_blister": 0
  },
- "components_below_threshold": 5,
+ "components_below_threshold": 2,
  "verdict": {
   "state": "review",
   "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",
@@ -139,41 +139,41 @@
  "ground_truth": {
   "per_class": {
    "background": {
-    "iou": 0.9974,
+    "iou": 0.9979,
     "gt_px": 700029,
-    "pred_px": 700275,
-    "recall": 0.9989
+    "pred_px": 699346,
+    "recall": 0.9985
    },
    "good_metal": {
-    "iou": 0.9935,
+    "iou": 0.9946,
     "gt_px": 347355,
-    "pred_px": 346961,
-    "recall": 0.9962
+    "pred_px": 347976,
+    "recall": 0.9982
    },
    "dent_pit": {
-    "iou": 0.7542,
+    "iou": 0.7699,
     "gt_px": 907,
-    "pred_px": 1077,
-    "recall": 0.9405
+    "pred_px": 1001,
+    "recall": 0.9151
    },
    "burr_chip": {
-    "iou": 0.5526,
+    "iou": 0.566,
     "gt_px": 285,
-    "pred_px": 246,
-    "recall": 0.6632
+    "pred_px": 249,
+    "recall": 0.6772
    },
    "stain_blister": {
     "iou": 0.0,
     "gt_px": 0,
-    "pred_px": 17,
+    "pred_px": 4,
     "recall": null
    }
   },
   "defect_any": {
-   "iou": 0.7166,
+   "iou": 0.7225,
    "note": null,
    "gt_px": 1192,
-   "pred_px": 1340
+   "pred_px": 1254
   },
   "gt_defect_classes": [
    "dent_pit",

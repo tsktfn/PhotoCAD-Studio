@@ -93,7 +93,7 @@ const FAMILY_CN: Record<string, string> = { waisted_ear_tab: '收腰带耳族', 
 const fx = (v: number | null | undefined, d = 3) => (v == null ? '—' : v.toFixed(d));
 
 /** Floating card in the viewer: why V24 is not a U50-type part, and where the camera could not see it. */
-export function V24FamilyCard({ r }: { r: V24Report | null }) {
+export function V24FamilyCard({ r, onColdStart }: { r: V24Report | null; onColdStart?: () => void }) {
   if (!r) return <div className="famcard t-dim small">读取 V24 选型报告…</div>;
   const s = r.selection;
   const wrong = s.table.find((t) => t.family === 'waisted_ear_tab');
@@ -143,6 +143,13 @@ export function V24FamilyCard({ r }: { r: V24Report | null }) {
         </div>
         <div className="famcard-n">头端被拉头遮住：沿头侧线延伸补全，依据「{hc.basis}」，作为假设入账，不当作实测。</div>
       </div>
+      {onColdStart ? (
+        <button type="button" className="famcard-e2e" onClick={onColdStart} data-testid="famcard-coldstart">
+          <span className="mono">T1 冷启动</span>
+          <span>真实挂衣照拒绝猜长（pending_user）→ 输入总长 → 水密</span>
+          <Icon name="chevronRight" size={13} />
+        </button>
+      ) : null}
     </div>
   );
 }

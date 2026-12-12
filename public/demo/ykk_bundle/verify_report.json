@@ -1,0 +1,94 @@
+{
+  "ok": true,
+  "bundle": "E:\\DWG-2D-3D-cache\\photocad_v12_ykk_release_bundle\\ykk_release_bundle.zip",
+  "checks": [
+    {
+      "name": "safe_layout",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "name": "three_layers",
+      "ok": true,
+      "unexpected": [],
+      "missing": []
+    },
+    {
+      "name": "sha256sums",
+      "ok": true,
+      "files": 258,
+      "mismatch": [],
+      "missing": [],
+      "extra": [],
+      "bad_lines": []
+    },
+    {
+      "name": "manifest",
+      "ok": true,
+      "schema": "photocad-release-bundle/1"
+    },
+    {
+      "name": "manifest_file_lists",
+      "ok": true,
+      "only_in_manifest": [],
+      "only_in_bundle": [],
+      "hash_differs": []
+    },
+    {
+      "name": "base_no_plaintext_source",
+      "ok": true,
+      "plaintext_sources": [],
+      "bad_pyc": [],
+      "code_paths_not_relative": [],
+      "pyc": 179
+    },
+    {
+      "name": "base_no_customer_terms",
+      "ok": true,
+      "plain_hits": [],
+      "guarded_hits": [],
+      "guarded_terms": 9,
+      "with_repo_term_lists": true
+    },
+    {
+      "name": "open_layer_no_base_code",
+      "ok": true,
+      "outside_recipes": [],
+      "copied_defs": [],
+      "copied_files": [],
+      "unresolved_imports": [],
+      "private_base_imports": 0,
+      "private_allowed": false,
+      "foreign_tenant_hits": [],
+      "base_fingerprints": 3187
+    },
+    {
+      "name": "third_party_licenses",
+      "ok": true,
+      "blocked": [],
+      "undeclared_open_imports": [],
+      "packages": 24
+    },
+    {
+      "name": "manifest_gates",
+      "ok": true,
+      "gates": {
+        "base_customer_terms": true,
+        "open_layer_core_leak": true,
+        "licenses": true
+      }
+    }
+  ],
+  "manifest": {
+    "recipe_id": "ykk",
+    "base_mode": "bytecode",
+    "version_tag": "v1.2-e2e-handoff-packager",
+    "git_commit": "79bad39873ae4c8027a33a4bed9ee2b8a3151ca2",
+    "dirty": false,
+    "files": {
+      "01_closed_base": 228,
+      "02_customer_open_source": 27,
+      "03_third_party_notices": 2
+    }
+  }
+}

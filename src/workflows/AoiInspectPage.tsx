@@ -7,14 +7,30 @@ import { CompareSlider } from '../components/CompareSlider';
 import { Icon } from '../components/Icon';
 import { Lightbox } from '../components/Lightbox';
 import { Btn, KV, Pill, Segmented, shortSha, fmtBytes } from '../components/ui';
+import { loadJson } from '../lib/data';
 import {
   DEFECTS, DEFECT_META, inspectSample, inspectUpload, loadBatch, loadMasks, loadModels, loadSamples, readAsDataUrl, renderOverlay,
-  type AoiBatch, type AoiModels, type AoiResult, type AoiSample, type AoiVersion, type Defect, type MaskCache,
+  type AoiBatch, type AoiModels, type AoiResult, type AoiSample, type AoiSummary, type AoiVersion, type Defect, type MaskCache,
 } from '../lib/aoi';
 
 const MAX_UPLOAD = 16 * 1024 * 1024;
+/** the v0.5.0 batch (v1.0, same presets, same CPU engine) kept for the v1.0 → v1.1 comparison; byte copy of the old index */
+const BATCH_V10 = '/demo/aoi/precomputed_v1.0/index.json';
+const HARD_CN: Record<string, string> = {
+  'fingers (skin+glove)': '手指 / 手套',
+  'zipper chain (tape+teeth)': '拉链布带 + 链牙',
+  'fabric sheet': '布料',
+  'adhesive tape': '胶带',
+  'all distractors': '全部背景干扰物',
+  'engraving + laser mark': '刻字 + 激光标记',
+  frosted: '磨砂 / 喷砂区',
+  'all good-surface features': '全部良品表面特征',
+};
 const FIRST_SAMPLE = 'syn_multi_10';
 const ARCHIVE = [
+  { src: '/demo/aoi/archive_v11/aoi_v1_1_gate3_real_compare.jpg', thumb: '/demo/aoi/archive_v11/web/gate3_real_compare_thumb.jpg', title: 'v1.0 → v1.1 · 真实照去误报对比', caption: 'aoi_v1_1_gate3_real_compare.jpg（只读副本）· 5 张无缺陷实拍：≥ 25 px 误报连通域 64 → 17' },
+  { src: '/demo/aoi/archive_v11/aoi_v1_1_hardneg_compare.jpg', thumb: '/demo/aoi/archive_v11/web/hardneg_compare_thumb.jpg', title: 'v1.1 难负样本对比（手指 / 布带 / 拉链牙 / 刻字）', caption: 'aoi_v1_1_hardneg_compare.jpg（只读副本）· 合成验证集' },
+  { src: '/demo/aoi/archive_v11/aoi_v1_1_training_curves.png', thumb: '/demo/aoi/archive_v11/web/curves_thumb.jpg', title: 'v1.1 微调训练曲线', caption: 'aoi_v1_1_training_curves.png（只读副本）· 12 epoch，best 10' },
   { src: '/demo/aoi/archive/aoi_defect_showcase.jpg', thumb: '/demo/aoi/archive/web/showcase_thumb.jpg', title: 'SynthLab · 4 类缺陷合成验证集展示', caption: 'aoi_defect_showcase.jpg（只读副本）· 合成图 + 真值 + 预测' },
   { src: '/demo/aoi/archive/aoi_gate3_real_blind.jpg', thumb: '/demo/aoi/archive/web/gate3_thumb.jpg', title: 'SynthLab Gate 3 · 真实照片定性盲测', caption: 'aoi_gate3_real_blind.jpg（只读副本）· 无像素级真值' },
   { src: '/demo/aoi/archive/aoi_training_curves.png', thumb: '/demo/aoi/archive/web/curves_thumb.jpg', title: '训练曲线', caption: 'aoi_training_curves.png（只读副本）' },
@@ -52,9 +68,10 @@ function shaState(v: AoiVersion): { tone: 'ok' | 'warn' | 'bad' | 'neutral'; tex
   }
 }
 
-function ModelCard({ v, active }: { v: AoiVersion; active: boolean }) {
+function ModelCard({ v, active, supersededBy }: { v: AoiVersion; active: boolean; supersededBy?: string | null }) {
   const s = v.summary;
   const st = shaState(v);
+  const g3 = s?.gate3_real?.components_ge25px;
   return (
     <div className={`aoi-model ${active ? 'on' : ''}`} data-version={v.version}>
       <div className="aoi-model-h">
@@ -80,6 +97,19 @@ function ModelCard({ v, active }: { v: AoiVersion; active: boolean }) {
       ) : (
         <div className="small t-dim">{v.reason ?? '—'}</div>
       )}
+      {g3 ? (
+        <div className="aoi-model-g3" data-testid="aoi-v11-gate3" title="SynthLab Gate 3：5 张无缺陷真实拉片照片，≥ 25 px 的缺陷连通域即误报（只量误报，不量召回）">
+          <span>实拍误报连通域</span>
+          <span className="mono">
+            {g3['v1.0']} → <b>{g3['v1.1']}</b>
+          </span>
+          {g3.reduction_pct != null ? <Pill tone="ok">−{g3.reduction_pct.toFixed(0)}%</Pill> : null}
+        </div>
+      ) : supersededBy ? (
+        <div className="aoi-model-g3 dim">
+          <span>已由 {supersededBy} 取代 · 仍保留注册，可回滚</span>
+        </div>
+      ) : null}
       <div className={`aoi-model-sha t-${st.tone}`}>
         <Icon name={st.tone === 'ok' ? 'shield' : st.tone === 'bad' ? 'x' : 'lock'} size={12} />
         <span>{st.text}</span>
@@ -93,6 +123,7 @@ export function AoiInspectPage({ ctx }: { ctx: AppCtx }) {
   const [models, setModels] = useState<AoiModels | null>(null);
   const [samples, setSamples] = useState<AoiSample[]>([]);
   const [batch, setBatch] = useState<AoiBatch | null>(null);
+  const [batchV10, setBatchV10] = useState<AoiBatch | null>(null);
   const [sel, setSel] = useState<string>(FIRST_SAMPLE);
   const [upload, setUpload] = useState<{ url: string; name: string; bytes: number } | null>(null);
   const [mode, setMode] = useState<'live' | 'precomputed'>('live');
@@ -114,6 +145,7 @@ export function AoiInspectPage({ ctx }: { ctx: AppCtx }) {
   useEffect(() => {
     loadSamples().then(setSamples).catch(() => setSamples([]));
     loadBatch().then(setBatch).catch(() => setBatch(null));
+    loadJson<AoiBatch>(BATCH_V10).then(setBatchV10).catch(() => setBatchV10(null));
   }, []);
   useEffect(() => {
     if (ctx.apiOnline == null) return;
@@ -271,7 +303,14 @@ export function AoiInspectPage({ ctx }: { ctx: AppCtx }) {
 
         <div className="aoi-models" aria-label="模型注册表">
           {models ? (
-            models.versions.map((v) => <ModelCard key={v.version} v={v} active={v.version === models.active_version} />)
+            models.versions.map((v) => (
+              <ModelCard
+                key={v.version}
+                v={v}
+                active={v.version === models.active_version}
+                supersededBy={models.versions.find((o) => o.version !== v.version && (o.summary?.supersedes ?? '').startsWith(v.version))?.version ?? null}
+              />
+            ))
           ) : (
             <div className="aoi-model t-dim small">读取模型注册表…</div>
           )}
@@ -574,38 +613,8 @@ export function AoiInspectPage({ ctx }: { ctx: AppCtx }) {
           </>
         ) : null}
 
-        {active?.summary ? (
-          <>
-            <h4 className="sub-h">模型卡 · {active.version}（合成验证集）</h4>
-            <table className="fit-table cls-table">
-              <thead>
-                <tr>
-                  <th>类别</th>
-                  <th>IoU</th>
-                  <th>实例召回 @20</th>
-                </tr>
-              </thead>
-              <tbody>
-                {DEFECTS.map((d) => (
-                  <tr key={d}>
-                    <td>
-                      <span className="cls-sw" style={{ background: DEFECT_META[d].color }} />
-                      {DEFECT_META[d].cn}
-                    </td>
-                    <td className="mono">{num(active.summary!.per_class_iou[d])}</td>
-                    <td className="mono">{num(active.summary!['instance_recall_per_class@20']?.[d], 3)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <div className="kvs">
-              <KV k="训练 / 验证 / 良品验证" v={`${active.summary.training.train} / ${active.summary.training.val} / ${active.summary.training.val_good_eval_only}`} />
-              <KV k="真实图 · 人工标注" v={`${active.summary.training.real_images_used} · ${active.summary.training.manual_annotations}`} />
-              <KV k="良品误报 @8 / 25 / 64 px" v={`${pct(active.summary.good_part_fpr['@8px'], 0)} / ${pct(active.summary.good_part_fpr['@25px'], 0)} / ${pct(active.summary.good_part_fpr['@64px'], 0)}`} />
-              <KV k="GPU 延迟（SynthLab 实测）" v={`bf16 ${active.summary.latency_gpu_ms.bf16_1024 ?? '—'} ms`} />
-            </div>
-          </>
-        ) : null}
+        {active?.summary ? <ModelCardDetail version={active.version} s={active.summary} /> : null}
+        {active?.summary?.gate3_real ? <V11Compare s={active.summary} batch={batch} batchV10={batchV10} samples={samples} onOpen={() => setLb(0)} /> : null}
 
         <h4 className="sub-h">SynthLab 归档图</h4>
         <div className="thumbs aoi-thumbs">
@@ -622,15 +631,252 @@ export function AoiInspectPage({ ctx }: { ctx: AppCtx }) {
             <Icon name="warn" size={14} /> 如实披露
           </div>
           <ul>
-            <li>模型只用合成图训练（真实图 0、人工标注 0），状态 {active?.status ?? 'candidate'}；指标来自合成验证集。</li>
-            <li>实拍照片没有像素级真值：手指、布带、拉链牙等训练中没有的物体会被大面积判为缺陷（V24 实拍复检即属此类），只能定性参考。</li>
-            <li>本机 CPU 单帧 1024² 约 6–9 s；模型卡中的 {active?.summary?.latency_gpu_ms.bf16_1024 ?? 42.31} ms 是 SynthLab 在 GPU 上测得，Studio 不使用 GPU。</li>
-            <li>输入统一缩放到长边 1024 后推理；模型卡建议像素尺度 ≤ 0.07 mm/px，更粗的分辨率会漏掉小缺陷。</li>
+            <li>
+              模型只用合成图训练（真实图 0、人工标注 0），状态 {active?.status ?? 'candidate'}
+              {models && !models.latest_accepted ? '：注册表没有 latest_accepted，按“SHA-256 校验通过的最新版本”自动选用' : ''}；指标来自合成验证集。
+            </li>
+            {active?.summary?.layout === 'v1.1' ? (
+              <>
+                <li>Gate 3 实拍是无缺陷拉片：64 → 17 只说明误报减少，不代表召回。v1.1 的实例召回与 v1.0 持平（v1.1 验证集 {num(active.summary.v11?.v11_val['instance_recall_mean@20'], 3)}）——它减少误报，不会找到更多缺陷；Studio 复跑中 syn_multi_10 的缺陷 IoU 反而下降，已在上表列出。</li>
+                <li>仍未解决：失焦的拉链头 / 链牙近景仍会触发毛刺 / 污渍（V24 实拍仍判复检），磨砂 / 喷砂区仍是最弱的良品特征，只能定性参考。</li>
+              </>
+            ) : (
+              <li>实拍照片没有像素级真值：手指、布带、拉链牙等训练中没有的物体会被大面积判为缺陷（V24 实拍复检即属此类），只能定性参考。</li>
+            )}
+            <li>本机 CPU 单帧 1024² 约 4.5–9 s；模型卡中的 {active?.summary?.latency_gpu_ms.bf16_1024 ?? 42.31} ms 是 SynthLab 在 GPU 上测得，Studio 不使用 GPU。</li>
+            <li>输入统一缩放到长边 1024 后推理；模型卡建议像素尺度 {typeof active?.summary?.pixel_scale === 'string' ? active.summary.pixel_scale.split(' ')[0] + ' mm/px' : '≤ 0.07 mm/px'}，更粗的分辨率会漏掉小缺陷。</li>
           </ul>
         </div>
       </aside>
 
       {lb !== null ? <Lightbox items={ARCHIVE} index={lb} onIndex={setLb} onClose={() => setLb(null)} /> : null}
     </div>
+  );
+}
+
+function ModelCardDetail({ version, s }: { version: string; s: AoiSummary }) {
+  const old = s.compare_v10;
+  return (
+    <>
+      <h4 className="sub-h">
+        模型卡 · {version}（合成验证集{old ? ' · 与 v1.0 同口径' : ''}）
+      </h4>
+      {old ? (
+        <table className="fit-table cls-table" data-testid="aoi-v11-iou">
+          <thead>
+            <tr>
+              <th>类别</th>
+              <th>{version} IoU</th>
+              <th>v1.0 IoU（同集）</th>
+              <th>Δ</th>
+            </tr>
+          </thead>
+          <tbody>
+            {DEFECTS.map((d) => {
+              const a = s.per_class_iou[d];
+              const b = old.v1_val.per_class_iou[d];
+              const dd = a != null && b != null ? a - b : null;
+              return (
+                <tr key={d}>
+                  <td>
+                    <span className="cls-sw" style={{ background: DEFECT_META[d].color }} />
+                    {DEFECT_META[d].cn}
+                  </td>
+                  <td className="mono">{num(a)}</td>
+                  <td className="mono t-dim">{num(b)}</td>
+                  <td className={`mono ${dd == null ? '' : dd >= 0 ? 't-ok' : 't-warn'}`}>{dd == null ? '—' : `${dd >= 0 ? '+' : ''}${dd.toFixed(3)}`}</td>
+                </tr>
+              );
+            })}
+            <tr className="sep">
+              <td>mIoU · 4 类</td>
+              <td className="mono">{num(s.mIoU_defect4)}</td>
+              <td className="mono t-dim">{num(old.v1_val.mIoU_defect4)}</td>
+              <td className="mono">{s.mIoU_defect4 != null && old.v1_val.mIoU_defect4 != null ? (s.mIoU_defect4 - old.v1_val.mIoU_defect4).toFixed(4) : '—'}</td>
+            </tr>
+          </tbody>
+        </table>
+      ) : (
+        <table className="fit-table cls-table">
+          <thead>
+            <tr>
+              <th>类别</th>
+              <th>IoU</th>
+              <th>实例召回 @20</th>
+            </tr>
+          </thead>
+          <tbody>
+            {DEFECTS.map((d) => (
+              <tr key={d}>
+                <td>
+                  <span className="cls-sw" style={{ background: DEFECT_META[d].color }} />
+                  {DEFECT_META[d].cn}
+                </td>
+                <td className="mono">{num(s.per_class_iou[d])}</td>
+                <td className="mono">{num(s['instance_recall_per_class@20']?.[d], 3)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
+      <div className="kvs">
+        <KV k="训练 / 验证 / 良品验证" v={`${s.training.train} / ${s.training.val} / ${s.training.val_good_eval_only}`} />
+        {s.training.init ? <KV k="初始化" v={`v1.0 权重微调 · ${s.training.epochs} epoch（best ${s.training.best_epoch}）`} mono={false} /> : null}
+        <KV k="真实图 · 人工标注" v={`${s.training.real_images_used} · ${s.training.manual_annotations}`} />
+        <KV
+          k={old ? '原良品集误报 @8 / 25 / 64 px' : '良品误报 @8 / 25 / 64 px'}
+          v={
+            old
+              ? `${pct(s.good_part_fpr['@8px'], 0)} / ${pct(s.good_part_fpr['@25px'], 0)} / ${pct(s.good_part_fpr['@64px'], 0)}（v1.0 ${pct(old.v1_val_good_fpr['@8px'], 0)} / ${pct(old.v1_val_good_fpr['@25px'], 0)} / ${pct(old.v1_val_good_fpr['@64px'], 0)}）`
+              : `${pct(s.good_part_fpr['@8px'], 0)} / ${pct(s.good_part_fpr['@25px'], 0)} / ${pct(s.good_part_fpr['@64px'], 0)}`
+          }
+        />
+        <KV k="缺陷图召回" v={old ? `${pct(s.defect_image_recall, 1)}（v1.0 ${pct(old.v1_val.defect_image_recall, 1)}）` : pct(s.defect_image_recall, 1)} />
+        <KV k="GPU 延迟（SynthLab 实测）" v={`bf16 ${s.latency_gpu_ms.bf16_1024 ?? '—'} ms`} />
+      </div>
+    </>
+  );
+}
+
+/** v1.0 → v1.1: what the hard-negative fine-tune changed, from the v1.1 card plus Studio's own CPU re-run of the presets. */
+function V11Compare({ s, batch, batchV10, samples, onOpen }: { s: AoiSummary; batch: AoiBatch | null; batchV10: AoiBatch | null; samples: AoiSample[]; onOpen: () => void }) {
+  const g3 = s.gate3_real!;
+  const hn = s.v11?.hard_negatives ?? {};
+  const fprNew = s.v11?.v11_val_good_fpr['@25px'];
+  const fprOld = s.compare_v10?.v11_val_good_fpr['@25px'];
+  const rerun = useMemo(() => {
+    if (!batch || !batchV10 || batchV10.model.version === batch.model.version) return null;
+    const old = new Map(batchV10.samples.map((x) => [x.id, x]));
+    const rows = batch.samples.map((n) => ({ n, o: old.get(n.id) ?? null }));
+    const real = rows.filter((r) => !r.n.gt_verdict);
+    return {
+      rows,
+      realOld: real.reduce((a, r) => a + (r.o?.components ?? 0), 0),
+      realNew: real.reduce((a, r) => a + r.n.components, 0),
+      agreeOld: rows.filter((r) => r.o?.gt_verdict && r.o.gt_verdict === r.o.verdict).length,
+      agreeNew: rows.filter((r) => r.n.gt_verdict && r.n.gt_verdict === r.n.verdict).length,
+      syn: rows.filter((r) => r.n.gt_verdict).length,
+    };
+  }, [batch, batchV10]);
+  const label = (id: string) => samples.find((x) => x.id === id)?.label ?? id;
+  return (
+    <section className="aoi-v11" data-testid="aoi-v11-compare">
+      <h4 className="sub-h">
+        v1.0 → {batch?.model.version ?? 'v1.1'} · 去误报
+        <button type="button" className="chip" onClick={onOpen}>
+          <Icon name="zoomIn" size={12} /> 对比大图
+        </button>
+      </h4>
+      <div className="aoi-v11-k">
+        <div className="ok">
+          <span className="mono">
+            {g3.components_ge25px['v1.0']}→{g3.components_ge25px['v1.1']}
+          </span>
+          <small>实拍误报连通域 · −{g3.components_ge25px.reduction_pct?.toFixed(0)}%</small>
+        </div>
+        <div className="ok">
+          <span className="mono">
+            {pct(fprOld, 0)}→{pct(fprNew, 0)}
+          </span>
+          <small>新难负样本良品误报 @25 px</small>
+        </div>
+        <div>
+          <span className="mono">
+            {pct(s.compare_v10?.v1_val_good_fpr['@25px'], 0)}→{pct(s.good_part_fpr['@25px'], 0)}
+          </span>
+          <small>原良品集误报 @25 px</small>
+        </div>
+      </div>
+      <table className="fit-table cls-table aoi-v11-t">
+        <thead>
+          <tr>
+            <th>Gate 3 实拍（无缺陷）</th>
+            <th>连通域</th>
+            <th>缺陷像素 %</th>
+          </tr>
+        </thead>
+        <tbody>
+          {g3.per_photo.map((p) => (
+            <tr key={p.label}>
+              <td>{p.label}</td>
+              <td className="mono">
+                {p['v1.0'].defect_components_ge25px} → <b>{p['v1.1'].defect_components_ge25px}</b>
+              </td>
+              <td className="mono">
+                {p['v1.0'].defect_px_pct_of_image.toFixed(2)} → {p['v1.1'].defect_px_pct_of_image.toFixed(2)}
+              </td>
+            </tr>
+          ))}
+          <tr className="sep">
+            <td>合计 / 平均</td>
+            <td className="mono">
+              {g3.totals['v1.0'].defect_components_ge25px_total} → <b>{g3.totals['v1.1'].defect_components_ge25px_total}</b>
+            </td>
+            <td className="mono">
+              {g3.totals['v1.0'].mean_defect_px_pct_of_image.toFixed(2)} → {g3.totals['v1.1'].mean_defect_px_pct_of_image.toFixed(2)}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <table className="fit-table cls-table aoi-v11-t">
+        <thead>
+          <tr>
+            <th>难负样本（良品图误报 · ≥ 25 px）</th>
+            <th>v1.0</th>
+            <th>v1.1</th>
+          </tr>
+        </thead>
+        <tbody>
+          {Object.keys(HARD_CN)
+            .filter((k) => hn[k]?.val_good['v1.1'])
+            .map((k) => {
+              const o = hn[k].val_good['v1.0'];
+              const n = hn[k].val_good['v1.1'];
+              return (
+                <tr key={k}>
+                  <td>
+                    {HARD_CN[k]} <span className="t-dim mono small">· {n?.images} 张</span>
+                  </td>
+                  <td className="mono t-dim">{pct(o?.image_false_alarm_rate, 0)}</td>
+                  <td className={`mono ${(n?.image_false_alarm_rate ?? 1) === 0 ? 't-ok' : ''}`}>{pct(n?.image_false_alarm_rate, 0)}</td>
+                </tr>
+              );
+            })}
+        </tbody>
+      </table>
+      {rerun ? (
+        <>
+          <h4 className="sub-h">Studio 本机复跑 · 同 10 个预设（CPU ONNX）</h4>
+          <table className="fit-table cls-table aoi-v11-t" data-testid="aoi-v11-rerun">
+            <thead>
+              <tr>
+                <th>样本</th>
+                <th>连通域</th>
+                <th>缺陷 IoU / 判定</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rerun.rows.map(({ n, o }) => (
+                <tr key={n.id}>
+                  <td className="aoi-v11-l" title={label(n.id)}>
+                    <span className={`dot ${n.verdict}`} />
+                    {label(n.id)}
+                  </td>
+                  <td className="mono">
+                    {o?.components ?? '—'} → <b>{n.components}</b>
+                  </td>
+                  <td className={`mono ${n.gt_verdict && o?.defect_iou != null && n.defect_iou != null && n.defect_iou < o.defect_iou - 0.05 ? 't-warn' : ''}`}>
+                    {n.gt_verdict ? (n.defect_iou != null ? `${o?.defect_iou?.toFixed(3) ?? '—'} → ${n.defect_iou.toFixed(3)}` : n.verdict === n.gt_verdict ? '放行 ✓ GT' : '✗ GT') : '实拍 · 无真值'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <div className="small t-dim">
+            3 张实拍预设误报连通域 {rerun.realOld} → {rerun.realNew}；合成样本判定与真值一致 v1.0 {rerun.agreeOld}/{rerun.syn} · v1.1 {rerun.agreeNew}/{rerun.syn}。v1.0 数字取自 v0.5.0 的批次（同一引擎、同一样本），实拍预设是网页缩放副本，与 SynthLab Gate 3 原图口径不同。
+          </div>
+        </>
+      ) : null}
+    </section>
   );
 }

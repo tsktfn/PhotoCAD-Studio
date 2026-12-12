@@ -1,7 +1,7 @@
 {
   "schema": "photocad_studio.asset_index/1",
   "version": "0.5.0",
-  "generated": "2026-12-12T01:01:28",
+  "generated": "2026-12-12T14:53:51",
   "copies": [
     {
       "group": "v24_family",
@@ -377,11 +377,11 @@
       "group": "aoi",
       "source": "E:\\PhotoCAD-SynthLab\\model_registry\\registry_index.json",
       "target": "/demo/aoi/registry_index.json",
-      "bytes": 1899,
-      "source_sha256": "fce15411979fc928b5e00ac522625dadb24c466c905c96ef6e74f98345032603",
-      "sha256": "fce15411979fc928b5e00ac522625dadb24c466c905c96ef6e74f98345032603",
+      "bytes": 2489,
+      "source_sha256": "375e9a86f5373993a5b5d161995173ebbba834634b7fd1dd8171925ea3298ee8",
+      "sha256": "375e9a86f5373993a5b5d161995173ebbba834634b7fd1dd8171925ea3298ee8",
       "match": true,
-      "source_mtime": "2026-12-11T23:59:27"
+      "source_mtime": "2026-12-12T10:57:18"
     },
     {
       "group": "aoi",
@@ -392,6 +392,16 @@
       "sha256": "0bbd7633c22875615272e857d6bae3a952547b8efdf435b268dc92ce56fa2143",
       "match": true,
       "source_mtime": "2026-12-11T23:59:26"
+    },
+    {
+      "group": "aoi",
+      "source": "E:\\PhotoCAD-SynthLab\\model_registry\\metal_aoi_defect\\v1.1\\model_card.json",
+      "target": "/demo/aoi/cards/metal_aoi_defect_v1.1.json",
+      "bytes": 34525,
+      "source_sha256": "1234ddfff0e4b00663761d04812b4aeb74ddedb739a384443de02da520b73b4c",
+      "sha256": "1234ddfff0e4b00663761d04812b4aeb74ddedb739a384443de02da520b73b4c",
+      "match": true,
+      "source_mtime": "2026-12-12T01:52:51"
     },
     {
       "group": "aoi",
@@ -718,10 +728,10 @@
   ],
   "missing": [],
   "summary": {
-    "copies": 58,
-    "copies_bytes": 12526304,
+    "copies": 59,
+    "copies_bytes": 12561419,
     "derived": 10,
-    "sha256_recheck_ok": 58,
+    "sha256_recheck_ok": 59,
     "sha256_recheck_bad": []
   },
   "status": {
@@ -740,6 +750,10 @@
         {
           "version": "v1.0",
           "card": "/demo/aoi/cards/metal_aoi_defect_v1.0.json"
+        },
+        {
+          "version": "v1.1",
+          "card": "/demo/aoi/cards/metal_aoi_defect_v1.1.json"
         }
       ],
       "samples": 10

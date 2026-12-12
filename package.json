@@ -1,7 +1,7 @@
 {
   "name": "photocad-studio",
   "private": true,
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "PhotoCAD Studio — 工业照片 → 参数化 3D CAD 智能建模 Web 工作台（交互演示原型）",
   "license": "UNLICENSED",
   "type": "module",

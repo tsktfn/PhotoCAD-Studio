@@ -5,6 +5,7 @@ import { DRAFT_LEGEND, ModelViewer, type ProbeInfo, type RenderMode, type Sectio
 import { PATTERN_LABEL, PatternFeaturePane, PatternLibraryPanel, PatternProcessPane, usePatternData, type CadOps } from '../components/PatternLibrary';
 import { KV, Pill, Segmented, Stat } from '../components/ui';
 import { V24FamilyCard, V24QualityPane, V24SelectionPane, useV24 } from '../components/V24Family';
+import { ColdStartPane } from '../components/ColdStartE2E';
 import { DATA, loadJson } from '../lib/data';
 import { PATTERN_DATA, U50_MODEL, V24_MODEL, patternModel, sectionRange, type ModelSpec, type PatternKey, type SampleKey } from '../lib/models';
 import type { AuditRecord } from '../lib/types';
@@ -67,7 +68,7 @@ export function Step3Model({ ctx }: { ctx: AppCtx }) {
   const [secAxis, setSecAxis] = useState<SectionAxis>('length');
   const [secPos, setSecPos] = useState(17.72);
   const [probe, setProbe] = useState<ProbeInfo | null>(null);
-  const [tab, setTab] = useState<'ledger' | 'audit' | 'tree' | 'process' | 'ops' | 'family' | 'gate'>('ledger');
+  const [tab, setTab] = useState<'ledger' | 'audit' | 'tree' | 'process' | 'ops' | 'family' | 'gate' | 'coldstart'>('ledger');
   const [sample, setSample] = useState<SampleKey>('u50');
   const { summary, meshes } = usePatternData();
   const [ops, setOps] = useState<Partial<Record<PatternKey, CadOps>>>({});
@@ -165,7 +166,7 @@ export function Step3Model({ ctx }: { ctx: AppCtx }) {
         />
 
         <PatternLibraryPanel value={sample} onChange={pickSample} summary={summary} />
-        {isV24 ? <V24FamilyCard r={v24.report} /> : null}
+        {isV24 ? <V24FamilyCard r={v24.report} onColdStart={() => setTab('coldstart')} /> : null}
 
         <div className="vt vt-top">
           <div className="vt-group">
@@ -319,6 +320,7 @@ export function Step3Model({ ctx }: { ctx: AppCtx }) {
               ? ([
                   ['family', '外形族选型 · BIC'],
                   ['gate', '质量门 · 盲区'],
+                  ['coldstart', '遮挡确认 · E2E'],
                 ] as const)
               : ([
                   ['process', '工艺参数卡'],
@@ -333,6 +335,7 @@ export function Step3Model({ ctx }: { ctx: AppCtx }) {
 
         {isV24 && tab === 'family' ? <V24SelectionPane r={v24.report} reg={v24.reg} /> : null}
         {isV24 && tab === 'gate' ? <V24QualityPane r={v24.report} meta={v24.meta} /> : null}
+        {isV24 && tab === 'coldstart' ? <ColdStartPane /> : null}
         {pk && tab === 'process' ? <PatternProcessPane key={pk} k={pk} s={pSum} mesh={pMesh} ops={ops[pk] ?? null} /> : null}
         {pk && tab === 'ops' ? <PatternFeaturePane key={pk} ops={ops[pk] ?? null} /> : null}
 

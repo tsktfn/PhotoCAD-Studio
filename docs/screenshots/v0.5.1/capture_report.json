@@ -1,0 +1,120 @@
+{
+  "suite": "v051",
+  "shots": 21,
+  "exceptions": 0,
+  "console_errors": 0,
+  "log_errors": 0,
+  "console_warnings": 0,
+  "http_errors": 0,
+  "http_404": 0,
+  "failed_loads": 0,
+  "base": "http://127.0.0.1:8797/",
+  "network_problems": [],
+  "checks": {
+    "api": "API 0.5.1 · ok",
+    "aoi_active": "v1.1",
+    "aoi_gate3_strip": "实拍误报连通域 64 → 17 −73%",
+    "aoi_first": {
+      "verdict": "aoi-verdict review",
+      "note": "实时 CPU 推理 1024 × 1024 → 1024 × 1024 · v1.1 · 201acb0e…7d2735 拖动分割线左右对比 · 悬停放大 ×4",
+      "sample": "syn_multi_10"
+    },
+    "aoi_compare": "64→17 实拍误报连通域 · −73% 49%→13% 新难负样本良品误报 @25 px 6%→4% 原良品集误报 @25 px",
+    "aoi_real": {
+      "verdict": "aoi-verdict review",
+      "note": "实时 CPU 推理 1200 × 1600 → 768 × 1024 · v1.1 · 201acb0e…7d2735 拖动分割线左右对比 · 悬停放大 ×4",
+      "sample": "real_v24_p10"
+    },
+    "v24_loop": "01 真实挂衣照 · 拒绝猜长 待人工确认 pending_user",
+    "creo_zero": "11/11 必显尺寸 · 含 4.03 / 5.03 0.34 nm STEP 复核 0 文字重叠",
+    "creo_disabled_on_asme": true,
+    "release_bundle": "商业三层交付验包 10/10 验包通过"
+  },
+  "files": [
+    {
+      "file": "01-aoi-v11-live.png",
+      "note": "workflow 04 · metal_aoi_defect v1.1 auto-selected (newest SHA-verified ONNX), live CPU inference; v1.0 card marked superseded, kept for rollback"
+    },
+    {
+      "file": "02-aoi-v11-card-iou.png",
+      "note": "v1.1 model card: per-class IoU vs v1.0 on the same v1 validation sets, good-part FPR, training data"
+    },
+    {
+      "file": "03-aoi-v11-gate3-compare.png",
+      "note": "v1.0 → v1.1 on 5 real good-part photos: false-alarm components 64 → 17 (−73 %), per photo + hard negatives"
+    },
+    {
+      "file": "04-aoi-v11-rerun.png",
+      "note": "Studio re-ran the 10 presets on CPU with v1.1; real-photo components 105 → 26, synthetic verdicts 7/7 both, IoU drops listed"
+    },
+    {
+      "file": "05-aoi-gate3-real-compare-lightbox.png",
+      "note": "lightbox: aoi_v1_1_gate3_real_compare.jpg (read-only copy), v1.0 vs v1.1 on real photos"
+    },
+    {
+      "file": "06-aoi-v11-real-v24.png",
+      "note": "real V24 photo, live v1.1 CPU inference (v1.0 batch: 62 components on this preset)"
+    },
+    {
+      "file": "07-v24-coldstart-loop.png",
+      "note": "Step 3 · V24: real hanging photos, head hidden → refuses to guess the length (pending_user) → length typed → watertight 122 faces / 0 free edges"
+    },
+    {
+      "file": "08-v24-coldstart-unseen.png",
+      "note": "Step 3 · V24 tab: blind cards of 3 never-seen pull tabs (2 fitted to µm, star refused OUTLINE_FAMILY_MISMATCH)"
+    },
+    {
+      "file": "09-coldstart-e2e-v24.png",
+      "note": "Step 4 · T1 cold-start E2E: acceptance sheet v24_coldstart_e2e_confirmed.png, pan/zoom"
+    },
+    {
+      "file": "10-coldstart-e2e-v24-loop.png",
+      "note": "two-stage loop under the sheet: 01 pending_user (length_mm null) → 02 length 18.0 → watertight, STEP read-back 2.6e-10"
+    },
+    {
+      "file": "11-coldstart-e2e-unseen.png",
+      "note": "3 unseen pull tabs: rounded rectangle RMS 4.3 µm, taper 7.3 µm, six-lobe star refused (1.70 > 0.25 mm)"
+    },
+    {
+      "file": "12-coldstart-e2e-u50.png",
+      "note": "U50 through SAM3 and SynthLab v2 vs the v0.3 reference: both watertight, deltas listed"
+    },
+    {
+      "file": "13-std-gb-creo-live.png",
+      "note": "GB/T 4458 · Creo 12.4 native PDF in pdf.js: 11/11 must-show dims incl. 4.03 / 5.03, STEP re-check 0.34 nm"
+    },
+    {
+      "file": "14-creo-must-show-dims.png",
+      "note": "Creo session receipt: 11 must-show dims placed + found in the PDF text, 4.03 / 5.03 highlighted; files = receipt SHA-256"
+    },
+    {
+      "file": "15-std-jis-creo-live.png",
+      "note": "JIS B 0001 · Creo 12.4 native PDF (third angle, JIS B 0405-m); glyph substitution disclosed"
+    },
+    {
+      "file": "16-std-jis-python-vector.png",
+      "note": "same JIS sheet back on the Python vector preview: one toggle between the two sources"
+    },
+    {
+      "file": "17-release-bundle-card.png",
+      "note": "commercial three-layer bundle: 01 closed base 179 sourceless .pyc / 02 customer open-source 27 files / 03 third-party 0 GPL, 10/10 checks, isolated run 43 ops byte-identical"
+    },
+    {
+      "file": "18-release-bundle-checks.png",
+      "note": "the 10 verify checks expanded (verify_report.json, read-only copy)"
+    },
+    {
+      "file": "19-dark-std-gb-creo-live.png",
+      "note": "dark theme · GB/T Creo 12.4 native PDF"
+    },
+    {
+      "file": "20-dark-coldstart-e2e.png",
+      "note": "dark theme · T1 cold-start E2E"
+    },
+    {
+      "file": "21-dark-aoi-v11-compare.png",
+      "note": "dark theme · AOI v1.0 → v1.1 comparison"
+    }
+  ],
+  "at": "2026-12-12T07:16:58.751Z"
+}

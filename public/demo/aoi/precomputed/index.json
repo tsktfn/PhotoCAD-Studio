@@ -1,11 +1,11 @@
 {
  "schema": "photocad_studio.aoi_precomputed/1",
- "created": "2026-12-11T17:11:28Z",
+ "created": "2026-12-12T06:55:45Z",
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -25,91 +25,91 @@
    "verdict": "pass",
    "defect_pct_of_part": 0.0,
    "components": 0,
-   "inference_ms": 7186.7,
+   "inference_ms": 4841.7,
    "gt_verdict": "pass",
    "defect_iou": null
   },
   {
    "id": "syn_scratch_40",
    "verdict": "review",
-   "defect_pct_of_part": 0.1135,
+   "defect_pct_of_part": 0.1058,
    "components": 2,
-   "inference_ms": 7673.4,
+   "inference_ms": 4988.1,
    "gt_verdict": "review",
-   "defect_iou": 0.243
+   "defect_iou": 0.2486
   },
   {
    "id": "syn_dent_51",
    "verdict": "review",
-   "defect_pct_of_part": 0.3847,
+   "defect_pct_of_part": 0.3591,
    "components": 4,
-   "inference_ms": 7094.3,
+   "inference_ms": 4544.7,
    "gt_verdict": "review",
-   "defect_iou": 0.7166
+   "defect_iou": 0.7225
   },
   {
    "id": "syn_burr_130",
    "verdict": "review",
-   "defect_pct_of_part": 0.3256,
-   "components": 3,
-   "inference_ms": 7157.7,
+   "defect_pct_of_part": 0.2322,
+   "components": 2,
+   "inference_ms": 4571.5,
    "gt_verdict": "review",
-   "defect_iou": 0.7441
+   "defect_iou": 0.652
   },
   {
    "id": "syn_stain_82",
    "verdict": "review",
-   "defect_pct_of_part": 0.3082,
+   "defect_pct_of_part": 0.3212,
    "components": 1,
-   "inference_ms": 7372.1,
+   "inference_ms": 4677.0,
    "gt_verdict": "review",
-   "defect_iou": 0.9547
+   "defect_iou": 0.9542
   },
   {
    "id": "syn_multi_10",
    "verdict": "review",
-   "defect_pct_of_part": 0.3882,
-   "components": 4,
-   "inference_ms": 7310.5,
+   "defect_pct_of_part": 0.2467,
+   "components": 3,
+   "inference_ms": 4804.1,
    "gt_verdict": "review",
-   "defect_iou": 0.677
+   "defect_iou": 0.4996
   },
   {
    "id": "syn_hard_19",
    "verdict": "review",
-   "defect_pct_of_part": 0.1561,
+   "defect_pct_of_part": 0.1487,
    "components": 1,
-   "inference_ms": 6517.2,
+   "inference_ms": 4749.7,
    "gt_verdict": "review",
-   "defect_iou": 0.8271
+   "defect_iou": 0.8596
   },
   {
    "id": "real_u50_front",
    "verdict": "review",
-   "defect_pct_of_part": 3.6028,
-   "components": 15,
-   "inference_ms": 7398.0,
+   "defect_pct_of_part": 0.1023,
+   "components": 3,
+   "inference_ms": 4727.3,
    "gt_verdict": null,
    "defect_iou": null
   },
   {
    "id": "real_v24_p10",
    "verdict": "review",
-   "defect_pct_of_part": 33.538,
-   "components": 62,
-   "inference_ms": 7583.4,
+   "defect_pct_of_part": 23.0295,
+   "components": 11,
+   "inference_ms": 4674.9,
    "gt_verdict": null,
    "defect_iou": null
   },
   {
    "id": "real_v24_p12",
    "verdict": "review",
-   "defect_pct_of_part": 30.8863,
-   "components": 28,
-   "inference_ms": 6912.9,
+   "defect_pct_of_part": 27.1721,
+   "components": 12,
+   "inference_ms": 4670.5,
    "gt_verdict": null,
    "defect_iou": null
   }
  ],
- "seconds": 75.7
+ "seconds": 49.4
 }

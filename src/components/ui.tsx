@@ -24,7 +24,7 @@ export function Switch({ checked, onChange, label, desc, id }: { checked: boolea
 
 export function Segmented<T extends string>({
   value, options, onChange, ariaLabel, size = 'md',
-}: { value: T; options: { value: T; label: ReactNode; title?: string }[]; onChange: (v: T) => void; ariaLabel: string; size?: 'sm' | 'md' }) {
+}: { value: T; options: { value: T; label: ReactNode; title?: string; disabled?: boolean }[]; onChange: (v: T) => void; ariaLabel: string; size?: 'sm' | 'md' }) {
   return (
     <div className={`seg seg-${size}`} role="radiogroup" aria-label={ariaLabel}>
       {options.map((o) => (
@@ -35,6 +35,7 @@ export function Segmented<T extends string>({
           aria-checked={value === o.value}
           title={o.title}
           className={value === o.value ? 'active' : ''}
+          disabled={o.disabled}
           onClick={() => onChange(o.value)}
         >
           {o.label}

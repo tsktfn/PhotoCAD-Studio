@@ -71,7 +71,7 @@ import contracts_mirror as C  # noqa: E402
 import dwg_mode as D  # noqa: E402
 import v05 as V5  # noqa: E402
 
-VERSION = "0.5.0"
+VERSION = "0.5.1"
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 DEMO = next((p for p in (ROOT / "public" / "demo", DIST / "demo") if (p / "deliver").is_dir()), ROOT / "public" / "demo")

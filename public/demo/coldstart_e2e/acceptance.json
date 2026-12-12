@@ -1,0 +1,532 @@
+{
+  "rectangle": {
+    "truth_mm": {
+      "length_mm": 18.62,
+      "side_half_width_tail_mm": 3.14,
+      "side_half_width_head_mm": 3.14,
+      "tail_end_corner_radius_mm": 0.94,
+      "head_end_corner_radius_mm": 0.94,
+      "width_max_mm": 6.28
+    },
+    "measured_mm": {
+      "length_mm": 18.613,
+      "side_half_width_tail_mm": 3.1379,
+      "side_half_width_head_mm": 3.1372,
+      "tail_end_corner_radius_mm": 0.9303,
+      "head_end_corner_radius_mm": 0.9158,
+      "width_max_mm": 6.2758
+    },
+    "errors_mm": {
+      "length_mm": 0.007,
+      "side_half_width_tail_mm": 0.0021,
+      "side_half_width_head_mm": 0.0028,
+      "tail_end_corner_radius_mm": 0.0097,
+      "head_end_corner_radius_mm": 0.0242,
+      "width_max_mm": 0.0042
+    },
+    "rms_mm": 0.00432,
+    "family": "straight_rounded_tab",
+    "variant": "single_line:flat+flat",
+    "watertight": true,
+    "volume_mm3": 94.30338633345156
+  },
+  "taper": {
+    "truth_mm": {
+      "length_mm": 19.24,
+      "side_half_width_tail_mm": 2.82,
+      "side_half_width_head_mm": 3.60884,
+      "tail_end_corner_radius_mm": 0.94,
+      "width_max_mm": 6.927819032750715
+    },
+    "measured_mm": {
+      "length_mm": 19.2385,
+      "side_half_width_tail_mm": 2.8198,
+      "side_half_width_head_mm": 3.6091,
+      "tail_end_corner_radius_mm": 0.939,
+      "width_max_mm": 6.9282
+    },
+    "errors_mm": {
+      "length_mm": 0.0015,
+      "side_half_width_tail_mm": 0.0002,
+      "side_half_width_head_mm": 0.00026,
+      "tail_end_corner_radius_mm": 0.001,
+      "width_max_mm": 0.000381
+    },
+    "rms_mm": 0.00729,
+    "family": "straight_rounded_tab",
+    "variant": "single_line:flat+full_round",
+    "watertight": true,
+    "volume_mm3": 95.94090148109181
+  },
+  "star": {
+    "error_code": "OUTLINE_FAMILY_MISMATCH",
+    "best_rms_mm": 1.70101
+  },
+  "v24": {
+    "pending": {
+      "part_id": "v24_boardless_original_r2",
+      "visible_length_mm": 14.9535,
+      "occluded_ends": [
+        "head"
+      ],
+      "rim_sha256": "b61da2b3e94babf2d4abe3b9ae4772c2a5796add1ebda14e022a3ac59cce313b",
+      "source_sha256": {
+        "v24_p11": "796f6816d1dcf8cf58c70ae034c3ebea2836cee65dd84bad9166c7f2d9d81921",
+        "v24_p13": "3f4426dc914ab0fa0ea5b722ed5ee4a8bf7331f1051d9c390e798684711eb28e",
+        "v24_p10": "a8e72bdc82cfd313ee0ba1a647fe7afe9ad17b5e69312c32eebae2cf6392555e",
+        "v24_p12": "9b48a39323114e49d9cfb4724ba3ec91c17d2f59205d16f2f2c21163e42ab721",
+        "v24_p9": "d9134b045969bda151652cc1b5bde9ba5bfe150ade734a0d9c7ae70c0d9ed905"
+      },
+      "family": "straight_rounded_tab",
+      "cache_sha256": "da3ce1ab0b77f1b1adee14eddaf3f8e3f91593105f5af01dacad3fdf72f84ab1",
+      "prompt": "可见轮廓拟合长度 14.9535 mm；头端被遮挡，无法推断总长。请输入实测总长（mm），或补拍两端无遮挡的正面照片。",
+      "receipt": {
+        "schema": "photocad.human_confirmation",
+        "schema_version": 1,
+        "confirmation_id": "confirm.body.length",
+        "subject_kind": "dimension",
+        "subject_id": "body.length",
+        "status": "pending_user",
+        "decided_by": null,
+        "timestamp": null,
+        "binding": {
+          "dimension_ledger_head_hash": "c505cdb8f7de3a3f47dcfcc1046c601ee2487b72fc735c5aab1116aa9a7db369",
+          "audit_hash": "457a4352405956e0d5e8910f667e4445698aca8ecb211e1448299f2b612943d1"
+        }
+      },
+      "length_mm": null
+    },
+    "p9": {
+      "status": "VIEW_UNUSABLE_EDGE_ON",
+      "usable": false,
+      "reasons": [
+        "part covers 0.1549 % of the frame (< 0.20 %)",
+        "detection fragmented: main component holds 48.1 % of part pixels (< 50 %)",
+        "detection covers 1.9 % of the expected part area (CAD / sibling views) (< 50 %)"
+      ],
+      "metrics": {
+        "image_px": 3000000,
+        "fg_px": 8757,
+        "n_components": 22,
+        "main_px": 4212,
+        "filled_px": 4646,
+        "part_image_frac": 0.001549,
+        "main_share": 0.481,
+        "long_side_px": 137.39,
+        "short_side_px": 58.01,
+        "aspect": 2.369,
+        "aspect_limit": 6.0,
+        "expected_part_px": 246119.0,
+        "expected_coverage": 0.0189
+      },
+      "suggestion": "re-shoot this view with the camera within 60 deg of the part's face normal (face-on or oblique, not edge-on), the whole part in frame and filling a fair share of it; edge-on views do not enter 2D measurement"
+    },
+    "rms_mm": 0.03798,
+    "fixture_only": {
+      "part_id": "v24_boardless_original_r2",
+      "visible_length_mm": 14.9535,
+      "occluded_ends": [
+        "head"
+      ],
+      "rim_sha256": "b61da2b3e94babf2d4abe3b9ae4772c2a5796add1ebda14e022a3ac59cce313b",
+      "source_sha256": {
+        "v24_p11": "796f6816d1dcf8cf58c70ae034c3ebea2836cee65dd84bad9166c7f2d9d81921",
+        "v24_p13": "3f4426dc914ab0fa0ea5b722ed5ee4a8bf7331f1051d9c390e798684711eb28e",
+        "v24_p10": "a8e72bdc82cfd313ee0ba1a647fe7afe9ad17b5e69312c32eebae2cf6392555e",
+        "v24_p12": "9b48a39323114e49d9cfb4724ba3ec91c17d2f59205d16f2f2c21163e42ab721",
+        "v24_p9": "d9134b045969bda151652cc1b5bde9ba5bfe150ade734a0d9c7ae70c0d9ed905"
+      },
+      "family": "straight_rounded_tab",
+      "cache_sha256": "da3ce1ab0b77f1b1adee14eddaf3f8e3f91593105f5af01dacad3fdf72f84ab1",
+      "prompt": "可见轮廓拟合长度 14.9535 mm；头端被遮挡，无法推断总长。请输入实测总长（mm），或补拍两端无遮挡的正面照片。",
+      "receipt": {
+        "schema": "photocad.human_confirmation",
+        "schema_version": 1,
+        "confirmation_id": "confirm.body.length",
+        "subject_kind": "dimension",
+        "subject_id": "body.length",
+        "status": "overridden",
+        "decided_by": "acceptance_fixture",
+        "timestamp": "2026-12-12T05:05:39.788152+00:00",
+        "binding": {
+          "dimension_ledger_head_hash": "c505cdb8f7de3a3f47dcfcc1046c601ee2487b72fc735c5aab1116aa9a7db369",
+          "audit_hash": "457a4352405956e0d5e8910f667e4445698aca8ecb211e1448299f2b612943d1"
+        }
+      },
+      "length_mm": 18.0
+    },
+    "watertight": {
+      "brep_valid": true,
+      "solids": 1,
+      "shells": 1,
+      "shells_closed": true,
+      "faces": 122,
+      "edges": 270,
+      "free_edges": 0,
+      "edges_not_two_faces": 0,
+      "free_bounds_edges": 0,
+      "volume_mm3": 69.76441928214618,
+      "step_roundtrip": {
+        "brep_valid": true,
+        "solids": 1,
+        "shells": 1,
+        "shells_closed": true,
+        "faces": 122,
+        "edges": 270,
+        "free_edges": 0,
+        "edges_not_two_faces": 0,
+        "free_bounds_edges": 0,
+        "volume_mm3": 69.76441930023122,
+        "volume_rel_diff": 2.5923022846687774e-10,
+        "changed": []
+      },
+      "checks": {
+        "brep_valid": true,
+        "one_solid": true,
+        "one_shell": true,
+        "shells_closed": true,
+        "no_free_edges": true,
+        "edges_two_faces": true,
+        "positive_volume": true,
+        "step_roundtrip_volume": true,
+        "step_roundtrip_topology": true
+      },
+      "failed": [],
+      "watertight": true
+    }
+  },
+  "u50": {
+    "v0.3": {
+      "length_mm": 21.635,
+      "width_max_mm": 8.019,
+      "h_tail_mm": 0.9233,
+      "h_tip_mm": 0.3142,
+      "rail_width_mm": 0.7826
+    },
+    "input_sha256": {
+      "v2_front_bare": "ca6a58f97f9837fd8dc12ff359aa40067e11845dbfe1e6705eb2536540c30b90",
+      "v2_side_bare": "f6dffecff6cd6b753acab29d8751fc7329ff7cb533fe5dad0d6b715403891349",
+      "v2_oblique_phone_sharp": "7ee1bbf4f79c35b6659c516ad75b25cc4bd77eca567d4a53875c5f7fc9823551",
+      "v2_oblique_cam_blur": "351428ce79d3441c44cd681dc4663bc486e372e2d51f223972a12d5f585796c5",
+      "v03_front_matte": "5ca8297c458a696eee9172589296cccb53585d485a291409ffe74fae49ba66a1",
+      "v04_oblique_right": "5b757b91ae5104476490d0306b1ef7c70d9b55a071a01cebbb7a56a7cd2e6e69",
+      "v05_oblique_left": "cf43a5493b767b38c53d46d574b01c5eacef4f8c1f1a32facd5106cc717a074a",
+      "v06_side_matte": "fe86310cb2b07fab845a19ecefafa2ddb66665ad2a33cc62acf6101bc77a8d57"
+    },
+    "u50_sam3": {
+      "dims_mm": {
+        "length_mm": 21.635,
+        "width_max_mm": 8.019,
+        "h_tail_mm": 0.9233,
+        "h_tip_mm": 0.3142,
+        "rail_width_mm": 0.7826
+      },
+      "delta_mm": {
+        "length_mm": 0.0,
+        "width_max_mm": 0.0,
+        "h_tail_mm": 0.0,
+        "h_tip_mm": 0.0,
+        "rail_width_mm": 0.0
+      },
+      "rms_mm": 0.03419,
+      "variant": "two_line_knee",
+      "decisions": [
+        "preserve",
+        "preserve"
+      ],
+      "ops": 43,
+      "rounds_applied": 14,
+      "rounds_total": 26,
+      "preview_exclusions": [
+        {
+          "op": 33,
+          "reason": "OCCT native access violation in BRepFilletAPI.Build (0xc0000005)"
+        },
+        {
+          "op": 34,
+          "reason": "OCCT native access violation in BRepFilletAPI.Build (0xc0000005)"
+        }
+      ],
+      "coupling_ok": true,
+      "skipped": [
+        {
+          "op": 19,
+          "kind": "emboss",
+          "label": "压字凹刻_正面"
+        },
+        {
+          "op": 20,
+          "kind": "emboss",
+          "label": "压字凹刻_背面"
+        },
+        {
+          "op": 21,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶根部_正面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 22,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶根部_背面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 23,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶上沿_正面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 24,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶上沿_背面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 31,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆凸台上沿_正面",
+          "why": "OCCT fillet of 6 edges (0.04 mm) did not build"
+        },
+        {
+          "op": 32,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆凸台上沿_背面",
+          "why": "OCCT fillet of 6 edges (0.04 mm) did not build"
+        },
+        {
+          "op": 33,
+          "kind": "unsupported_recess_lip_fillet",
+          "label": "棱边倒圆_防滑凹区顶沿_正面"
+        },
+        {
+          "op": 34,
+          "kind": "unsupported_recess_lip_fillet",
+          "label": "棱边倒圆_防滑凹区顶沿_背面"
+        },
+        {
+          "op": 35,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆内壁斜接棱_正面",
+          "why": "along_loop keys ['near'] are not replayed"
+        },
+        {
+          "op": 36,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆内壁斜接棱_背面",
+          "why": "along_loop keys ['near'] are not replayed"
+        },
+        {
+          "op": 39,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_框条内盆及尾杆内壁根部_正面",
+          "why": "expected_edges 4 but the picked edges cover 6 loop segments (16 B-rep edges)"
+        },
+        {
+          "op": 40,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_框条内盆及尾杆内壁根部_背面",
+          "why": "expected_edges 4 but the picked edges cover 6 loop segments (14 B-rep edges)"
+        }
+      ],
+      "watertight": {
+        "brep_valid": true,
+        "solids": 1,
+        "shells": 1,
+        "shells_closed": true,
+        "faces": 441,
+        "edges": 1060,
+        "free_edges": 0,
+        "edges_not_two_faces": 0,
+        "free_bounds_edges": 0,
+        "volume_mm3": 143.82265515688607,
+        "step_roundtrip": {
+          "brep_valid": true,
+          "solids": 1,
+          "shells": 1,
+          "shells_closed": true,
+          "faces": 441,
+          "edges": 1066,
+          "free_edges": 0,
+          "edges_not_two_faces": 0,
+          "free_bounds_edges": 0,
+          "volume_mm3": 143.82260965593875,
+          "volume_rel_diff": 3.163684280002591e-07,
+          "changed": []
+        },
+        "checks": {
+          "brep_valid": true,
+          "one_solid": true,
+          "one_shell": true,
+          "shells_closed": true,
+          "no_free_edges": true,
+          "edges_two_faces": true,
+          "positive_volume": true,
+          "step_roundtrip_volume": true,
+          "step_roundtrip_topology": true
+        },
+        "failed": [],
+        "watertight": true
+      },
+      "geometry_op_changes_vs_archive": []
+    },
+    "u50_v2_final": {
+      "dims_mm": {
+        "length_mm": 21.7093,
+        "width_max_mm": 8.0417,
+        "h_tail_mm": 0.9227,
+        "h_tip_mm": 0.3105,
+        "rail_width_mm": 0.9561
+      },
+      "delta_mm": {
+        "length_mm": 0.0743,
+        "width_max_mm": 0.0227,
+        "h_tail_mm": -0.0006,
+        "h_tip_mm": -0.0037,
+        "rail_width_mm": 0.1735
+      },
+      "rms_mm": 0.02397,
+      "variant": "two_line_knee",
+      "decisions": [
+        "preserve",
+        "preserve"
+      ],
+      "ops": 43,
+      "rounds_applied": 14,
+      "rounds_total": 26,
+      "preview_exclusions": [
+        {
+          "op": 33,
+          "reason": "OCCT native access violation in BRepFilletAPI.Build (0xc0000005)"
+        },
+        {
+          "op": 34,
+          "reason": "OCCT native access violation in BRepFilletAPI.Build (0xc0000005)"
+        }
+      ],
+      "coupling_ok": true,
+      "skipped": [
+        {
+          "op": 19,
+          "kind": "emboss",
+          "label": "压字凹刻_正面"
+        },
+        {
+          "op": 20,
+          "kind": "emboss",
+          "label": "压字凹刻_背面"
+        },
+        {
+          "op": 21,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶根部_正面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 22,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶根部_背面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 23,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶上沿_正面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 24,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_头耳台阶上沿_背面",
+          "why": "along_loop: op 3 is not a plain XY extrude (tilted frames are not replayed)"
+        },
+        {
+          "op": 31,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆凸台上沿_正面",
+          "why": "OCCT fillet of 6 edges (0.04 mm) did not build"
+        },
+        {
+          "op": 32,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆凸台上沿_背面",
+          "why": "OCCT fillet of 6 edges (0.04 mm) did not build"
+        },
+        {
+          "op": 33,
+          "kind": "unsupported_recess_lip_fillet",
+          "label": "棱边倒圆_防滑凹区顶沿_正面"
+        },
+        {
+          "op": 34,
+          "kind": "unsupported_recess_lip_fillet",
+          "label": "棱边倒圆_防滑凹区顶沿_背面"
+        },
+        {
+          "op": 35,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆内壁斜接棱_正面",
+          "why": "along_loop keys ['near'] are not replayed"
+        },
+        {
+          "op": 36,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_尾杆内壁斜接棱_背面",
+          "why": "along_loop keys ['near'] are not replayed"
+        },
+        {
+          "op": 39,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_框条内盆及尾杆内壁根部_正面",
+          "why": "expected_edges 4 but the picked edges cover 6 loop segments (16 B-rep edges)"
+        },
+        {
+          "op": 40,
+          "kind": "edge_treat",
+          "label": "棱边倒圆_框条内盆及尾杆内壁根部_背面",
+          "why": "expected_edges 4 but the picked edges cover 6 loop segments (14 B-rep edges)"
+        }
+      ],
+      "watertight": {
+        "brep_valid": true,
+        "solids": 1,
+        "shells": 1,
+        "shells_closed": true,
+        "faces": 410,
+        "edges": 1002,
+        "free_edges": 0,
+        "edges_not_two_faces": 0,
+        "free_bounds_edges": 0,
+        "volume_mm3": 154.50617274923002,
+        "step_roundtrip": {
+          "brep_valid": true,
+          "solids": 1,
+          "shells": 1,
+          "shells_closed": true,
+          "faces": 410,
+          "edges": 1003,
+          "free_edges": 0,
+          "edges_not_two_faces": 0,
+          "free_bounds_edges": 0,
+          "volume_mm3": 154.50610639144426,
+          "volume_rel_diff": 4.2948307225787005e-07,
+          "changed": []
+        },
+        "checks": {
+          "brep_valid": true,
+          "one_solid": true,
+          "one_shell": true,
+          "shells_closed": true,
+          "no_free_edges": true,
+          "edges_two_faces": true,
+          "positive_volume": true,
+          "step_roundtrip_volume": true,
+          "step_roundtrip_topology": true
+        },
+        "failed": [],
+        "watertight": true
+      }
+    }
+  }
+}

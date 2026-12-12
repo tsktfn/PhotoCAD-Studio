@@ -1,0 +1,493 @@
+{
+ "schema": "photocad_studio.creo_live_summary/1",
+ "generated": "2026-12-12T14:54:47",
+ "part": "u50 (v0.3 signed geometry)",
+ "source_dir": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff",
+ "note": "condensed from each standard's drawing_handoff_receipt.json (Creo 12.4 session on the CAD machine); values are copied, not recomputed",
+ "comparison_png": "/demo/creo_live/u50_creo_live_gb_vs_jis.png",
+ "comparison_thumb": "/demo/creo_live/web/u50_creo_live_gb_vs_jis_thumb.jpg",
+ "sheets": [
+  {
+   "key": "gb",
+   "standard": "gb_t_a4",
+   "family": "GB",
+   "projection": "first_angle",
+   "general_tolerance": "GB/T 1804-m",
+   "diameter_symbol": "Ø",
+   "language": "zh",
+   "line_thick_mm": 0.5,
+   "line_thin_mm": 0.25,
+   "sheet": {
+    "size": "A4",
+    "scale": "4:1",
+    "border_mm": [
+     25,
+     5,
+     292,
+     205
+    ],
+    "binding_margin": true
+   },
+   "ok": true,
+   "errors": [],
+   "must_show": {
+    "hits": 11,
+    "total": 11,
+    "dims": [
+     {
+      "key": "overall.W",
+      "label_cn": "总宽",
+      "text": "8",
+      "value_mm": 8,
+      "step_measured_mm": 7.99999999999,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.2723
+     },
+     {
+      "key": "overall.L",
+      "label_cn": "总长",
+      "text": "21.6",
+      "value_mm": 21.6,
+      "step_measured_mm": 21.600000000000005,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.932
+     },
+     {
+      "key": "front.hole0.W",
+      "label_cn": "弧边孔宽",
+      "text": "4.03",
+      "value_mm": 4.028917,
+      "step_measured_mm": 4.0289166572096,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.8402
+     },
+     {
+      "key": "front.hole0.L",
+      "label_cn": "弧边孔长",
+      "text": "6.61",
+      "value_mm": 6.611141,
+      "step_measured_mm": 6.611141000000002,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.6697
+     },
+     {
+      "key": "front.hole1.W",
+      "label_cn": "方孔宽",
+      "text": "5.03",
+      "value_mm": 5.030595,
+      "step_measured_mm": 5.030594842358,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9714
+     },
+     {
+      "key": "front.hole1.L",
+      "label_cn": "方孔长",
+      "text": "4.57",
+      "value_mm": 4.567186,
+      "step_measured_mm": 4.567186000001,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.8481
+     },
+     {
+      "key": "front.pos.L.0",
+      "label_cn": "方孔距尾端",
+      "text": "1.04",
+      "value_mm": 1.040614,
+      "step_measured_mm": 1.0406140000000001,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 1.1236
+     },
+     {
+      "key": "front.pos.L.1",
+      "label_cn": "弧边孔距头端",
+      "text": "0.64",
+      "value_mm": 0.643656,
+      "step_measured_mm": 0.6436560000000036,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 1.0317
+     },
+     {
+      "key": "overall.T",
+      "label_cn": "总厚",
+      "text": "2.25",
+      "value_mm": 2.25,
+      "step_measured_mm": 2.25,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9058
+     },
+     {
+      "key": "A-A.step0",
+      "label_cn": "剖面台阶 1",
+      "text": "1.27",
+      "value_mm": 1.268968,
+      "step_measured_mm": 1.268968,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9976
+     },
+     {
+      "key": "A-A.step1",
+      "label_cn": "剖面台阶 2",
+      "text": "1.43",
+      "value_mm": 1.428968,
+      "step_measured_mm": 1.4289679999999998,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9898
+     }
+    ]
+   },
+   "pdf_check": {
+    "passed": true,
+    "dpi": 300,
+    "text_objects": 56,
+    "text_overlaps": 0,
+    "text_on_view": 0,
+    "text_outside_frame": 0,
+    "text_on_frame_or_witness_lines": 0
+   },
+   "geometry_check": {
+    "method": "STEP: XY closed wires at Z=1.125; X=0 intersections along Z at Y=0.3698, 9.2439 and 13.9892 mm",
+    "max_error_mm": 3.4279039606843753e-07,
+    "max_error_nm": 0.343,
+    "signed_volume_mm3": 142.452042,
+    "output_volume_mm3": 142.452042,
+    "valid_single_solid": true
+   },
+   "frame": {
+    "name": "gb_t_a4",
+    "notes_matched": 41,
+    "notes_displayed": 41,
+    "notes_text_same": 41,
+    "scale_read_back": "4:1",
+    "font": "simhei.ttf",
+    "line_widths_mm": {
+     "0.5": 16,
+     "0.25": 54
+    }
+   },
+   "views": [
+    "front",
+    "A-A",
+    "back",
+    "end",
+    "iso"
+   ],
+   "detail_options": {
+    "requested": 17,
+    "imported": true,
+    "ok": true
+   },
+   "substitutions": [],
+   "limitations": [
+    "Datum points encode this signed geometry, not future curve extrema. Regenerate after changes.",
+    "Short-span arrows are native sheet detail entities at measured dimension endpoints.",
+    "The plotting pen applies visible-geometry weight to some detail entities, including the internal title grid.",
+    "Only the handoff must_show set is mandatory. The legacy plan list is not merged."
+   ],
+   "live": {
+    "creo_version": "12.4",
+    "started": "2026-12-12T13:31:19+08:00",
+    "finished": "2026-12-12T13:31:53+08:00",
+    "session_seconds": 33.3,
+    "total_seconds": 34.4,
+    "lock_released": true
+   },
+   "files": {
+    "pdf": {
+     "file": "u50_v03_gb-creo12_4.pdf",
+     "url": "/demo/creo_live/u50_v03_gb-creo12_4.pdf",
+     "bytes": 178092,
+     "receipt_sha256": "f2d00258161987e5da5c4b03e1b7a1dcf90d2ae59534345302471da59014895f",
+     "copy_sha256": "f2d00258161987e5da5c4b03e1b7a1dcf90d2ae59534345302471da59014895f",
+     "receipt_sha256_match": true
+    },
+    "png": {
+     "file": "u50_v03_gb-creo12_4.png",
+     "url": "/demo/creo_live/u50_v03_gb-creo12_4.png",
+     "bytes": 547031,
+     "receipt_sha256": "f55c8b37b079f6161c27f09ef8aced96a0cb308855a349cd9f879d255161f5f9",
+     "copy_sha256": "f55c8b37b079f6161c27f09ef8aced96a0cb308855a349cd9f879d255161f5f9",
+     "receipt_sha256_match": true
+    }
+   },
+   "receipt_sha256": "022d54ecdb1caa183bd4eb52779d7c54bc5047e4a3346a09d08026633561749e"
+  },
+  {
+   "key": "jis",
+   "standard": "jis_b0001_a4",
+   "family": "JIS",
+   "projection": "third_angle",
+   "general_tolerance": "JIS B 0405-m",
+   "diameter_symbol": "φ",
+   "language": "ja",
+   "line_thick_mm": 0.35,
+   "line_thin_mm": 0.18,
+   "sheet": {
+    "size": "A4",
+    "scale": "5:1",
+    "border_mm": [
+     10,
+     10,
+     287,
+     200
+    ],
+    "binding_margin": false
+   },
+   "ok": true,
+   "errors": [],
+   "must_show": {
+    "hits": 11,
+    "total": 11,
+    "dims": [
+     {
+      "key": "overall.W",
+      "label_cn": "总宽",
+      "text": "8",
+      "value_mm": 8,
+      "step_measured_mm": 7.99999999999,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.2723
+     },
+     {
+      "key": "overall.L",
+      "label_cn": "总长",
+      "text": "21.6",
+      "value_mm": 21.6,
+      "step_measured_mm": 21.600000000000005,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.932
+     },
+     {
+      "key": "front.hole0.W",
+      "label_cn": "弧边孔宽",
+      "text": "4.03",
+      "value_mm": 4.028917,
+      "step_measured_mm": 4.0289166572096,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.8402
+     },
+     {
+      "key": "front.hole0.L",
+      "label_cn": "弧边孔长",
+      "text": "6.61",
+      "value_mm": 6.611141,
+      "step_measured_mm": 6.611141000000002,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.6697
+     },
+     {
+      "key": "front.hole1.W",
+      "label_cn": "方孔宽",
+      "text": "5.03",
+      "value_mm": 5.030595,
+      "step_measured_mm": 5.030594842358,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9714
+     },
+     {
+      "key": "front.hole1.L",
+      "label_cn": "方孔长",
+      "text": "4.57",
+      "value_mm": 4.567186,
+      "step_measured_mm": 4.567186000001,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.8481
+     },
+     {
+      "key": "front.pos.L.0",
+      "label_cn": "方孔距尾端",
+      "text": "1.04",
+      "value_mm": 1.040614,
+      "step_measured_mm": 1.0406140000000001,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 1.1236
+     },
+     {
+      "key": "front.pos.L.1",
+      "label_cn": "弧边孔距头端",
+      "text": "0.64",
+      "value_mm": 0.643656,
+      "step_measured_mm": 0.6436560000000036,
+      "view": "front",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 1.0318
+     },
+     {
+      "key": "overall.T",
+      "label_cn": "总厚",
+      "text": "2.25",
+      "value_mm": 2.25,
+      "step_measured_mm": 2.25,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9058
+     },
+     {
+      "key": "A-A.step0",
+      "label_cn": "剖面台阶 1",
+      "text": "1.27",
+      "value_mm": 1.268968,
+      "step_measured_mm": 1.268968,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9976
+     },
+     {
+      "key": "A-A.step1",
+      "label_cn": "剖面台阶 2",
+      "text": "1.43",
+      "value_mm": 1.428968,
+      "step_measured_mm": 1.4289679999999998,
+      "view": "A-A",
+      "placed": true,
+      "hit": true,
+      "pdf_hit": true,
+      "pdf_ink_center_error_mm": 0.9897
+     }
+    ]
+   },
+   "pdf_check": {
+    "passed": true,
+    "dpi": 300,
+    "text_objects": 47,
+    "text_overlaps": 0,
+    "text_on_view": 0,
+    "text_outside_frame": 0,
+    "text_on_frame_or_witness_lines": 0
+   },
+   "geometry_check": {
+    "method": "STEP: XY closed wires at Z=1.125; X=0 intersections along Z at Y=0.3698, 9.2439 and 13.9892 mm",
+    "max_error_mm": 3.427903996211512e-07,
+    "max_error_nm": 0.343,
+    "signed_volume_mm3": 142.452042,
+    "output_volume_mm3": 142.452042,
+    "valid_single_solid": true
+   },
+   "frame": {
+    "name": "jis_b0001_a4",
+    "notes_matched": 33,
+    "notes_displayed": 33,
+    "notes_text_same": 33,
+    "scale_read_back": "5:1",
+    "font": "simhei.ttf",
+    "line_widths_mm": {
+     "0.35": 14,
+     "0.18": 65,
+     "0.5": 2,
+     "0.25": 2
+    }
+   },
+   "views": [
+    "front",
+    "A-A",
+    "back",
+    "end",
+    "iso"
+   ],
+   "detail_options": {
+    "requested": 17,
+    "imported": true,
+    "ok": true
+   },
+   "substitutions": [
+    {
+     "original": "3. 有害な割れ・バリ・ひけなきこと。",
+     "rendered": "3. 有害な割れ·バリ·ひけなきこと。",
+     "reason": "SimHei lacks U+30FB"
+    }
+   ],
+   "limitations": [
+    "Datum points encode this signed geometry, not future curve extrema. Regenerate after changes.",
+    "Short-span arrows are native sheet detail entities at measured dimension endpoints.",
+    "The plotting pen applies visible-geometry weight to some detail entities, including the internal title grid.",
+    "Only the handoff must_show set is mandatory. The legacy plan list is not merged."
+   ],
+   "live": {
+    "creo_version": "12.4",
+    "started": "2026-12-12T13:30:23+08:00",
+    "finished": "2026-12-12T13:31:01+08:00",
+    "session_seconds": 36.5,
+    "total_seconds": 37.7,
+    "lock_released": true
+   },
+   "files": {
+    "pdf": {
+     "file": "u50_v03_jis-creo12_4.pdf",
+     "url": "/demo/creo_live/u50_v03_jis-creo12_4.pdf",
+     "bytes": 178610,
+     "receipt_sha256": "160922ff83c291725947a87ff459583079f6c610febfb716cbb3d0042c20d336",
+     "copy_sha256": "160922ff83c291725947a87ff459583079f6c610febfb716cbb3d0042c20d336",
+     "receipt_sha256_match": true
+    },
+    "png": {
+     "file": "u50_v03_jis-creo12_4.png",
+     "url": "/demo/creo_live/u50_v03_jis-creo12_4.png",
+     "bytes": 656152,
+     "receipt_sha256": "bc93ee022145c96fc036e6f2e2016f6997dcce82209736336087f3d13779b3ab",
+     "copy_sha256": "bc93ee022145c96fc036e6f2e2016f6997dcce82209736336087f3d13779b3ab",
+     "receipt_sha256_match": true
+    }
+   },
+   "receipt_sha256": "4e5c37881c1a189e01528a67568d40b7a0f66f595d51601166ab34500e308bb3"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "schema": "photocad_studio.aoi_inspection/1",
  "mode": "live_cpu",
- "created": "2026-12-11T17:11:05Z",
+ "created": "2026-12-12T06:55:30Z",
  "source": {
   "kind": "sample",
   "sample_id": "syn_hard_19",
@@ -12,9 +12,9 @@
  },
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -36,33 +36,33 @@
   "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
  },
  "timing_ms": {
-  "decode": 6.7,
-  "preprocess": 23.7,
-  "inference": 6517.2,
-  "postprocess": 95.2,
-  "total": 6688.3
+  "decode": 4.4,
+  "preprocess": 13.4,
+  "inference": 4749.7,
+  "postprocess": 54.2,
+  "total": 4845.4
  },
  "class_pixels": {
-  "background": 19261,
-  "good_metal": 1027708,
-  "scratch": 1607,
+  "background": 19195,
+  "good_metal": 1027850,
+  "scratch": 1531,
   "dent_pit": 0,
   "burr_chip": 0,
   "stain_blister": 0
  },
  "class_pct_of_image": {
-  "background": 1.8369,
-  "good_metal": 98.0099,
-  "scratch": 0.1533,
+  "background": 1.8306,
+  "good_metal": 98.0234,
+  "scratch": 0.146,
   "dent_pit": 0.0,
   "burr_chip": 0.0,
   "stain_blister": 0.0
  },
- "part_px": 1029315,
- "defect_px": 1607,
- "defect_pct_of_part": 0.1561,
+ "part_px": 1029381,
+ "defect_px": 1531,
+ "defect_pct_of_part": 0.1487,
  "defect_pct_by_class_of_part": {
-  "scratch": 0.1561,
+  "scratch": 0.1487,
   "dent_pit": 0.0,
   "burr_chip": 0.0,
   "stain_blister": 0.0
@@ -70,7 +70,7 @@
  "components": [
   {
    "class": "scratch",
-   "area_px": 1607,
+   "area_px": 1531,
    "bbox": [
     537,
     566,
@@ -106,21 +106,21 @@
  "ground_truth": {
   "per_class": {
    "background": {
-    "iou": 0.9944,
+    "iou": 0.9912,
     "gt_px": 19336,
-    "pred_px": 19261,
-    "recall": 0.9952
+    "pred_px": 19195,
+    "recall": 0.9919
    },
    "good_metal": {
     "iou": 0.9996,
     "gt_px": 1027909,
-    "pred_px": 1027708,
-    "recall": 0.9997
+    "pred_px": 1027850,
+    "recall": 0.9998
    },
    "scratch": {
     "iou": 0.0,
     "gt_px": 0,
-    "pred_px": 1607,
+    "pred_px": 1531,
     "recall": null
    },
    "burr_chip": {
@@ -131,10 +131,10 @@
    }
   },
   "defect_any": {
-   "iou": 0.8271,
+   "iou": 0.8596,
    "note": null,
    "gt_px": 1331,
-   "pred_px": 1607
+   "pred_px": 1531
   },
   "gt_defect_classes": [
    "burr_chip"

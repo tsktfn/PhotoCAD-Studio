@@ -8,6 +8,8 @@ import { api, call, contractEndpoints, type CallResult } from '../lib/api';
 import { DATA, DELIVER_DIR, loadJson } from '../lib/data';
 import { MilpPanel, MilpSheet, STRESS, StressGrid, StressPanel, stressRect, useMilp } from './DrawingViews';
 import { StdPanel, StdSheetView, useStandards, type StdKey, type StdPart } from './DrawingStandards';
+import { useCreoLive, type StdSource } from './CreoLive';
+import { ReleaseBundleCard } from './ReleaseBundle';
 
 type Sheet = 'creo' | 'milp' | 'stress' | 'std';
 const SHEET_HEAD: Record<Sheet, { eyebrow: string; title: string; lede: string }> = {
@@ -29,7 +31,7 @@ const SHEET_HEAD: Record<Sheet, { eyebrow: string; title: string; lede: string }
   std: {
     eyebrow: 'STEP 05 · 多标准出图',
     title: 'GB/T 4458 × JIS B 0001 × ASME Y14.5',
-    lede: '同一零件、同一排版器，一键切换三套制图标准：投影法符号、图框与装订边、标题栏语言、一般公差标准随标准切换，每张都做零碰撞与逐项合规检查。',
+    lede: '同一零件、同一排版器，一键切换三套制图标准：投影法符号、图框与装订边、标题栏语言、一般公差标准随标准切换，每张都做零碰撞与逐项合规检查。U50 的 GB/T 与 JIS 另可切到 Creo 12.4 实机原生 PDF 对照。',
   },
 };
 
@@ -77,6 +79,8 @@ export function Step5Delivery({ ctx }: { ctx: AppCtx }) {
   const stds = useStandards();
   const [std, setStd] = useState<StdKey>('gb_t_a4');
   const [stdPart, setStdPart] = useState<StdPart>('u50');
+  const [stdSrc, setStdSrc] = useState<StdSource>('vector');
+  const creo = useCreoLive();
   const pickStress = (i: number | null) => {
     setStressPick(i);
     setStressFocus(i === null ? { x: 0, y: 0, w: 3262, h: 3285, nonce: Date.now() } : stressRect(i));
@@ -185,14 +189,16 @@ export function Step5Delivery({ ctx }: { ctx: AppCtx }) {
           {sheet === 'creo' ? <PdfViewer url={`${DELIVER_DIR}ykk_u50_v2-creo12_4.pdf`} /> : null}
           {sheet === 'milp' ? <MilpSheet m={milp} highlight={hl} locate={locate} /> : null}
           {sheet === 'stress' ? <StressGrid focus={stressFocus} /> : null}
-          {sheet === 'std' ? <StdSheetView doc={stds.doc} part={stdPart} std={std} onStd={setStd} onPart={setStdPart} /> : null}
+          {sheet === 'std' ? (
+            <StdSheetView doc={stds.doc} part={stdPart} std={std} onStd={setStd} onPart={setStdPart} src={stdSrc} onSrc={setStdSrc} creo={creo.doc} />
+          ) : null}
         </div>
       </div>
 
       <aside className="inspector">
         {sheet === 'milp' ? <MilpPanel m={milp} highlight={hl} onHighlight={setHl} onLocate={(text) => setLocate({ text, nonce: Date.now() })} /> : null}
         {sheet === 'stress' ? <StressPanel active={stressPick} onPick={pickStress} /> : null}
-        {sheet === 'std' ? <StdPanel doc={stds.doc} src={stds.src} part={stdPart} std={std} onStd={setStd} /> : null}
+        {sheet === 'std' ? <StdPanel doc={stds.doc} src={stds.src} part={stdPart} std={std} onStd={setStd} sheetSrc={stdSrc} creo={creo.doc} /> : null}
         <section className="panel">
           <header className="panel-h">
             <h3>交付文件</h3>
@@ -242,6 +248,8 @@ export function Step5Delivery({ ctx }: { ctx: AppCtx }) {
             })}
           </ul>
         </section>
+
+        <ReleaseBundleCard />
 
         <section className="panel">
           <header className="panel-h">

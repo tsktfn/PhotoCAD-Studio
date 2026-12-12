@@ -1,0 +1,335 @@
+{
+  "schema": "photocad_studio.asset_index/1",
+  "version": "0.5.1",
+  "generated": "2026-12-12T14:54:47",
+  "copies": [
+    {
+      "group": "aoi_v11",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_gate3_real_compare.jpg",
+      "target": "/demo/aoi/archive_v11/aoi_v1_1_gate3_real_compare.jpg",
+      "bytes": 770482,
+      "source_sha256": "2c704b4c26f81ff9daf6d34fdf722948ed25805577b8b55ac2e26f2609c7ae64",
+      "sha256": "2c704b4c26f81ff9daf6d34fdf722948ed25805577b8b55ac2e26f2609c7ae64",
+      "match": true,
+      "source_mtime": "2026-12-12T01:50:32"
+    },
+    {
+      "group": "aoi_v11",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_gate3_real_compare.json",
+      "target": "/demo/aoi/archive_v11/aoi_v1_1_gate3_real_compare.json",
+      "bytes": 6460,
+      "source_sha256": "e4b733c9ed64b8851d026bc518c89b98b4d9db5f4bffebca5a113884bdd331ca",
+      "sha256": "e4b733c9ed64b8851d026bc518c89b98b4d9db5f4bffebca5a113884bdd331ca",
+      "match": true,
+      "source_mtime": "2026-12-12T01:50:32"
+    },
+    {
+      "group": "aoi_v11",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_hardneg_compare.jpg",
+      "target": "/demo/aoi/archive_v11/aoi_v1_1_hardneg_compare.jpg",
+      "bytes": 1293507,
+      "source_sha256": "c0ade1e4da204fa1c67681781ae5b03c17db0484300eeb46a3d630cee586b936",
+      "sha256": "c0ade1e4da204fa1c67681781ae5b03c17db0484300eeb46a3d630cee586b936",
+      "match": true,
+      "source_mtime": "2026-12-12T01:51:16"
+    },
+    {
+      "group": "aoi_v11",
+      "source": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_training_curves.png",
+      "target": "/demo/aoi/archive_v11/aoi_v1_1_training_curves.png",
+      "bytes": 232848,
+      "source_sha256": "3460b71e87909b9c04e865fcabd24a481d26f0c72172f5c1c33815c1d3c5de77",
+      "sha256": "3460b71e87909b9c04e865fcabd24a481d26f0c72172f5c1c33815c1d3c5de77",
+      "match": true,
+      "source_mtime": "2026-12-12T01:50:21"
+    },
+    {
+      "group": "creo_live",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_gb_t_a4\\u50_v03_gb-creo12_4.pdf",
+      "target": "/demo/creo_live/u50_v03_gb-creo12_4.pdf",
+      "bytes": 178092,
+      "source_sha256": "f2d00258161987e5da5c4b03e1b7a1dcf90d2ae59534345302471da59014895f",
+      "sha256": "f2d00258161987e5da5c4b03e1b7a1dcf90d2ae59534345302471da59014895f",
+      "match": true,
+      "source_mtime": "2026-12-12T13:34:58"
+    },
+    {
+      "group": "creo_live",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_gb_t_a4\\u50_v03_gb-creo12_4.png",
+      "target": "/demo/creo_live/u50_v03_gb-creo12_4.png",
+      "bytes": 547031,
+      "source_sha256": "f55c8b37b079f6161c27f09ef8aced96a0cb308855a349cd9f879d255161f5f9",
+      "sha256": "f55c8b37b079f6161c27f09ef8aced96a0cb308855a349cd9f879d255161f5f9",
+      "match": true,
+      "source_mtime": "2026-12-12T13:34:58"
+    },
+    {
+      "group": "creo_live",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_jis_b0001_a4\\u50_v03_jis-creo12_4.pdf",
+      "target": "/demo/creo_live/u50_v03_jis-creo12_4.pdf",
+      "bytes": 178610,
+      "source_sha256": "160922ff83c291725947a87ff459583079f6c610febfb716cbb3d0042c20d336",
+      "sha256": "160922ff83c291725947a87ff459583079f6c610febfb716cbb3d0042c20d336",
+      "match": true,
+      "source_mtime": "2026-12-12T13:34:58"
+    },
+    {
+      "group": "creo_live",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_jis_b0001_a4\\u50_v03_jis-creo12_4.png",
+      "target": "/demo/creo_live/u50_v03_jis-creo12_4.png",
+      "bytes": 656152,
+      "source_sha256": "bc93ee022145c96fc036e6f2e2016f6997dcce82209736336087f3d13779b3ab",
+      "sha256": "bc93ee022145c96fc036e6f2e2016f6997dcce82209736336087f3d13779b3ab",
+      "match": true,
+      "source_mtime": "2026-12-12T13:34:58"
+    },
+    {
+      "group": "creo_live",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_creo_live_gb_vs_jis.png",
+      "target": "/demo/creo_live/u50_creo_live_gb_vs_jis.png",
+      "bytes": 1439812,
+      "source_sha256": "3984860029c859e7a97da2656ad755309ae2d396e1584776f82b146f2ede5612",
+      "sha256": "3984860029c859e7a97da2656ad755309ae2d396e1584776f82b146f2ede5612",
+      "match": true,
+      "source_mtime": "2026-12-12T13:35:31"
+    },
+    {
+      "group": "ykk_bundle",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_v12_ykk_release_bundle\\verify_report.json",
+      "target": "/demo/ykk_bundle/verify_report.json",
+      "bytes": 2156,
+      "source_sha256": "556afd259b554dbedef8ffd3fa4063897150237aa0dae654c43a1de28734fc12",
+      "sha256": "556afd259b554dbedef8ffd3fa4063897150237aa0dae654c43a1de28734fc12",
+      "match": true,
+      "source_mtime": "2026-12-12T14:29:03"
+    },
+    {
+      "group": "ykk_bundle",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_v12_ykk_release_bundle\\comparison.json",
+      "target": "/demo/ykk_bundle/comparison.json",
+      "bytes": 567,
+      "source_sha256": "61924a7617323ef8a76da6960012bd3c19e64b5ea74a5ffa0c10ee1117ac856a",
+      "sha256": "61924a7617323ef8a76da6960012bd3c19e64b5ea74a5ffa0c10ee1117ac856a",
+      "match": true,
+      "source_mtime": "2026-12-12T14:29:11"
+    },
+    {
+      "group": "coldstart_e2e",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\acceptance.json",
+      "target": "/demo/coldstart_e2e/acceptance.json",
+      "bytes": 18156,
+      "source_sha256": "cf4fb6a81f143ebe55c73722eb506d6cf5969f7a8aead95bcea59fdd931b9c4e",
+      "sha256": "cf4fb6a81f143ebe55c73722eb506d6cf5969f7a8aead95bcea59fdd931b9c4e",
+      "match": true,
+      "source_mtime": "2026-12-12T13:44:52"
+    },
+    {
+      "group": "coldstart_e2e",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\v24_coldstart_e2e_confirmed.png",
+      "target": "/demo/coldstart_e2e/v24_coldstart_e2e_confirmed.png",
+      "bytes": 124753,
+      "source_sha256": "4c6b4292c8ac821308b8347d1967b0b136ef52a3aef9945d253f7091ba52c9a5",
+      "sha256": "4c6b4292c8ac821308b8347d1967b0b136ef52a3aef9945d253f7091ba52c9a5",
+      "match": true,
+      "source_mtime": "2026-12-12T13:44:49"
+    },
+    {
+      "group": "coldstart_e2e",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\unseen_3parts_e2e_proof.png",
+      "target": "/demo/coldstart_e2e/unseen_3parts_e2e_proof.png",
+      "bytes": 168793,
+      "source_sha256": "af8c218bd74fd5c50ae92ba1355fc525ba20154ad8ec29854658932268ee4d79",
+      "sha256": "af8c218bd74fd5c50ae92ba1355fc525ba20154ad8ec29854658932268ee4d79",
+      "match": true,
+      "source_mtime": "2026-12-12T13:44:49"
+    },
+    {
+      "group": "coldstart_e2e",
+      "source": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\u50_coldstart_sam3_vs_v2.png",
+      "target": "/demo/coldstart_e2e/u50_coldstart_sam3_vs_v2.png",
+      "bytes": 162793,
+      "source_sha256": "a8ed25fc172de9609f8334acd9c6d4b83fcf2a237e021a3f26472820090389fd",
+      "sha256": "a8ed25fc172de9609f8334acd9c6d4b83fcf2a237e021a3f26472820090389fd",
+      "match": true,
+      "source_mtime": "2026-12-12T13:44:51"
+    }
+  ],
+  "derived": [
+    {
+      "group": "aoi_v11",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_gate3_real_compare.jpg",
+      "derived_from_sha256": "2c704b4c26f81ff9daf6d34fdf722948ed25805577b8b55ac2e26f2609c7ae64",
+      "target": "/demo/aoi/archive_v11/web/gate3_real_compare_thumb.jpg",
+      "bytes": 69735,
+      "sha256": "a86300913988d2b4174b664980899a73d696b831a2a09ebb31ed03cd083fdedf",
+      "size_px": [
+        372,
+        700
+      ],
+      "op": "exif-upright, long side <= 700, JPEG q82"
+    },
+    {
+      "group": "aoi_v11",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_hardneg_compare.jpg",
+      "derived_from_sha256": "c0ade1e4da204fa1c67681781ae5b03c17db0484300eeb46a3d630cee586b936",
+      "target": "/demo/aoi/archive_v11/web/hardneg_compare_thumb.jpg",
+      "bytes": 50829,
+      "sha256": "6102b80c967b1c2818107b8494c0b35506677295ef6746751b88881a953b9453",
+      "size_px": [
+        321,
+        700
+      ],
+      "op": "exif-upright, long side <= 700, JPEG q82"
+    },
+    {
+      "group": "aoi_v11",
+      "derived_from": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1\\aoi_v1_1_training_curves.png",
+      "derived_from_sha256": "3460b71e87909b9c04e865fcabd24a481d26f0c72172f5c1c33815c1d3c5de77",
+      "target": "/demo/aoi/archive_v11/web/curves_thumb.jpg",
+      "bytes": 34586,
+      "sha256": "82c415531b3ad7429ee368fcab542f05c8e66e44e525e5b98aa7f9e3254e0b6c",
+      "size_px": [
+        900,
+        265
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "creo_live",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_gb_t_a4\\u50_v03_gb-creo12_4.png",
+      "derived_from_sha256": "f55c8b37b079f6161c27f09ef8aced96a0cb308855a349cd9f879d255161f5f9",
+      "target": "/demo/creo_live/web/u50_v03_gb-creo12_4_thumb.jpg",
+      "bytes": 73787,
+      "sha256": "b84c33ccc25f7130e4dfd71a546922d3d98601b5ce6de60beac7ff3be80a3638",
+      "size_px": [
+        900,
+        637
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "creo_live",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_jis_b0001_a4\\u50_v03_jis-creo12_4.png",
+      "derived_from_sha256": "bc93ee022145c96fc036e6f2e2016f6997dcce82209736336087f3d13779b3ab",
+      "target": "/demo/creo_live/web/u50_v03_jis-creo12_4_thumb.jpg",
+      "bytes": 76664,
+      "sha256": "6805ee684eb5fafb22385d765893d1dec029f8fa7a65ac091ffd76f718bbdb7a",
+      "size_px": [
+        900,
+        637
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "creo_live",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_creo_live_gb_vs_jis.png",
+      "derived_from_sha256": "3984860029c859e7a97da2656ad755309ae2d396e1584776f82b146f2ede5612",
+      "target": "/demo/creo_live/web/u50_creo_live_gb_vs_jis_thumb.jpg",
+      "bytes": 52807,
+      "sha256": "83c9b1b8ad38167ed2b2b3d1c4507261d041b13a38d592b7072cbca89001b8ba",
+      "size_px": [
+        900,
+        318
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "creo_live",
+      "derived_from": [
+        "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_gb_t_a4\\drawing_handoff_receipt.json",
+        "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff\\u50_jis_b0001_a4\\drawing_handoff_receipt.json"
+      ],
+      "derived_from_sha256": [
+        "022d54ecdb1caa183bd4eb52779d7c54bc5047e4a3346a09d08026633561749e",
+        "4e5c37881c1a189e01528a67568d40b7a0f66f595d51601166ab34500e308bb3"
+      ],
+      "target": "/demo/creo_live/creo_live_summary.json",
+      "bytes": 13462,
+      "sha256": "4979a677ac42d57b02db2f539841f9b8bb85f43fe3cc4a00e7d9cbf7cef72cb9",
+      "op": "selected fields of the two drawing hand-off receipts (no absolute paths)"
+    },
+    {
+      "group": "coldstart_e2e",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\v24_coldstart_e2e_confirmed.png",
+      "derived_from_sha256": "4c6b4292c8ac821308b8347d1967b0b136ef52a3aef9945d253f7091ba52c9a5",
+      "target": "/demo/coldstart_e2e/web/v24_coldstart_e2e_confirmed_thumb.jpg",
+      "bytes": 35894,
+      "sha256": "c9d0e4524bbb01af18c0b94ff29a7b7ff669599cc63dea9ea50d2eab81055110",
+      "size_px": [
+        900,
+        443
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "coldstart_e2e",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\unseen_3parts_e2e_proof.png",
+      "derived_from_sha256": "af8c218bd74fd5c50ae92ba1355fc525ba20154ad8ec29854658932268ee4d79",
+      "target": "/demo/coldstart_e2e/web/unseen_3parts_e2e_proof_thumb.jpg",
+      "bytes": 26512,
+      "sha256": "840681f0a9bb205d039cf932ce93de555b4ddfbd35e8fd6809695fc67ef4e361",
+      "size_px": [
+        900,
+        296
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    },
+    {
+      "group": "coldstart_e2e",
+      "derived_from": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e\\u50_coldstart_sam3_vs_v2.png",
+      "derived_from_sha256": "a8ed25fc172de9609f8334acd9c6d4b83fcf2a237e021a3f26472820090389fd",
+      "target": "/demo/coldstart_e2e/web/u50_coldstart_sam3_vs_v2_thumb.jpg",
+      "bytes": 35621,
+      "sha256": "6dc9f975926b87c890fecd5d78a94a1d206f77382c02bf7fbead21b9dc7e82fe",
+      "size_px": [
+        900,
+        443
+      ],
+      "op": "exif-upright, long side <= 900, JPEG q84"
+    }
+  ],
+  "missing": [],
+  "summary": {
+    "copies": 15,
+    "copies_bytes": 5780212,
+    "derived": 10,
+    "sha256_recheck_ok": 15,
+    "sha256_recheck_bad": []
+  },
+  "status": {
+    "aoi_v11": {
+      "available": true,
+      "source_dir": "E:\\PhotoCAD-SynthLab\\outputs\\aoi_v1_1",
+      "files": [
+        "aoi_v1_1_gate3_real_compare.jpg",
+        "aoi_v1_1_gate3_real_compare.json",
+        "aoi_v1_1_hardneg_compare.jpg",
+        "aoi_v1_1_training_curves.png"
+      ]
+    },
+    "creo_live": {
+      "available": true,
+      "sheets": 2,
+      "receipt_sha256_match": true,
+      "source_dir": "E:\\DWG-2D-3D-cache\\photocad_phase2_creo_handoff"
+    },
+    "ykk_bundle": {
+      "available": true,
+      "source_dir": "E:\\DWG-2D-3D-cache\\photocad_v12_ykk_release_bundle",
+      "verify_ok": true,
+      "checks_passed": 10,
+      "checks": 10,
+      "byte_equal": true,
+      "ops": 43
+    },
+    "coldstart_e2e": {
+      "available": true,
+      "figures": [
+        "v24_coldstart_e2e_confirmed.png",
+        "unseen_3parts_e2e_proof.png",
+        "u50_coldstart_sam3_vs_v2.png"
+      ],
+      "source_dir": "E:\\DWG-2D-3D-cache\\photocad_phase1_coldstart_e2e"
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
  "schema": "photocad_studio.aoi_inspection/1",
  "mode": "live_cpu",
- "created": "2026-12-11T17:11:21Z",
+ "created": "2026-12-12T06:55:40Z",
  "source": {
   "kind": "sample",
   "sample_id": "real_v24_p10",
@@ -12,9 +12,9 @@
  },
  "model": {
   "model_id": "metal_aoi_defect",
-  "version": "v1.0",
+  "version": "v1.1",
   "status": "candidate",
-  "onnx_sha256": "2b0857387415e6c2eb4044db68afdd762a684d4a648631ad3d35093b9f8cd4fb",
+  "onnx_sha256": "201acb0e9e1abfc67de3823eeab17ce58ffbc10db3b5cfcf1ed2f97e667d2735",
   "sha256_verified": true,
   "selected_because": "newest version with verified ONNX weights (registry has no accepted version; status candidate)"
  },
@@ -36,707 +36,168 @@
   "input": "1x3x1024x1024 (long side resized to 1024, reflect-padded, ImageNet-normalised)"
  },
  "timing_ms": {
-  "decode": 24.7,
-  "preprocess": 61.8,
-  "inference": 7583.4,
-  "postprocess": 193.9,
-  "total": 7876.4
+  "decode": 12.4,
+  "preprocess": 28.2,
+  "inference": 4674.9,
+  "postprocess": 62.8,
+  "total": 4785.0
  },
  "class_pixels": {
-  "background": 350926,
-  "good_metal": 289446,
-  "scratch": 464,
-  "dent_pit": 0,
-  "burr_chip": 6914,
-  "stain_blister": 138682
+  "background": 453103,
+  "good_metal": 256565,
+  "scratch": 0,
+  "dent_pit": 11162,
+  "burr_chip": 29453,
+  "stain_blister": 36149
  },
  "class_pct_of_image": {
-  "background": 44.6225,
-  "good_metal": 36.805,
-  "scratch": 0.059,
-  "dent_pit": 0.0,
-  "burr_chip": 0.8792,
-  "stain_blister": 17.6343
+  "background": 57.615,
+  "good_metal": 32.6239,
+  "scratch": 0.0,
+  "dent_pit": 1.4193,
+  "burr_chip": 3.7451,
+  "stain_blister": 4.5966
  },
- "part_px": 435506,
- "defect_px": 146060,
- "defect_pct_of_part": 33.538,
+ "part_px": 333329,
+ "defect_px": 76764,
+ "defect_pct_of_part": 23.0295,
  "defect_pct_by_class_of_part": {
-  "scratch": 0.1065,
-  "dent_pit": 0.0,
-  "burr_chip": 1.5876,
-  "stain_blister": 31.8439
+  "scratch": 0.0,
+  "dent_pit": 3.3486,
+  "burr_chip": 8.836,
+  "stain_blister": 10.8448
  },
  "components": [
   {
    "class": "stain_blister",
-   "area_px": 133202,
+   "area_px": 36104,
    "bbox": [
     0,
-    475,
-    378,
-    1024
-   ],
-   "mean_prob": 0.9725
-  },
-  {
-   "class": "burr_chip",
-   "area_px": 3719,
-   "bbox": [
-    342,
-    733,
-    562,
-    819
-   ],
-   "mean_prob": 0.8294
-  },
-  {
-   "class": "burr_chip",
-   "area_px": 2260,
-   "bbox": [
-    188,
-    677,
-    263,
-    765
-   ],
-   "mean_prob": 0.929
-  },
-  {
-   "class": "burr_chip",
-   "area_px": 662,
-   "bbox": [
-    646,
-    714,
-    744,
-    746
-   ],
-   "mean_prob": 0.6441
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 591,
-   "bbox": [
-    562,
-    804,
-    594,
-    861
-   ],
-   "mean_prob": 0.5596
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 586,
-   "bbox": [
-    581,
-    719,
-    643,
-    743
-   ],
-   "mean_prob": 0.6109
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 561,
-   "bbox": [
-    525,
-    794,
-    557,
-    848
-   ],
-   "mean_prob": 0.5597
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 322,
-   "bbox": [
-    545,
-    819,
-    566,
-    848
-   ],
-   "mean_prob": 0.5943
-  },
-  {
-   "class": "burr_chip",
-   "area_px": 212,
-   "bbox": [
-    560,
-    723,
-    592,
-    736
-   ],
-   "mean_prob": 0.622
-  },
-  {
-   "class": "scratch",
-   "area_px": 165,
-   "bbox": [
-    237,
-    508,
-    253,
-    531
-   ],
-   "mean_prob": 0.7986
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 158,
-   "bbox": [
-    497,
-    951,
-    510,
-    969
-   ],
-   "mean_prob": 0.5634
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 129,
-   "bbox": [
-    482,
-    930,
-    495,
-    944
-   ],
-   "mean_prob": 0.5492
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 127,
-   "bbox": [
-    614,
-    820,
-    628,
-    832
-   ],
-   "mean_prob": 0.5737
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 119,
-   "bbox": [
-    516,
-    907,
-    528,
-    920
-   ],
-   "mean_prob": 0.5708
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 117,
-   "bbox": [
-    561,
-    804,
-    573,
-    818
-   ],
-   "mean_prob": 0.544
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 116,
-   "bbox": [
-    589,
-    837,
-    601,
-    850
-   ],
-   "mean_prob": 0.5671
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 112,
-   "bbox": [
-    464,
-    757,
-    476,
-    771
-   ],
-   "mean_prob": 0.5627
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 111,
-   "bbox": [
-    520,
-    805,
-    534,
-    818
-   ],
-   "mean_prob": 0.5573
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 103,
-   "bbox": [
-    552,
-    869,
-    564,
-    881
-   ],
-   "mean_prob": 0.5464
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 100,
-   "bbox": [
-    503,
-    806,
-    515,
-    817
-   ],
-   "mean_prob": 0.5806
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 100,
-   "bbox": [
-    540,
-    854,
-    553,
-    864
-   ],
-   "mean_prob": 0.5545
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 96,
-   "bbox": [
-    511,
-    794,
-    522,
-    807
-   ],
-   "mean_prob": 0.5457
-  },
-  {
-   "class": "scratch",
-   "area_px": 93,
-   "bbox": [
-    294,
-    526,
+    824,
     307,
-    542
-   ],
-   "mean_prob": 0.7681
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 90,
-   "bbox": [
-    523,
-    958,
-    532,
-    971
-   ],
-   "mean_prob": 0.5329
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 80,
-   "bbox": [
-    540,
-    915,
-    551,
-    925
-   ],
-   "mean_prob": 0.5358
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 79,
-   "bbox": [
-    508,
-    766,
-    520,
-    779
-   ],
-   "mean_prob": 0.5511
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 77,
-   "bbox": [
-    613,
-    840,
-    622,
-    850
-   ],
-   "mean_prob": 0.5413
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 76,
-   "bbox": [
-    532,
-    932,
-    541,
-    943
-   ],
-   "mean_prob": 0.5373
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 72,
-   "bbox": [
-    343,
-    1015,
-    358,
     1024
    ],
-   "mean_prob": 0.5458
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 70,
-   "bbox": [
-    673,
-    734,
-    686,
-    743
-   ],
-   "mean_prob": 0.5146
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 69,
-   "bbox": [
-    494,
-    910,
-    501,
-    923
-   ],
-   "mean_prob": 0.5137
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 67,
-   "bbox": [
-    710,
-    741,
-    720,
-    755
-   ],
-   "mean_prob": 0.5106
-  },
-  {
-   "class": "scratch",
-   "area_px": 65,
-   "bbox": [
-    267,
-    527,
-    279,
-    538
-   ],
-   "mean_prob": 0.7728
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 62,
-   "bbox": [
-    532,
-    768,
-    542,
-    777
-   ],
-   "mean_prob": 0.5872
-  },
-  {
-   "class": "scratch",
-   "area_px": 61,
-   "bbox": [
-    280,
-    520,
-    286,
-    538
-   ],
-   "mean_prob": 0.7739
+   "mean_prob": 0.9317
   },
   {
    "class": "burr_chip",
-   "area_px": 59,
+   "area_px": 27638,
    "bbox": [
-    753,
-    743,
-    768,
-    750
+    64,
+    701,
+    429,
+    894
    ],
-   "mean_prob": 0.4416
+   "mean_prob": 0.9631
   },
   {
-   "class": "stain_blister",
-   "area_px": 56,
+   "class": "dent_pit",
+   "area_px": 6741,
    "bbox": [
-    638,
-    826,
-    647,
-    834
+    149,
+    910,
+    281,
+    1021
    ],
-   "mean_prob": 0.5402
+   "mean_prob": 0.8313
   },
   {
-   "class": "stain_blister",
-   "area_px": 52,
+   "class": "dent_pit",
+   "area_px": 3548,
    "bbox": [
-    486,
-    758,
-    497,
-    766
+    166,
+    848,
+    279,
+    919
    ],
-   "mean_prob": 0.5366
+   "mean_prob": 0.7656
   },
   {
-   "class": "stain_blister",
-   "area_px": 52,
+   "class": "burr_chip",
+   "area_px": 1511,
    "bbox": [
-    704,
-    779,
-    712,
-    787
+    265,
+    388,
+    329,
+    444
    ],
-   "mean_prob": 0.5665
+   "mean_prob": 0.8767
   },
   {
-   "class": "stain_blister",
-   "area_px": 52,
+   "class": "dent_pit",
+   "area_px": 314,
    "bbox": [
-    512,
-    821,
-    523,
-    828
-   ],
-   "mean_prob": 0.5073
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 45,
-   "bbox": [
-    598,
-    821,
-    605,
+    146,
+    815,
+    181,
     830
    ],
-   "mean_prob": 0.5043
+   "mean_prob": 0.7628
   },
   {
-   "class": "stain_blister",
-   "area_px": 45,
+   "class": "burr_chip",
+   "area_px": 299,
    "bbox": [
-    658,
-    851,
-    665,
-    859
+    20,
+    862,
+    43,
+    884
    ],
-   "mean_prob": 0.5121
+   "mean_prob": 0.7289
   },
   {
-   "class": "stain_blister",
-   "area_px": 45,
+   "class": "dent_pit",
+   "area_px": 268,
    "bbox": [
-    474,
-    961,
-    481,
-    970
+    39,
+    1011,
+    71,
+    1024
    ],
-   "mean_prob": 0.5215
+   "mean_prob": 0.6769
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 149,
+   "bbox": [
+    31,
+    908,
+    46,
+    922
+   ],
+   "mean_prob": 0.7495
+  },
+  {
+   "class": "dent_pit",
+   "area_px": 121,
+   "bbox": [
+    34,
+    890,
+    46,
+    904
+   ],
+   "mean_prob": 0.6088
   },
   {
    "class": "stain_blister",
    "area_px": 44,
    "bbox": [
-    498,
-    768,
-    504,
-    779
+    183,
+    862,
+    193,
+    873
    ],
-   "mean_prob": 0.5619
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 41,
-   "bbox": [
-    696,
-    754,
-    705,
-    761
-   ],
-   "mean_prob": 0.5279
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 40,
-   "bbox": [
-    506,
-    839,
-    514,
-    846
-   ],
-   "mean_prob": 0.5124
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 39,
-   "bbox": [
-    536,
-    785,
-    544,
-    792
-   ],
-   "mean_prob": 0.5181
-  },
-  {
-   "class": "scratch",
-   "area_px": 37,
-   "bbox": [
-    311,
-    520,
-    316,
-    533
-   ],
-   "mean_prob": 0.7338
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 37,
-   "bbox": [
-    483,
-    817,
-    490,
-    825
-   ],
-   "mean_prob": 0.5279
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 37,
-   "bbox": [
-    508,
-    1017,
-    514,
-    1024
-   ],
-   "mean_prob": 0.5056
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 36,
-   "bbox": [
-    509,
-    936,
-    515,
-    944
-   ],
-   "mean_prob": 0.502
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 35,
-   "bbox": [
-    524,
-    784,
-    530,
-    792
-   ],
-   "mean_prob": 0.5228
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 35,
-   "bbox": [
-    570,
-    795,
-    578,
-    801
-   ],
-   "mean_prob": 0.5148
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 35,
-   "bbox": [
-    481,
-    798,
-    488,
-    805
-   ],
-   "mean_prob": 0.529
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 34,
-   "bbox": [
-    604,
-    805,
-    611,
-    812
-   ],
-   "mean_prob": 0.5149
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 33,
-   "bbox": [
-    573,
-    733,
-    579,
-    741
-   ],
-   "mean_prob": 0.4953
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 32,
-   "bbox": [
-    668,
-    820,
-    674,
-    827
-   ],
-   "mean_prob": 0.5186
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 30,
-   "bbox": [
-    606,
-    739,
-    617,
-    749
-   ],
-   "mean_prob": 0.5147
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 29,
-   "bbox": [
-    712,
-    759,
-    720,
-    764
-   ],
-   "mean_prob": 0.5133
-  },
-  {
-   "class": "stain_blister",
-   "area_px": 29,
-   "bbox": [
-    481,
-    763,
-    487,
-    770
-   ],
-   "mean_prob": 0.5111
+   "mean_prob": 0.53
   }
  ],
- "components_total": 62,
+ "components_total": 11,
  "components_by_class": {
-  "scratch": 5,
-  "dent_pit": 0,
-  "burr_chip": 5,
-  "stain_blister": 52
+  "scratch": 0,
+  "dent_pit": 6,
+  "burr_chip": 3,
+  "stain_blister": 2
  },
- "components_below_threshold": 37,
+ "components_below_threshold": 4,
  "verdict": {
   "state": "review",
   "rule": "any predicted defect component >= 25 px -> review (good-part FPR is quoted at this size in the model card)",

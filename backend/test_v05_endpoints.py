@@ -287,7 +287,7 @@ class V05Http(unittest.TestCase):
 
     def test_health_and_routes(self) -> None:
         st, h = self.req("GET", "/api/health")
-        self.assertEqual((st, h["version"]), (200, "0.5.0"))
+        self.assertEqual((st, h["version"]), (200, "0.5.1"))
         self.assertIn("aoi", h["v05"])
         st, m = self.req("GET", "/api/aoi/models")
         self.assertEqual((st, m["model_id"]), (200, A.MODEL_ID))
